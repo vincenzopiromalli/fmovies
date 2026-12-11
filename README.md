@@ -27,6 +27,8 @@
 [FAQ](#-faq) &nbsp;·&nbsp;
 [**Setup guide**](https://vincenzopiromalli.github.io/fmovies/guide/)
 
+**⭐ Downloaded FMovies? [Give it a star](https://github.com/vincenzopiromalli/fmovies/stargazers): it is free and helps other people find the theme.**
+
 </div>
 
 <br>
@@ -236,6 +238,7 @@ What a phone actually gets:
    It adds the catalogue taxonomies (actors, directors, countries, years…) and the shortcodes.
 4. **Add your TMDB key:** *FMovies › Settings › General*.
 5. **Import titles:** *FMovies › Importer*, search, click **Import**. You're done. 🎉
+6. **Star the repository** with the ⭐ **Star** button at the top of this page. It costs nothing and helps other people find FMovies.
 
 Need more detail? The [step-by-step guide](https://vincenzopiromalli.github.io/fmovies/guide/) covers every setting, the home page rows, menus, SEO and troubleshooting. It also comes inside the package zip and works offline.
 
@@ -371,7 +374,7 @@ Four covers for the theme. The first, *Premiere*, is the screenshot WordPress sh
 
 The full list of changes is in [`fmovie/readme.txt`](fmovie/readme.txt).
 
-**5.0.2** is the speed update: images in the right size for each screen, the top picture loaded first, no layout jumps, WebP theme images and better accessibility. See [Speed](#-speed-pagespeed-and-lighthouse). It also prints a page description when no SEO plugin is active, and with Yoast SEO imported titles now share their own poster on social media.
+**5.0.2** is the speed update: images in the right size for each screen, the top picture loaded first, no layout jumps, WebP theme images and better accessibility. See [Speed](#-speed-pagespeed-and-lighthouse). It also prints a page description when no SEO plugin is active, with Yoast SEO imported titles now share their own poster on social media, and the footer credit can be switched off in the settings.
 
 **5.0.1** is a complete rewrite. It brings a new TMDB importer for both editors, native filters and forms, a Favorites page with filters, servers set from the settings, local fonts and icons, 10 translations and Yoast SEO support, and it removes the licence key and every encrypted file.
 

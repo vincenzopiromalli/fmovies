@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fmovie 5.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
-"POT-Creation-Date: 2026-12-11T14:12:59+00:00\n"
+"POT-Creation-Date: 2026-12-11T16:06:32+00:00\n"
 "PO-Revision-Date: 2026-12-10 22:00+0000\n"
 "Last-Translator: FMovies\n"
 "Language-Team: FMovies\n"
@@ -23,8 +23,8 @@ msgstr "fmovie"
 
 #. Theme URI of the theme
 #: style.css
-msgid "https://fr0zen.store/fmovies/"
-msgstr "https://fr0zen.store/fmovies/"
+msgid "https://github.com/vincenzopiromalli/fmovies"
+msgstr "https://github.com/vincenzopiromalli/fmovies"
 
 #. Description of the theme
 #: style.css
@@ -172,7 +172,7 @@ msgstr "Dizi"
 msgid "MOVIE"
 msgstr "FİLM"
 
-#: inc/core.php:235 inc/options.php:445 inc/options.php:587
+#: inc/core.php:235 inc/options.php:447 inc/options.php:589
 msgid "Settings"
 msgstr "Ayarlar"
 
@@ -303,7 +303,7 @@ msgstr "TMDB"
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: inc/editor.php:86 inc/options.php:351
+#: inc/editor.php:86 inc/options.php:353
 msgid "Servers"
 msgstr "Sunucular"
 
@@ -328,7 +328,7 @@ msgstr "Host adı"
 msgid "Embed URL"
 msgstr "Gömme URL'si"
 
-#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
+#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:550
 #: template-parts/content/content-loop.php:16
 msgid "Remove"
 msgstr "Kaldır"
@@ -805,38 +805,38 @@ msgstr ""
 "Böyle bir hesap varsa, şifre sıfırlama talimatlarını içeren bir e-postayı az "
 "önce gönderdik."
 
-#: inc/options.php:267
+#: inc/options.php:268
 msgid "General"
 msgstr "Genel"
 
-#: inc/options.php:270
+#: inc/options.php:271
 msgid "The Movie Database"
 msgstr "The Movie Database"
 
-#: inc/options.php:271
+#: inc/options.php:272
 msgid "Titles, posters and episodes are read from TMDB."
 msgstr "Başlıklar, afişler ve bölümler TMDB'den alınır."
 
-#: inc/options.php:275
+#: inc/options.php:276
 msgid "API key"
 msgstr "API anahtarı"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:277
+#: inc/options.php:278
 msgid "Your TMDB API key. %s"
 msgstr "TMDB API anahtarın. %s"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:277
+#: inc/options.php:278
 msgid "How to get one"
 msgstr "Nasıl alınır"
 
-#: inc/options.php:281
+#: inc/options.php:282
 msgid "Language"
 msgstr "Dil"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:283
+#: inc/options.php:284
 msgid ""
 "Language of titles and plots, for example en-US, es-ES, fr-FR, it-IT, de-DE, "
 "pt-BR, hi-IN. %s"
@@ -845,83 +845,83 @@ msgstr ""
 "DE, pt-BR, hi-IN. %s"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:283
+#: inc/options.php:284
 msgid "All languages"
 msgstr "Tüm diller"
 
-#: inc/options.php:290
+#: inc/options.php:291
 msgid "Home"
 msgstr "Ana Sayfa"
 
-#: inc/options.php:293
+#: inc/options.php:294
 msgid "Home page"
 msgstr "Ana sayfa"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "Slider"
 msgstr "Slider"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "Show the slider"
 msgstr "Slider'ı göster"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "It lists the titles of the \"Slider\" category."
 msgstr "\"Slider\" kategorisindeki içerikleri listeler."
 
-#: inc/options.php:296 template-parts/content/content-tabs.php:22
+#: inc/options.php:297 template-parts/content/content-tabs.php:22
 msgid "Recommended"
 msgstr "Önerilenler"
 
-#: inc/options.php:296
+#: inc/options.php:297
 msgid "Show the recommended tabs"
 msgstr "Önerilenler sekmelerini göster"
 
-#: inc/options.php:296
+#: inc/options.php:297
 msgid "They list the titles of the \"Recommended\" category."
 msgstr "\"Recommended\" kategorisindeki içerikleri listeler."
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "Trending"
 msgstr "Trendler"
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "Show the trending row"
 msgstr "Trendler satırını göster"
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "It lists the titles of the \"Trending\" category."
 msgstr "\"Trending\" kategorisindeki içerikleri listeler."
 
-#: inc/options.php:298 template-parts/content/content-latest.php:9
+#: inc/options.php:299 template-parts/content/content-latest.php:9
 msgid "Latest Movies"
 msgstr "Son Eklenen Filmler"
 
-#: inc/options.php:298
+#: inc/options.php:299
 msgid "Show the latest movies"
 msgstr "Son eklenen filmleri göster"
 
-#: inc/options.php:299 template-parts/content/content-latest.php:10
+#: inc/options.php:300 template-parts/content/content-latest.php:10
 msgid "Latest TV Series"
 msgstr "Son Eklenen Diziler"
 
-#: inc/options.php:299
+#: inc/options.php:300
 msgid "Show the latest TV series"
 msgstr "Son eklenen dizileri göster"
 
-#: inc/options.php:303
+#: inc/options.php:304
 msgid "Whole site"
 msgstr "Tüm site"
 
-#: inc/options.php:305 template-parts/header/site-login.php:20
+#: inc/options.php:306 template-parts/header/site-login.php:20
 msgid "Login"
 msgstr "Giriş Yap"
 
-#: inc/options.php:305
+#: inc/options.php:306
 msgid "Show the Login / Logout button in the header"
 msgstr "Üst kısımda Giriş Yap / Çıkış Yap düğmesini göster"
 
-#: inc/options.php:305
+#: inc/options.php:306
 msgid ""
 "New accounts can sign up only while \"Anyone can register\" is ticked in "
 "Settings > General."
@@ -929,86 +929,98 @@ msgstr ""
 "Yeni hesaplar yalnızca Ayarlar > Genel bölümünde \"Herkes kayıt olabilir\" "
 "işaretliyken oluşturulabilir."
 
-#: inc/options.php:306
+#: inc/options.php:307
 msgid "Related titles"
 msgstr "Benzer içerikler"
 
-#: inc/options.php:306
+#: inc/options.php:307
 msgid "Show \"You may also like\" under every title"
 msgstr "Her içeriğin altında \"Bunları da beğenebilirsin\" bölümünü göster"
 
-#: inc/options.php:307
+#: inc/options.php:308
 msgid "Share buttons"
 msgstr "Paylaşım düğmeleri"
 
-#: inc/options.php:307
+#: inc/options.php:308
 msgid "Show the social sharing buttons"
 msgstr "Sosyal paylaşım düğmelerini göster"
 
-#: inc/options.php:313
+#: inc/options.php:309
+msgid "Footer credit"
+msgstr "Alt bilgi bağlantısı"
+
+#: inc/options.php:309
+msgid "Show the theme credit in the footer"
+msgstr "Alt bilgide tema bağlantısını göster"
+
+#: inc/options.php:309
+msgid "A small link to the theme. Keeping it helps other people find FMovies."
+msgstr "Temaya küçük bir bağlantı. Açık bırakmak başkalarının FMovies’i bulmasına yardımcı olur."
+
+#: inc/options.php:315
 msgid "Appearance"
 msgstr "Görünüm"
 
-#: inc/options.php:320
+#: inc/options.php:322
 msgid "Theme color"
 msgstr "Tema rengi"
 
-#: inc/options.php:323
+#: inc/options.php:325
 msgid "Home description"
 msgstr "Ana sayfa açıklaması"
 
-#: inc/options.php:323
+#: inc/options.php:325
 msgid ""
 "Text under the search box of the front page. Leave empty for the standard "
 "text."
 msgstr ""
 "Ön sayfadaki arama kutusunun altındaki metin. Standart metin için boş bırak."
 
-#: inc/options.php:324
+#: inc/options.php:326
 msgid "Footer description"
 msgstr "Alt kısım açıklaması"
 
-#: inc/options.php:324
+#: inc/options.php:326
 msgid "Text of the footer. Leave empty for the standard text."
 msgstr "Alt kısım metni. Standart metin için boş bırak."
 
-#: inc/options.php:330
+#: inc/options.php:332
 msgid "Advertising"
 msgstr "Reklam"
 
-#: inc/options.php:334
+#: inc/options.php:336
 msgid "Banners"
 msgstr "Bannerlar"
 
-#: inc/options.php:334
+#: inc/options.php:336
 msgid "Show the two banners"
 msgstr "İki bannerı göster"
 
-#: inc/options.php:335
+#: inc/options.php:337
 msgid "Link of banner 1"
 msgstr "Banner 1 bağlantısı"
 
-#: inc/options.php:335 inc/options.php:337
+#: inc/options.php:337 inc/options.php:339
 msgid "Where the banner sends people when clicked."
 msgstr "Bannera tıklandığında gidilecek adres."
 
-#: inc/options.php:336
+#: inc/options.php:338
 msgid "Text of banner 1"
 msgstr "Banner 1 metni"
 
-#: inc/options.php:337
+#: inc/options.php:339
 msgid "Link of banner 2"
 msgstr "Banner 2 bağlantısı"
 
-#: inc/options.php:338
+#: inc/options.php:340
 msgid "Text of banner 2"
 msgstr "Banner 2 metni"
 
-#: inc/options.php:344
+#: inc/options.php:346
 msgid "Player"
 msgstr "Oynatıcı"
 
-#: inc/options.php:352
+#: inc/options.php:354
 msgid ""
 "The theme comes with no server. Add your own: a name, the movie address and "
 "the TV address. Leave the list empty to show no player source at all."
@@ -1016,36 +1028,36 @@ msgstr ""
 "Tema hiçbir sunucu içermez. Kendi sunucularını ekle: bir ad, film adresi ve "
 "dizi adresi. Oynatıcıda hiç kaynak göstermemek için listeyi boş bırak."
 
-#: inc/options.php:359
+#: inc/options.php:361
 msgid "Reset"
 msgstr "Sıfırla"
 
-#: inc/options.php:537
+#: inc/options.php:539
 msgid "Name"
 msgstr "Ad"
 
-#: inc/options.php:541
+#: inc/options.php:543
 msgid "e.g. Server 1"
 msgstr "örn. Sunucu 1"
 
-#: inc/options.php:542
+#: inc/options.php:544
 msgid "Movie address"
 msgstr "Film adresi"
 
-#: inc/options.php:545
+#: inc/options.php:547
 msgid "TV address"
 msgstr "Dizi adresi"
 
-#: inc/options.php:559
+#: inc/options.php:561
 msgid "No server yet."
 msgstr "Henüz sunucu yok."
 
-#: inc/options.php:560
+#: inc/options.php:562
 msgid "Add server"
 msgstr "Sunucu ekle"
 
 #. translators: %s: list of the placeholders, already formatted.
-#: inc/options.php:565
+#: inc/options.php:567
 msgid ""
 "In the addresses you can use these placeholders: %s. The theme replaces them "
 "with the real values."
@@ -1053,11 +1065,11 @@ msgstr ""
 "Adreslerde şu yer tutucuları kullanabilirsin: %s. Tema bunları gerçek "
 "değerlerle değiştirir."
 
-#: inc/options.php:596
+#: inc/options.php:598
 msgid "Restore the default settings"
 msgstr "Varsayılan ayarları geri yükle"
 
-#: inc/options.php:597
+#: inc/options.php:599
 msgid ""
 "Every setting of these tabs goes back to its starting value. Titles, pages, "
 "menus and widgets are not touched."
@@ -1065,19 +1077,19 @@ msgstr ""
 "Bu sekmelerdeki tüm ayarlar başlangıç değerine döner. İçeriklere, sayfalara, "
 "menülere ve bileşenlere dokunulmaz."
 
-#: inc/options.php:598
+#: inc/options.php:600
 msgid "Yes, reset the settings"
 msgstr "Evet, ayarları sıfırla"
 
-#: inc/options.php:599
+#: inc/options.php:601
 msgid "Reset settings"
 msgstr "Ayarları sıfırla"
 
-#: inc/options.php:619
+#: inc/options.php:621
 msgid "You are not allowed to do this."
 msgstr "Bunu yapma iznin yok."
 
-#: inc/options.php:626
+#: inc/options.php:628
 msgid "The settings are back to their default values."
 msgstr "Ayarlar varsayılan değerlerine döndü."
 
@@ -1185,17 +1197,17 @@ msgstr "Alt Kısım Sol"
 msgid "Footer Right"
 msgstr "Alt Kısım Sağ"
 
-#: inc/setup.php:146
+#: inc/setup.php:149
 msgid "Proudly powered by WordPress"
 msgstr "WordPress gururla sunar"
 
 #. translators: 1: theme name, 2: theme author.
-#: inc/setup.php:149
+#: inc/setup.php:152
 msgid "Theme: %1$s by %2$s."
 msgstr "Tema: %1$s, geliştiren: %2$s."
 
 #. translators: %s: theme version.
-#: inc/setup.php:154
+#: inc/setup.php:157
 msgid "Version: %s"
 msgstr "Sürüm: %s"
 
@@ -1675,3 +1687,4 @@ msgstr "Bildirimi Gönder"
 #: template-parts/watch/content-servers.php:13
 msgid "If current server doesn't work please try other servers below."
 msgstr "Mevcut sunucu çalışmıyorsa lütfen aşağıdaki diğer sunucuları dene."
+

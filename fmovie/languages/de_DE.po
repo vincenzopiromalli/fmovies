@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fmovie 5.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
-"POT-Creation-Date: 2026-12-11T14:12:59+00:00\n"
+"POT-Creation-Date: 2026-12-11T16:06:32+00:00\n"
 "PO-Revision-Date: 2026-12-10 22:00+0000\n"
 "Last-Translator: FMovies\n"
 "Language-Team: FMovies\n"
@@ -23,8 +23,8 @@ msgstr "fmovie"
 
 #. Theme URI of the theme
 #: style.css
-msgid "https://fr0zen.store/fmovies/"
-msgstr "https://fr0zen.store/fmovies/"
+msgid "https://github.com/vincenzopiromalli/fmovies"
+msgstr "https://github.com/vincenzopiromalli/fmovies"
 
 #. Description of the theme
 #: style.css
@@ -173,7 +173,7 @@ msgstr "TV"
 msgid "MOVIE"
 msgstr "FILM"
 
-#: inc/core.php:235 inc/options.php:445 inc/options.php:587
+#: inc/core.php:235 inc/options.php:447 inc/options.php:589
 msgid "Settings"
 msgstr "Einstellungen"
 
@@ -304,7 +304,7 @@ msgstr "TMDB"
 msgid "Details"
 msgstr "Details"
 
-#: inc/editor.php:86 inc/options.php:351
+#: inc/editor.php:86 inc/options.php:353
 msgid "Servers"
 msgstr "Server"
 
@@ -329,7 +329,7 @@ msgstr "Name des Hosts"
 msgid "Embed URL"
 msgstr "Embed-URL"
 
-#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
+#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:550
 #: template-parts/content/content-loop.php:16
 msgid "Remove"
 msgstr "Entfernen"
@@ -815,38 +815,38 @@ msgstr ""
 "Falls dieses Konto existiert, haben wir gerade eine E-Mail mit Anweisungen "
 "zum Zurücksetzen des Passworts dorthin geschickt."
 
-#: inc/options.php:267
+#: inc/options.php:268
 msgid "General"
 msgstr "Allgemein"
 
-#: inc/options.php:270
+#: inc/options.php:271
 msgid "The Movie Database"
 msgstr "The Movie Database"
 
-#: inc/options.php:271
+#: inc/options.php:272
 msgid "Titles, posters and episodes are read from TMDB."
 msgstr "Titel, Poster und Folgen werden von TMDB geladen."
 
-#: inc/options.php:275
+#: inc/options.php:276
 msgid "API key"
 msgstr "API-Schlüssel"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:277
+#: inc/options.php:278
 msgid "Your TMDB API key. %s"
 msgstr "Dein TMDB-API-Schlüssel. %s"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:277
+#: inc/options.php:278
 msgid "How to get one"
 msgstr "So bekommst du einen"
 
-#: inc/options.php:281
+#: inc/options.php:282
 msgid "Language"
 msgstr "Sprache"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:283
+#: inc/options.php:284
 msgid ""
 "Language of titles and plots, for example en-US, es-ES, fr-FR, it-IT, de-DE, "
 "pt-BR, hi-IN. %s"
@@ -855,83 +855,83 @@ msgstr ""
 "de-DE, pt-BR, hi-IN. %s"
 
 #. translators: %s: link to the TMDB documentation.
-#: inc/options.php:283
+#: inc/options.php:284
 msgid "All languages"
 msgstr "Alle Sprachen"
 
-#: inc/options.php:290
+#: inc/options.php:291
 msgid "Home"
 msgstr "Startseite"
 
-#: inc/options.php:293
+#: inc/options.php:294
 msgid "Home page"
 msgstr "Startseite"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "Slider"
 msgstr "Slider"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "Show the slider"
 msgstr "Slider anzeigen"
 
-#: inc/options.php:295
+#: inc/options.php:296
 msgid "It lists the titles of the \"Slider\" category."
 msgstr "Er zeigt die Titel der Kategorie \"Slider\"."
 
-#: inc/options.php:296 template-parts/content/content-tabs.php:22
+#: inc/options.php:297 template-parts/content/content-tabs.php:22
 msgid "Recommended"
 msgstr "Empfohlen"
 
-#: inc/options.php:296
+#: inc/options.php:297
 msgid "Show the recommended tabs"
 msgstr "Tabs mit Empfehlungen anzeigen"
 
-#: inc/options.php:296
+#: inc/options.php:297
 msgid "They list the titles of the \"Recommended\" category."
 msgstr "Sie zeigen die Titel der Kategorie \"Recommended\"."
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "Trending"
 msgstr "Im Trend"
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "Show the trending row"
 msgstr "Trend-Reihe anzeigen"
 
-#: inc/options.php:297
+#: inc/options.php:298
 msgid "It lists the titles of the \"Trending\" category."
 msgstr "Sie zeigt die Titel der Kategorie \"Trending\"."
 
-#: inc/options.php:298 template-parts/content/content-latest.php:9
+#: inc/options.php:299 template-parts/content/content-latest.php:9
 msgid "Latest Movies"
 msgstr "Neueste Filme"
 
-#: inc/options.php:298
+#: inc/options.php:299
 msgid "Show the latest movies"
 msgstr "Neueste Filme anzeigen"
 
-#: inc/options.php:299 template-parts/content/content-latest.php:10
+#: inc/options.php:300 template-parts/content/content-latest.php:10
 msgid "Latest TV Series"
 msgstr "Neueste Serien"
 
-#: inc/options.php:299
+#: inc/options.php:300
 msgid "Show the latest TV series"
 msgstr "Neueste Serien anzeigen"
 
-#: inc/options.php:303
+#: inc/options.php:304
 msgid "Whole site"
 msgstr "Gesamte Website"
 
-#: inc/options.php:305 template-parts/header/site-login.php:20
+#: inc/options.php:306 template-parts/header/site-login.php:20
 msgid "Login"
 msgstr "Anmelden"
 
-#: inc/options.php:305
+#: inc/options.php:306
 msgid "Show the Login / Logout button in the header"
 msgstr "Button zum Anmelden / Abmelden im Header anzeigen"
 
-#: inc/options.php:305
+#: inc/options.php:306
 msgid ""
 "New accounts can sign up only while \"Anyone can register\" is ticked in "
 "Settings > General."
@@ -939,86 +939,98 @@ msgstr ""
 "Neue Konten können nur erstellt werden, solange unter Einstellungen > "
 "Allgemein \"Jeder kann sich registrieren\" aktiviert ist."
 
-#: inc/options.php:306
+#: inc/options.php:307
 msgid "Related titles"
 msgstr "Ähnliche Titel"
 
-#: inc/options.php:306
+#: inc/options.php:307
 msgid "Show \"You may also like\" under every title"
 msgstr "\"Das könnte dir auch gefallen\" unter jedem Titel anzeigen"
 
-#: inc/options.php:307
+#: inc/options.php:308
 msgid "Share buttons"
 msgstr "Teilen-Buttons"
 
-#: inc/options.php:307
+#: inc/options.php:308
 msgid "Show the social sharing buttons"
 msgstr "Buttons zum Teilen in sozialen Netzwerken anzeigen"
 
-#: inc/options.php:313
+#: inc/options.php:309
+msgid "Footer credit"
+msgstr "Fußzeilen-Hinweis"
+
+#: inc/options.php:309
+msgid "Show the theme credit in the footer"
+msgstr "Theme-Hinweis in der Fußzeile anzeigen"
+
+#: inc/options.php:309
+msgid "A small link to the theme. Keeping it helps other people find FMovies."
+msgstr "Ein kleiner Link zum Theme. Wenn du ihn behältst, finden andere FMovies leichter."
+
+#: inc/options.php:315
 msgid "Appearance"
 msgstr "Design"
 
-#: inc/options.php:320
+#: inc/options.php:322
 msgid "Theme color"
 msgstr "Theme-Farbe"
 
-#: inc/options.php:323
+#: inc/options.php:325
 msgid "Home description"
 msgstr "Beschreibung der Startseite"
 
-#: inc/options.php:323
+#: inc/options.php:325
 msgid ""
 "Text under the search box of the front page. Leave empty for the standard "
 "text."
 msgstr ""
 "Text unter dem Suchfeld der Startseite. Leer lassen für den Standardtext."
 
-#: inc/options.php:324
+#: inc/options.php:326
 msgid "Footer description"
 msgstr "Beschreibung im Footer"
 
-#: inc/options.php:324
+#: inc/options.php:326
 msgid "Text of the footer. Leave empty for the standard text."
 msgstr "Text des Footers. Leer lassen für den Standardtext."
 
-#: inc/options.php:330
+#: inc/options.php:332
 msgid "Advertising"
 msgstr "Werbung"
 
-#: inc/options.php:334
+#: inc/options.php:336
 msgid "Banners"
 msgstr "Banner"
 
-#: inc/options.php:334
+#: inc/options.php:336
 msgid "Show the two banners"
 msgstr "Die zwei Banner anzeigen"
 
-#: inc/options.php:335
+#: inc/options.php:337
 msgid "Link of banner 1"
 msgstr "Link von Banner 1"
 
-#: inc/options.php:335 inc/options.php:337
+#: inc/options.php:337 inc/options.php:339
 msgid "Where the banner sends people when clicked."
 msgstr "Wohin das Banner beim Klicken führt."
 
-#: inc/options.php:336
+#: inc/options.php:338
 msgid "Text of banner 1"
 msgstr "Text von Banner 1"
 
-#: inc/options.php:337
+#: inc/options.php:339
 msgid "Link of banner 2"
 msgstr "Link von Banner 2"
 
-#: inc/options.php:338
+#: inc/options.php:340
 msgid "Text of banner 2"
 msgstr "Text von Banner 2"
 
-#: inc/options.php:344
+#: inc/options.php:346
 msgid "Player"
 msgstr "Player"
 
-#: inc/options.php:352
+#: inc/options.php:354
 msgid ""
 "The theme comes with no server. Add your own: a name, the movie address and "
 "the TV address. Leave the list empty to show no player source at all."
@@ -1027,36 +1039,36 @@ msgstr ""
 "Film-Adresse und die Serien-Adresse. Lass die Liste leer, um im Player keine "
 "Quelle anzuzeigen."
 
-#: inc/options.php:359
+#: inc/options.php:361
 msgid "Reset"
 msgstr "Zurücksetzen"
 
-#: inc/options.php:537
+#: inc/options.php:539
 msgid "Name"
 msgstr "Name"
 
-#: inc/options.php:541
+#: inc/options.php:543
 msgid "e.g. Server 1"
 msgstr "z. B. Server 1"
 
-#: inc/options.php:542
+#: inc/options.php:544
 msgid "Movie address"
 msgstr "Film-Adresse"
 
-#: inc/options.php:545
+#: inc/options.php:547
 msgid "TV address"
 msgstr "Serien-Adresse"
 
-#: inc/options.php:559
+#: inc/options.php:561
 msgid "No server yet."
 msgstr "Noch kein Server."
 
-#: inc/options.php:560
+#: inc/options.php:562
 msgid "Add server"
 msgstr "Server hinzufügen"
 
 #. translators: %s: list of the placeholders, already formatted.
-#: inc/options.php:565
+#: inc/options.php:567
 msgid ""
 "In the addresses you can use these placeholders: %s. The theme replaces them "
 "with the real values."
@@ -1064,11 +1076,11 @@ msgstr ""
 "In den Adressen kannst du diese Platzhalter verwenden: %s. Das Theme ersetzt "
 "sie durch die echten Werte."
 
-#: inc/options.php:596
+#: inc/options.php:598
 msgid "Restore the default settings"
 msgstr "Standardeinstellungen wiederherstellen"
 
-#: inc/options.php:597
+#: inc/options.php:599
 msgid ""
 "Every setting of these tabs goes back to its starting value. Titles, pages, "
 "menus and widgets are not touched."
@@ -1076,19 +1088,19 @@ msgstr ""
 "Alle Einstellungen dieser Tabs werden auf ihren Ausgangswert zurückgesetzt. "
 "Titel, Seiten, Menüs und Widgets bleiben unberührt."
 
-#: inc/options.php:598
+#: inc/options.php:600
 msgid "Yes, reset the settings"
 msgstr "Ja, Einstellungen zurücksetzen"
 
-#: inc/options.php:599
+#: inc/options.php:601
 msgid "Reset settings"
 msgstr "Einstellungen zurücksetzen"
 
-#: inc/options.php:619
+#: inc/options.php:621
 msgid "You are not allowed to do this."
 msgstr "Du darfst das nicht tun."
 
-#: inc/options.php:626
+#: inc/options.php:628
 msgid "The settings are back to their default values."
 msgstr "Die Einstellungen wurden auf die Standardwerte zurückgesetzt."
 
@@ -1205,17 +1217,17 @@ msgstr "Footer links"
 msgid "Footer Right"
 msgstr "Footer rechts"
 
-#: inc/setup.php:146
+#: inc/setup.php:149
 msgid "Proudly powered by WordPress"
 msgstr "Stolz präsentiert von WordPress"
 
 #. translators: 1: theme name, 2: theme author.
-#: inc/setup.php:149
+#: inc/setup.php:152
 msgid "Theme: %1$s by %2$s."
 msgstr "Theme: %1$s von %2$s."
 
 #. translators: %s: theme version.
-#: inc/setup.php:154
+#: inc/setup.php:157
 msgid "Version: %s"
 msgstr "Version: %s"
 
@@ -1702,3 +1714,4 @@ msgid "If current server doesn't work please try other servers below."
 msgstr ""
 "Wenn der aktuelle Server nicht funktioniert, probiere bitte die anderen "
 "Server unten."
+

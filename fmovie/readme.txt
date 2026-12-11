@@ -65,6 +65,8 @@ The Movie Database.
   instead of the site's default image.
 - Fixed: The title page and the Favorites page no longer jump while loading.
 - Fixed: Posters and the logo keep their proportions instead of stretching.
+- Updated: The footer credit links to the official FMovies WordPress Theme
+  page and can be switched off in FMovies › Settings › Home.
 
 # Changelog 5.0.1
 

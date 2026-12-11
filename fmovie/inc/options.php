@@ -75,6 +75,7 @@ function fmovie_options_switches(): array {
 		'admin_related_post'  => 2,
 		'admin_sharebuttons'  => 2,
 		'admin_sponsor'       => 2,
+		'admin_credit'        => 1,
 	);
 }
 
@@ -305,6 +306,7 @@ function fmovie_options_tabs(): array {
 						fmovie_options_switch_field( 'admin_login', __( 'Login', 'fmovie' ), __( 'Show the Login / Logout button in the header', 'fmovie' ), __( 'New accounts can sign up only while "Anyone can register" is ticked in Settings > General.', 'fmovie' ) ),
 						fmovie_options_switch_field( 'admin_related_post', __( 'Related titles', 'fmovie' ), __( 'Show "You may also like" under every title', 'fmovie' ) ),
 						fmovie_options_switch_field( 'admin_sharebuttons', __( 'Share buttons', 'fmovie' ), __( 'Show the social sharing buttons', 'fmovie' ) ),
+						fmovie_options_switch_field( 'admin_credit', __( 'Footer credit', 'fmovie' ), __( 'Show the theme credit in the footer', 'fmovie' ), __( 'A small link to the theme. Keeping it helps other people find FMovies.', 'fmovie' ) ),
 					),
 				),
 			),
@@ -471,7 +473,7 @@ function fmovie_options_render_field( array $field ): void {
 			printf(
 				'<label for="%1$s"><input type="checkbox" id="%1$s" name="%1$s" value="1"%2$s> %3$s</label>',
 				esc_attr( $name ),
-				checked( 1, (int) get_option( $name ), false ),
+				checked( 1, (int) get_option( $name, fmovie_options_switches()[ $name ] ?? 2 ), false ),
 				esc_html( $field['text'] )
 			);
 			break;

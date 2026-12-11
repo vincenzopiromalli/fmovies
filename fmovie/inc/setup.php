@@ -138,16 +138,19 @@ function fmovie_block_author_scan(): void {
 add_action( 'init', 'fmovie_block_author_scan' );
 
 /**
- * Credits line of the footer.
+ * Credits line of the footer, unless switched off in the settings.
  */
 function fmovie_site_info(): void {
+	if ( 2 === (int) get_option( 'admin_credit', 1 ) ) {
+		return;
+	}
 	printf(
-		'<a href="https://wordpress.org/">%s</a><span class="sep"> | </span>%s(%s)',
+		'<a href="https://wordpress.org/">%s</a><span class="sep"> | </span>%s (%s)',
 		esc_html__( 'Proudly powered by WordPress', 'fmovie' ),
 		sprintf(
 			/* translators: 1: theme name, 2: theme author. */
 			esc_html__( 'Theme: %1$s by %2$s.', 'fmovie' ),
-			'FMovies',
+			'<a class="text-primary" href="https://github.com/vincenzopiromalli/fmovies">FMovies WordPress Theme</a>',
 			'<a class="text-primary" href="https://fr0zen.store">fr0zen</a>'
 		),
 		/* translators: %s: theme version. */
