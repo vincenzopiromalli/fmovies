@@ -10,10 +10,23 @@ defined( 'ABSPATH' ) || exit;
 
 const FMOVIE_TMDB_IMAGES = 'https://image.tmdb.org/t/p/';
 
+/**
+ * TMDB poster widths for each place a poster is shown, smallest first. The
+ * grids and the small lists pick by screen density (1x, 2x); the title page
+ * picks by the width the poster takes there.
+ */
 const FMOVIE_POSTER_SIZES = array(
-	'card'  => array( 'w300_and_h450_bestv2', 'w600_and_h900_bestv2' ),
-	'thumb' => array( 'w92', 'w185' ),
+	'card'  => array( 185, 342 ),
+	'thumb' => array( 92, 154 ),
+	'page'  => array( 342, 500, 780 ),
 );
+
+/** Space the poster of the title page takes: a dimmed backdrop on phones. */
+const FMOVIE_POSTER_PAGE_SIZES = '(max-width: 991.98px) 45vw, 280px';
+
+/** Small TMDB backdrops, for phones: of the large pictures and of the cards. */
+const FMOVIE_BACKDROP_SMALL      = 'w780';
+const FMOVIE_BACKDROP_CARD_SMALL = 'w533_and_h300_bestv2';
 
 function fmovie_term_names( string $taxonomy, string $separator = ', ' ): string {
 	$terms = get_the_terms( get_the_ID(), $taxonomy );
@@ -121,66 +134,124 @@ function fmovie_card_facts(): void {
 /**
  * Poster of the current post: uploaded featured image, else TMDB, else "no image".
  *
- * @param string $size "card" or "thumb".
+ * @param string $size "card", "thumb" or "page" (the title page).
+ * @param string $load "lazy", "eager" or "first" (eager and fetched first).
  */
-function fmovie_poster( string $size = 'card' ): void {
+function fmovie_poster( string $size = 'card', string $load = 'lazy' ): void {
 	$path   = fmovie_meta( 'poster_path' );
+	$widths = FMOVIE_POSTER_SIZES[ $size ] ?? FMOVIE_POSTER_SIZES['card'];
 	$srcset = '';
+	$width  = $widths[0];
+	$height = (int) round( $width * 1.5 );
 
 	$thumb = (int) get_post_thumbnail_id();
 
 	// An uploaded image wins; the TMDB poster attachment is drawn as before.
 	if ( $thumb && '' === fmovie_poster_attachment_path( $thumb ) ) {
-		$src = (string) get_the_post_thumbnail_url( get_the_ID(), 'thumb' === $size ? 'thumbnail' : 'full' );
+		$image = wp_get_attachment_image_src( $thumb, 'thumb' === $size ? 'thumbnail' : 'full' );
+		$src   = (string) ( $image[0] ?? '' );
+		if ( ! empty( $image[1] ) && ! empty( $image[2] ) ) {
+			[ , $width, $height ] = $image;
+		}
 	} elseif ( '' === $path || 'null' === $path ) {
-		$src = get_template_directory_uri() . '/assets/img/noimage.webp';
+		$src    = get_template_directory_uri() . '/assets/img/noimage.webp';
+		$width  = 700;
+		$height = 1019;
 	} else {
-		[ $small, $large ] = FMOVIE_POSTER_SIZES[ $size ] ?? FMOVIE_POSTER_SIZES['card'];
-		$src               = FMOVIE_TMDB_IMAGES . $small . $path;
-		$srcset            = $src . ' 1x, ' . FMOVIE_TMDB_IMAGES . $large . $path . ' 2x';
+		$src   = FMOVIE_TMDB_IMAGES . 'w' . $widths[0] . $path;
+		$marks = array();
+		foreach ( $widths as $index => $w ) {
+			$marks[] = FMOVIE_TMDB_IMAGES . 'w' . $w . $path . ' ' . ( 'page' === $size ? $w . 'w' : ( $index + 1 ) . 'x' );
+		}
+		$srcset = implode( ', ', $marks );
 	}
 
+	$attributes = array(
+		'lazy'  => 'loading="lazy" ',
+		'first' => 'fetchpriority="high" ',
+	);
+
 	printf(
-		'<img loading="lazy" src="%s"%s alt="%s">',
+		'<img %ssrc="%s"%s%s width="%d" height="%d" alt="%s">',
+		$attributes[ $load ] ?? '', // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed text.
 		esc_url( $src ),
 		$srcset ? ' srcset="' . esc_attr( $srcset ) . '"' : '',
+		$srcset && 'page' === $size ? ' sizes="' . esc_attr( FMOVIE_POSTER_PAGE_SIZES ) . '"' : '',
+		(int) $width,
+		(int) $height,
 		the_title_attribute( array( 'echo' => false ) )
 	);
 }
 
 /**
- * Wide picture of the current post: an uploaded cover, else the TMDB backdrop.
+ * Wide picture of a post: an uploaded cover, else the TMDB backdrop.
  *
- * @param string $size TMDB size name.
+ * @param string $size    TMDB size name.
+ * @param int    $post_id Post, the current one when left out.
  */
-function fmovie_backdrop_url( string $size = 'w1920_and_h1080_bestv2' ): string {
-	$cover = (int) get_post_meta( get_the_ID(), 'cover', true );
+function fmovie_backdrop_url( string $size = 'w1920_and_h1080_bestv2', int $post_id = 0 ): string {
+	$post_id = $post_id ?: (int) get_the_ID();
+	$cover   = (int) get_post_meta( $post_id, 'cover', true );
 
 	if ( $cover ) {
 		return (string) wp_get_attachment_image_url( $cover, 'cover' );
 	}
 
-	$path = fmovie_meta( 'backdrop_path' );
+	$path = trim( (string) get_post_meta( $post_id, 'backdrop_path', true ) );
 
 	return '' === $path ? '' : FMOVIE_TMDB_IMAGES . $size . $path;
 }
 
 /**
  * Background picture attribute: printed straight away, or left to the page
- * script, which loads it when the element comes near the screen.
+ * script, which loads it when the element comes near the screen. A smaller
+ * picture comes with it for phones.
+ *
+ * @param string $size  TMDB size name.
+ * @param bool   $lazy  Whether the page script loads it.
+ * @param string $small TMDB size name for phones.
  */
-function fmovie_backdrop( string $size = 'w1920_and_h1080_bestv2', bool $lazy = true ): void {
+function fmovie_backdrop( string $size = 'w1920_and_h1080_bestv2', bool $lazy = true, string $small = FMOVIE_BACKDROP_SMALL ): void {
 	$url = fmovie_backdrop_url( $size );
 
 	if ( '' === $url ) {
 		return;
 	}
 
+	$small = fmovie_backdrop_url( $small );
+	$small = $small === $url ? '' : $small;
+
 	if ( $lazy ) {
 		echo ' data-bg="' . esc_url( $url ) . '"';
+		echo $small ? ' data-bg-s="' . esc_url( $small ) . '"' : '';
 	} else {
-		echo ' style="background-image: url(' . esc_url( $url ) . ')"';
+		echo ' style="--bg: url(' . esc_url( $url ) . ')';
+		echo $small ? '; --bg-s: url(' . esc_url( $small ) . ')' : '';
+		echo '"';
 	}
+}
+
+/**
+ * Asks the browser for the large picture at the top of the page before it
+ * reads the styles: the right one for a phone or for a wider screen.
+ *
+ * @param int $post_id Title the picture belongs to.
+ */
+function fmovie_preload_backdrop( int $post_id ): void {
+	$large = fmovie_backdrop_url( 'w1920_and_h1080_bestv2', $post_id );
+	$small = fmovie_backdrop_url( FMOVIE_BACKDROP_SMALL, $post_id );
+
+	if ( '' === $large ) {
+		return;
+	}
+
+	if ( $small === $large ) {
+		echo '<link rel="preload" as="image" href="' . esc_url( $large ) . '" fetchpriority="high">' . "\n";
+		return;
+	}
+
+	echo '<link rel="preload" as="image" href="' . esc_url( $small ) . '" media="(max-width: 767.98px)" fetchpriority="high">' . "\n";
+	echo '<link rel="preload" as="image" href="' . esc_url( $large ) . '" media="(min-width: 768px)" fetchpriority="high">' . "\n";
 }
 
 /**

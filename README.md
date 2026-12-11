@@ -4,7 +4,9 @@
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-5.0.1-00acc1?style=for-the-badge)](https://github.com/vincenzopiromalli/fmovies/releases)
+[![Version](https://img.shields.io/badge/version-5.0.2-00acc1?style=for-the-badge)](https://github.com/vincenzopiromalli/fmovies/releases)
+[![Live demo](https://img.shields.io/badge/live%20demo-fmovies.cool-0cce6b?style=for-the-badge)](https://fmovies.cool/)
+[![PageSpeed](https://img.shields.io/badge/PageSpeed-98%20mobile%20%C2%B7%2099%20desktop-0cce6b?style=for-the-badge&logo=pagespeedinsights&logoColor=white)](#-speed-pagespeed-and-lighthouse)
 [![WordPress](https://img.shields.io/badge/WordPress-6.5%2B-21759b?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org)
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
 [![Languages](https://img.shields.io/badge/languages-10-00acc1?style=for-the-badge)](#-languages)
@@ -13,9 +15,10 @@
 ### A fast, light WordPress theme for movies, anime and TV series.
 **Import any title from TMDB in one click. Seasons, episodes, posters, cast and trailers included.**
 
+[**Live demo**](https://fmovies.cool/) &nbsp;·&nbsp;
 [**Download**](https://github.com/vincenzopiromalli/fmovies/releases/latest) &nbsp;·&nbsp;
-[Demo](https://fmovies.cool/) &nbsp;·&nbsp;
 [Features](#-features) &nbsp;·&nbsp;
+[Speed](#-speed-pagespeed-and-lighthouse) &nbsp;·&nbsp;
 [Tour](#-a-quick-tour) &nbsp;·&nbsp;
 [Install](#-install-in-five-minutes) &nbsp;·&nbsp;
 [Player servers](#%EF%B8%8F-player-servers-and-legal-notice) &nbsp;·&nbsp;
@@ -78,7 +81,7 @@ Top titles by day, week or month, Most Commented and Genres widgets, plus a Rece
 <td valign="top">
 
 ### 🚀 Fast and private
-Fonts and icons are served by the theme itself, with no Google Fonts, CDN, Gravatar or share script. The icon font holds only the 51 icons the theme uses, about 4 KB. Images load lazily.
+Fonts and icons are served by the theme itself, with no Google Fonts, CDN, Gravatar or share script. The icon font holds only the 51 icons the theme uses, about 4 KB. Every poster and backdrop comes in the size the screen needs, so phones download far less. [See the scores](#-speed-pagespeed-and-lighthouse).
 
 </td>
 <td valign="top">
@@ -95,6 +98,70 @@ Report, contact and request forms check a signed token and the page they come fr
 </td>
 </tr>
 </table>
+
+<br>
+
+## ⚡ Speed: PageSpeed and Lighthouse
+
+**See it for yourself on the live demo: [fmovies.cool](https://fmovies.cool/).**
+
+Version 5.0.2 was tuned page by page with Google Lighthouse. The live demo was measured twice on the same day, first on 5.0.1 and then on 5.0.2, with the same content and the same server. Only the theme changed.
+
+<img src="docs/images/speed/summary.jpg" alt="Lighthouse scores on phones, 5.0.1 against 5.0.2: home 82 to 97, title page 67 to 99, genre 93 to 97, landing 100 to 100" width="100%">
+
+### Google PageSpeed Insights
+
+The home page of the live demo, tested by Google's own servers: **98 on mobile, 99 on desktop**, with 100 for Best Practices and SEO. [Open the full report](https://pagespeed.web.dev/analysis/https-fmovies-cool-home/7uf8rkvv63i5dhqejqlu17?form_factor=mobile).
+
+<table>
+<tr>
+<td width="50%"><a href="https://pagespeed.web.dev/analysis/https-fmovies-cool-home/7uf8rkvv63i5dhqejqlu17?form_factor=mobile"><img src="docs/images/speed/psi-home-mobile.png" alt="PageSpeed Insights, home page, mobile: Performance 98, Accessibility 100, Best Practices 100, SEO 100"></a><p align="center"><b>Mobile</b>: 98 · 100 · 100 · 100</p></td>
+<td width="50%"><a href="https://pagespeed.web.dev/analysis/https-fmovies-cool-home/7uf8rkvv63i5dhqejqlu17?form_factor=desktop"><img src="docs/images/speed/psi-home-desktop.png" alt="PageSpeed Insights, home page, desktop: Performance 99, Accessibility 96, Best Practices 100, SEO 100"></a><p align="center"><b>Desktop</b>: 99 · 96 · 100 · 100</p></td>
+</tr>
+</table>
+
+### Lighthouse, page by page
+
+Scores are Performance / Accessibility / Best Practices / SEO.
+
+| Page | 5.0.1, mobile | **5.0.2, mobile** | **5.0.2, desktop** |
+|---|:-:|:-:|:-:|
+| [Landing](https://fmovies.cool/) | 100 / 92 / 100 / 100 | **100 / 100 / 100 / 100** | **100 / 100 / 100 / 100** |
+| [Home](https://fmovies.cool/home/) | 82 / 88 / 96 / 100 | **97 / 100 / 100 / 100** | **99 / 96 / 100 / 100** |
+| [Title page](https://fmovies.cool/9-1-1/) | 67 / 81 / 96 / 100 | **99 / 97 / 100 / 100** | **100 / 97 / 100 / 100** |
+| [Genre](https://fmovies.cool/genre/action/) | 93 / 82 / 96 / 100 | **97 / 96 / 100 / 100** | **100 / 96 / 100 / 100** |
+
+What a phone actually gets:
+
+| Page | Downloaded | Main picture shows after | Layout shift |
+|---|:-:|:-:|:-:|
+| Landing | 502 KiB → **369 KiB** | 0.9 s → **0.9 s** | 0 → **0** |
+| Home | 1,569 KiB → **518 KiB** | 4.9 s → **2.5 s** | 0.001 → **0.001** |
+| Title page | 676 KiB → **308 KiB** | 3.6 s → **2.0 s** | 0.696 → **0.001** |
+| Genre | 1,037 KiB → **535 KiB** | 3.3 s → **2.5 s** | 0.001 → **0.001** |
+
+<details>
+<summary><b>The Lighthouse reports, before and after</b></summary>
+<br>
+
+| | 5.0.1, mobile | 5.0.2, mobile | 5.0.2, desktop |
+|---|---|---|---|
+| Landing | <img src="docs/images/speed/before-landing-mobile.png" alt="5.0.1 landing, mobile"> | <img src="docs/images/speed/after-landing-mobile.png" alt="5.0.2 landing, mobile"> | <img src="docs/images/speed/after-landing-desktop.png" alt="5.0.2 landing, desktop"> |
+| Home | <img src="docs/images/speed/before-home-mobile.png" alt="5.0.1 home, mobile"> | <img src="docs/images/speed/after-home-mobile.png" alt="5.0.2 home, mobile"> | <img src="docs/images/speed/after-home-desktop.png" alt="5.0.2 home, desktop"> |
+| Title page | <img src="docs/images/speed/before-title-mobile.png" alt="5.0.1 title page, mobile"> | <img src="docs/images/speed/after-title-mobile.png" alt="5.0.2 title page, mobile"> | <img src="docs/images/speed/after-title-desktop.png" alt="5.0.2 title page, desktop"> |
+| Genre | <img src="docs/images/speed/before-genre-mobile.png" alt="5.0.1 genre, mobile"> | <img src="docs/images/speed/after-genre-mobile.png" alt="5.0.2 genre, mobile"> | <img src="docs/images/speed/after-genre-desktop.png" alt="5.0.2 genre, desktop"> |
+
+</details>
+
+**What changed in 5.0.2**
+
+- **Right-sized images.** Posters and backdrops come from TMDB in the size each screen needs, so a phone no longer downloads desktop pictures.
+- **The top picture first.** The slider or title backdrop is requested before anything else; pictures further down wait until they are near.
+- **No jumping.** Every image has its size reserved, so the page does not move while it loads.
+- **Lighter files.** The theme's own images are WebP, and scripts no longer hold up the page.
+- **Accessible.** One main heading per page with the others in order, zoom allowed on phones, larger tap targets, labelled page links, and a player toolbar that works from the keyboard.
+
+<sub>Measured with Lighthouse 13.8.0 on the live demo on December 11, 2026 (mobile: simulated mid-range phone on a slow 4G connection). Scores change by a few points from one run to the next and depend on the server, the content and the plugins of each site.</sub>
 
 <br>
 
@@ -211,7 +278,7 @@ The theme follows the site language set in *Settings › General*. The `fmovie.p
 | Icons | A 4 KB subset of Bootstrap Icons, served from the theme folder |
 | Avatars | The author's initial, with no Gravatar request |
 | Sharing | Plain links, with no share script and no tracking |
-| Posters | Loaded from TMDB, lazily |
+| Posters | Loaded from TMDB in the size each screen needs; the ones below the fold wait until they are near |
 | Trailers | YouTube loads only when a visitor opens the trailer |
 
 The only outside addresses a page uses are the TMDB images, the trailer (on demand) and the player servers the site owner adds.
@@ -298,6 +365,8 @@ Four covers for the theme. The first, *Premiere*, is the screenshot WordPress sh
 ## 📝 Changelog
 
 The full list of changes is in [`fmovie/readme.txt`](fmovie/readme.txt).
+
+**5.0.2** is the speed update: images in the right size for each screen, the top picture loaded first, no layout jumps, WebP theme images and better accessibility. See [Speed](#-speed-pagespeed-and-lighthouse). It also prints a page description when no SEO plugin is active, and with Yoast SEO imported titles now share their own poster on social media.
 
 **5.0.1** is a complete rewrite. It brings a new TMDB importer for both editors, native filters and forms, a Favorites page with filters, servers set from the settings, local fonts and icons, 10 translations and Yoast SEO support, and it removes the licence key and every encrypted file.
 

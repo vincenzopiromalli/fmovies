@@ -16,7 +16,16 @@ defined( 'ABSPATH' ) || exit;
  * @param array  $settings Settings.
  */
 function fmovie_script( string $handle, string $file, string $name = '', array $settings = array() ): void {
-	wp_enqueue_script( $handle, get_template_directory_uri() . '/assets/js/' . $file . '.js', array(), FMOVIE_VERSION, true );
+	wp_enqueue_script(
+		$handle,
+		get_template_directory_uri() . '/assets/js/' . $file . '.js',
+		array(),
+		FMOVIE_VERSION,
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
 
 	if ( '' !== $name ) {
 		$flags = JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP;
@@ -75,15 +84,21 @@ function fmovie_watch_script(): void {
 
 /**
  * Fonts and icons live in the theme: the two used on every page are fetched
- * early, the posters' host is looked up early.
+ * early, the posters' host is connected to early, and so is the large picture
+ * at the top of the home and of a title.
  */
 function fmovie_resource_hints(): void {
 	$fonts = get_template_directory_uri() . '/assets/fonts/';
 	?>
 	<link rel="preload" href="<?php echo esc_url( $fonts . 'work-sans-latin.woff2' ); ?>" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="<?php echo esc_url( $fonts . 'bootstrap-icons.woff2' ); ?>" as="font" type="font/woff2" crossorigin>
-	<link rel="dns-prefetch" href="//image.tmdb.org">
+	<link rel="preconnect" href="https://image.tmdb.org">
 	<?php
+	if ( is_singular( 'post' ) ) {
+		fmovie_preload_backdrop( get_queried_object_id() );
+	} elseif ( is_page_template( 'home.php' ) && 1 === (int) get_option( 'admin_slider' ) && fmovie_slider_query()->posts ) {
+		fmovie_preload_backdrop( (int) fmovie_slider_query()->posts[0]->ID );
+	}
 }
 add_action( 'wp_head', 'fmovie_resource_hints', 2 );
 

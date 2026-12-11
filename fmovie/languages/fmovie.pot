@@ -1,15 +1,15 @@
 # Copyright (C) 2026 fr0zen
-# This file is distributed under the Regular.
+# This file is distributed under the All rights reserved.
 msgid ""
 msgstr ""
-"Project-Id-Version: fmovie 5.0.1\n"
+"Project-Id-Version: fmovie 5.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"POT-Creation-Date: 2026-12-11T14:12:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: fmovie\n"
@@ -61,6 +61,7 @@ msgid "Comments"
 msgstr ""
 
 #: comments.php:33
+#: inc/pagination.php:23
 #: template-parts/content/content-featured.php:55
 #: template-parts/content/content-trending.php:40
 msgid "Previous"
@@ -68,6 +69,7 @@ msgstr ""
 
 #: comments.php:34
 #: inc/importer.php:196
+#: inc/pagination.php:24
 #: template-parts/content/content-featured.php:56
 #: template-parts/content/content-trending.php:39
 msgid "Next"
@@ -138,17 +140,17 @@ msgstr ""
 #: inc/editor.php:33
 #: inc/filters.php:418
 #: inc/importer.php:180
-#: inc/template-tags.php:224
+#: inc/template-tags.php:295
 msgid "Year"
 msgstr ""
 
 #: inc/core.php:140
 #: inc/filters.php:412
 #: inc/importer.php:182
-#: inc/template-tags.php:223
+#: inc/template-tags.php:294
 #: inc/widgets.php:48
 #: inc/widgets.php:61
-#: template-parts/content/content-loop.php:60
+#: template-parts/content/content-loop.php:61
 msgid "Genre"
 msgstr ""
 
@@ -170,7 +172,7 @@ msgstr ""
 #: inc/core.php:170
 #: inc/editor.php:174
 #: inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/template-tags.php:96
 msgid "TV"
 msgstr ""
 
@@ -335,7 +337,7 @@ msgstr ""
 #: inc/editor.php:144
 #: inc/favorites.php:32
 #: inc/options.php:548
-#: template-parts/content/content-loop.php:15
+#: template-parts/content/content-loop.php:16
 msgid "Remove"
 msgstr ""
 
@@ -364,9 +366,9 @@ msgid "Link %s"
 msgstr ""
 
 #: inc/editor.php:173
-#: inc/seo.php:556
+#: inc/seo.php:604
 #: inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/template-tags.php:96
 msgid "Movie"
 msgstr ""
 
@@ -537,15 +539,15 @@ msgstr ""
 
 #: inc/filters.php:405
 #: inc/importer.php:174
-#: inc/seo.php:556
+#: inc/seo.php:604
 #: pages/favorites.php:22
 #: template-parts/content/content-tabs.php:15
 msgid "TV Series"
 msgstr ""
 
 #: inc/filters.php:415
-#: inc/template-tags.php:222
-#: inc/template-tags.php:234
+#: inc/template-tags.php:293
+#: inc/template-tags.php:305
 msgid "Country"
 msgstr ""
 
@@ -1084,7 +1086,15 @@ msgstr ""
 msgid "The settings are back to their default values."
 msgstr ""
 
-#: inc/queries.php:118
+#: inc/pagination.php:22
+msgid "First page"
+msgstr ""
+
+#: inc/pagination.php:25
+msgid "Last page"
+msgstr ""
+
+#: inc/queries.php:121
 #: pages/favorites.php:14
 #: pages/favorites.php:20
 msgid "All"
@@ -1139,7 +1149,7 @@ msgstr ""
 
 #. translators: %d: minutes left.
 #: inc/report.php:42
-#: inc/styles.php:68
+#: inc/styles.php:77
 msgid "You already sent a report. You can send another one in %d min."
 msgstr ""
 
@@ -1153,7 +1163,7 @@ msgid "The report could not be sent, please try again later."
 msgstr ""
 
 #: inc/report.php:74
-#: inc/styles.php:69
+#: inc/styles.php:78
 #: template-parts/watch/content-report.php:24
 msgid "Thanks for your report!"
 msgstr ""
@@ -1165,11 +1175,11 @@ msgid_plural "You already sent this. Please wait %d minutes before sending again
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/seo.php:552
+#: inc/seo.php:600
 msgid "Release year of the title"
 msgstr ""
 
-#: inc/seo.php:558
+#: inc/seo.php:606
 msgid "Movie or TV Series"
 msgstr ""
 
@@ -1185,17 +1195,17 @@ msgstr ""
 msgid "Footer Right"
 msgstr ""
 
-#: inc/setup.php:132
+#: inc/setup.php:146
 msgid "Proudly powered by WordPress"
 msgstr ""
 
 #. translators: 1: theme name, 2: theme author.
-#: inc/setup.php:135
+#: inc/setup.php:149
 msgid "Theme: %1$s by %2$s."
 msgstr ""
 
 #. translators: %s: theme version.
-#: inc/setup.php:140
+#: inc/setup.php:154
 msgid "Version: %s"
 msgstr ""
 
@@ -1203,19 +1213,19 @@ msgstr ""
 msgid "View all results"
 msgstr ""
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Creator"
 msgstr ""
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Director"
 msgstr ""
 
-#: inc/template-tags.php:226
+#: inc/template-tags.php:297
 msgid "Stars"
 msgstr ""
 
-#: inc/template-tags.php:227
+#: inc/template-tags.php:298
 msgid "Tags"
 msgstr ""
 
@@ -1452,20 +1462,21 @@ msgid "top imdb"
 msgstr ""
 
 #: template-parts/content/content-featured.php:40
-#: template-parts/content/content-loop.php:74
+#: template-parts/content/content-loop.php:75
+#: template-parts/watch/content-watch.php:14
 msgid "Watch Now"
 msgstr ""
 
-#: template-parts/content/content-frontpage.php:27
+#: template-parts/content/content-frontpage.php:28
 msgid "Top search:"
 msgstr ""
 
-#: template-parts/content/content-frontpage.php:33
+#: template-parts/content/content-frontpage.php:34
 msgid "Go to Homepage"
 msgstr ""
 
 #. translators: %s: site name.
-#: template-parts/content/content-frontpage.php:41
+#: template-parts/content/content-frontpage.php:42
 msgid "Share %s to your friends!"
 msgstr ""
 
@@ -1473,12 +1484,12 @@ msgstr ""
 msgid "View more"
 msgstr ""
 
-#: template-parts/content/content-loop.php:64
+#: template-parts/content/content-loop.php:65
 msgid "Scores:"
 msgstr ""
 
 #. translators: 1: score, 2: number of votes.
-#: template-parts/content/content-loop.php:65
+#: template-parts/content/content-loop.php:66
 msgid "%1$s by %2$s reviews"
 msgstr ""
 

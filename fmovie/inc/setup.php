@@ -106,6 +106,20 @@ function fmovie_logo_class( string $html ): string {
 }
 add_filter( 'get_custom_logo', 'fmovie_logo_class' );
 
+/**
+ * The logo is never wider than 150px, so browsers can pick a small file.
+ *
+ * @param array $attributes Attributes of the logo image.
+ * @return array
+ */
+function fmovie_logo_sizes( $attributes ): array {
+	$attributes          = (array) $attributes;
+	$attributes['sizes'] = '150px';
+
+	return $attributes;
+}
+add_filter( 'get_custom_logo_image_attributes', 'fmovie_logo_sizes' );
+
 function fmovie_content_tables( string $content ): string {
 	return str_replace( '<table>', '<table class="table table-bordered table-hover table-striped table-responsive">', $content );
 }

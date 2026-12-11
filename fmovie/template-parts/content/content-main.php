@@ -5,12 +5,15 @@
  * @package fmovie
  */
 
+?>
+<h1 class="sr-only"><?php bloginfo( 'name' ); ?></h1>
+<?php
 get_template_part( 'template-parts/content/content', 'featured' );
 get_template_part( 'template-parts/content/content', 'trending' );
 ?>
 <div class="container">
 	<div class="aside-wrapper home-page">
-		<aside class="main">
+		<div class="main">
 			<?php
 			get_template_part( 'template-parts/content/content', 'tabs' );
 			get_template_part( 'template-parts/content/content', 'feature' );
@@ -32,7 +35,7 @@ get_template_part( 'template-parts/content/content', 'trending' );
 				<?php
 			endif;
 			?>
-		</aside>
+		</div>
 		<?php get_template_part( 'template-parts/content/content', 'sidebar' ); ?>
 	</div>
 </div>

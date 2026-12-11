@@ -2,9 +2,9 @@
 # This file is distributed under the Regular.
 msgid ""
 msgstr ""
-"Project-Id-Version: fmovie 5.0.1\n"
+"Project-Id-Version: fmovie 5.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
-"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"POT-Creation-Date: 2026-12-11T14:12:59+00:00\n"
 "PO-Revision-Date: 2026-12-10 22:00+0000\n"
 "Last-Translator: FMovies\n"
 "Language-Team: FMovies\n"
@@ -68,12 +68,13 @@ msgstr "تعليق واحد"
 msgid "Comments"
 msgstr "تعليقات"
 
-#: comments.php:33 template-parts/content/content-featured.php:55
+#: comments.php:33 inc/pagination.php:23
+#: template-parts/content/content-featured.php:55
 #: template-parts/content/content-trending.php:40
 msgid "Previous"
 msgstr "السابق"
 
-#: comments.php:34 inc/importer.php:196
+#: comments.php:34 inc/importer.php:196 inc/pagination.php:24
 #: template-parts/content/content-featured.php:56
 #: template-parts/content/content-trending.php:39
 msgid "Next"
@@ -141,13 +142,13 @@ msgid "Reply"
 msgstr "رد"
 
 #: inc/core.php:139 inc/editor.php:33 inc/filters.php:418 inc/importer.php:180
-#: inc/template-tags.php:224
+#: inc/template-tags.php:295
 msgid "Year"
 msgstr "السنة"
 
 #: inc/core.php:140 inc/filters.php:412 inc/importer.php:182
-#: inc/template-tags.php:223 inc/widgets.php:48 inc/widgets.php:61
-#: template-parts/content/content-loop.php:60
+#: inc/template-tags.php:294 inc/widgets.php:48 inc/widgets.php:61
+#: template-parts/content/content-loop.php:61
 msgid "Genre"
 msgstr "التصنيف"
 
@@ -164,7 +165,7 @@ msgid "Score"
 msgstr "التقييم"
 
 #: inc/core.php:170 inc/editor.php:174 inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/template-tags.php:96
 msgid "TV"
 msgstr "مسلسل"
 
@@ -328,7 +329,7 @@ msgid "Embed URL"
 msgstr "رابط التضمين"
 
 #: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
-#: template-parts/content/content-loop.php:15
+#: template-parts/content/content-loop.php:16
 msgid "Remove"
 msgstr "إزالة"
 
@@ -354,8 +355,8 @@ msgstr "الخادم %s"
 msgid "Link %s"
 msgstr "الرابط %s"
 
-#: inc/editor.php:173 inc/seo.php:556 inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/editor.php:173 inc/seo.php:604 inc/suggestions.php:90
+#: inc/template-tags.php:96
 msgid "Movie"
 msgstr "فيلم"
 
@@ -525,12 +526,12 @@ msgstr "بحث..."
 msgid "Movies"
 msgstr "أفلام"
 
-#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:556
+#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:604
 #: pages/favorites.php:22 template-parts/content/content-tabs.php:15
 msgid "TV Series"
 msgstr "مسلسلات"
 
-#: inc/filters.php:415 inc/template-tags.php:222 inc/template-tags.php:234
+#: inc/filters.php:415 inc/template-tags.php:293 inc/template-tags.php:305
 msgid "Country"
 msgstr "البلد"
 
@@ -1078,7 +1079,15 @@ msgstr "غير مسموح لك بهذا الإجراء."
 msgid "The settings are back to their default values."
 msgstr "عادت الإعدادات إلى قيمها الافتراضية."
 
-#: inc/queries.php:118 pages/favorites.php:14 pages/favorites.php:20
+#: inc/pagination.php:22
+msgid "First page"
+msgstr "الصفحة الأولى"
+
+#: inc/pagination.php:25
+msgid "Last page"
+msgstr "الصفحة الأخيرة"
+
+#: inc/queries.php:121 pages/favorites.php:14 pages/favorites.php:20
 msgid "All"
 msgstr "الكل"
 
@@ -1137,7 +1146,7 @@ msgid "Copyright Infringement"
 msgstr "انتهاك حقوق النشر"
 
 #. translators: %d: minutes left.
-#: inc/report.php:42 inc/styles.php:68
+#: inc/report.php:42 inc/styles.php:77
 msgid "You already sent a report. You can send another one in %d min."
 msgstr "لقد أرسلت بلاغًا بالفعل. يمكنك إرسال بلاغ آخر بعد %d دقيقة."
 
@@ -1149,7 +1158,7 @@ msgstr "يجب ألا تكون بيانات البلاغ فارغة."
 msgid "The report could not be sent, please try again later."
 msgstr "تعذّر إرسال البلاغ، يُرجى المحاولة لاحقاً."
 
-#: inc/report.php:74 inc/styles.php:69
+#: inc/report.php:74 inc/styles.php:78
 #: template-parts/watch/content-report.php:24
 msgid "Thanks for your report!"
 msgstr "شكراً على بلاغك!"
@@ -1166,11 +1175,11 @@ msgstr[3] "لقد أرسلت هذا بالفعل. انتظر %d دقيقة قب�
 msgstr[4] "لقد أرسلت هذا بالفعل. انتظر %d دقيقة قبل الإرسال مرة أخرى."
 msgstr[5] "لقد أرسلت هذا بالفعل. انتظر %d دقيقة قبل الإرسال مرة أخرى."
 
-#: inc/seo.php:552
+#: inc/seo.php:600
 msgid "Release year of the title"
 msgstr "سنة إصدار العنوان"
 
-#: inc/seo.php:558
+#: inc/seo.php:606
 msgid "Movie or TV Series"
 msgstr "فيلم أو مسلسل"
 
@@ -1186,17 +1195,17 @@ msgstr "التذييل الأيسر"
 msgid "Footer Right"
 msgstr "التذييل الأيمن"
 
-#: inc/setup.php:132
+#: inc/setup.php:146
 msgid "Proudly powered by WordPress"
 msgstr "يعمل بكل فخر بواسطة WordPress"
 
 #. translators: 1: theme name, 2: theme author.
-#: inc/setup.php:135
+#: inc/setup.php:149
 msgid "Theme: %1$s by %2$s."
 msgstr "القالب: %1$s بواسطة %2$s."
 
 #. translators: %s: theme version.
-#: inc/setup.php:140
+#: inc/setup.php:154
 msgid "Version: %s"
 msgstr "الإصدار: %s"
 
@@ -1204,19 +1213,19 @@ msgstr "الإصدار: %s"
 msgid "View all results"
 msgstr "عرض كل النتائج"
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Creator"
 msgstr "المبتكر"
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Director"
 msgstr "المخرج"
 
-#: inc/template-tags.php:226
+#: inc/template-tags.php:297
 msgid "Stars"
 msgstr "بطولة"
 
-#: inc/template-tags.php:227
+#: inc/template-tags.php:298
 msgid "Tags"
 msgstr "الوسوم"
 
@@ -1445,20 +1454,21 @@ msgid "top imdb"
 msgstr "الأفضل على IMDb"
 
 #: template-parts/content/content-featured.php:40
-#: template-parts/content/content-loop.php:74
+#: template-parts/content/content-loop.php:75
+#: template-parts/watch/content-watch.php:14
 msgid "Watch Now"
 msgstr "شاهد الآن"
 
-#: template-parts/content/content-frontpage.php:27
+#: template-parts/content/content-frontpage.php:28
 msgid "Top search:"
 msgstr "الأكثر بحثاً:"
 
-#: template-parts/content/content-frontpage.php:33
+#: template-parts/content/content-frontpage.php:34
 msgid "Go to Homepage"
 msgstr "الانتقال إلى الصفحة الرئيسية"
 
 #. translators: %s: site name.
-#: template-parts/content/content-frontpage.php:41
+#: template-parts/content/content-frontpage.php:42
 msgid "Share %s to your friends!"
 msgstr "شارك %s مع أصدقائك!"
 
@@ -1466,12 +1476,12 @@ msgstr "شارك %s مع أصدقائك!"
 msgid "View more"
 msgstr "عرض المزيد"
 
-#: template-parts/content/content-loop.php:64
+#: template-parts/content/content-loop.php:65
 msgid "Scores:"
 msgstr "التقييم:"
 
 #. translators: 1: score, 2: number of votes.
-#: template-parts/content/content-loop.php:65
+#: template-parts/content/content-loop.php:66
 msgid "%1$s by %2$s reviews"
 msgstr "%1$s بناءً على %2$s مراجعة"
 

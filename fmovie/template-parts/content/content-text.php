@@ -8,11 +8,11 @@
 ?>
 <div class="container<?php echo empty( $args['narrow'] ) ? '' : ' sm'; ?>">
 	<div class="aside-wrapper">
-		<aside class="main">
+		<div class="main">
 			<section>
 				<div class="head">
 					<div class="start">
-						<h2 class="title"><i class="bi bi-file-play-fill"></i> <?php the_title(); ?></h2>
+						<h1 class="title"><i class="bi bi-file-play-fill"></i> <?php the_title(); ?></h1>
 					</div>
 				</div>
 				<div class="clearfix"></div>
@@ -28,6 +28,6 @@
 					<div class="clearfix"></div>
 				</div>
 			</section>
-		</aside>
+		</div>
 	</div>
 </div>

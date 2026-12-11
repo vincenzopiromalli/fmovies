@@ -13,6 +13,7 @@ $fmovie_tagline = get_bloginfo( 'description', 'display' );
 		<div class="i-head">
 			<?php if ( has_custom_logo() ) : ?>
 				<?php the_custom_logo(); ?>
+				<h1 class="sr-only"><?php echo esc_html( $fmovie_name ); ?></h1>
 			<?php elseif ( '' !== $fmovie_name ) : ?>
 				<h1 class="logo text-center d-block"><a href="<?php echo esc_url( home_url( '/home' ) ); ?>" rel="home"><?php echo esc_html( $fmovie_name ); ?></a></h1>
 			<?php endif; ?>
@@ -47,7 +48,7 @@ $fmovie_tagline = get_bloginfo( 'description', 'display' );
 			</div>
 		<?php endif; ?>
 		<div class="i-article" id="deschome">
-			<h3 class="heading"><?php echo esc_html( ucfirst( $fmovie_name ) . ' - ' . $fmovie_tagline ); ?></h3>
+			<h2 class="heading"><?php echo esc_html( ucfirst( $fmovie_name ) . ' - ' . $fmovie_tagline ); ?></h2>
 			<?php echo wp_kses_post( wpautop( DESCHOME ) ); ?>
 		</div>
 	</div>

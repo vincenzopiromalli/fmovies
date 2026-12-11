@@ -35,7 +35,7 @@ function fmovie_comment( WP_Comment $comment, array $args, int $depth ): void {
 				<span class="comment-avatar" aria-hidden="true"><?php echo esc_html( fmovie_comment_initial( $comment ) ); ?></span>
 			</div>
 			<div class="comment-body">
-				<h4 class="comment-author"><?php comment_author_link(); ?></h4>
+				<h3 class="comment-author"><?php comment_author_link(); ?></h3>
 				<span class="comment-date">
 					<?php
 					/* translators: 1: comment date, 2: comment time. */
@@ -85,7 +85,8 @@ add_filter( 'comment_form_default_fields', 'fmovie_comment_fields' );
  * @param array $defaults comment_form() defaults.
  */
 function fmovie_comment_form( array $defaults ): array {
-	$defaults['title_reply_after']    = "</h3>\n";
+	$defaults['title_reply_before']   = '<h2 id="reply-title" class="comment-reply-title h3">';
+	$defaults['title_reply_after']    = "</h2>\n";
 	$defaults['comment_notes_before'] = "\n" . '<div class="linea"></div>' . "\n";
 	$defaults['submit_field']         = '<p class="form-submit">%1$s %2$s</p>' . "\n";
 	$defaults['comment_field']        = '<p class="comment-form-comment"><label for="comment">Comment <span class="required">*</span></label><textarea placeholder="Comment" id="comment" name="comment" cols="45" rows="5" aria-required="true"></textarea></p>' . "\n";

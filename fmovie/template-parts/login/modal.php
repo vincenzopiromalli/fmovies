@@ -18,7 +18,7 @@ $fmovie_signup = fmovie_signup_enabled();
 				<div class="loginajax">
 					<form id="lostpasswordform" method="post" hidden>
 						<button type="button" class="close" data-dismiss="modal" aria-label="<?php esc_attr_e( 'Close', 'fmovie' ); ?>"><span>&times;</span></button>
-						<h4><?php esc_html_e( 'Forgot password', 'fmovie' ); ?></h4>
+						<h2><?php esc_html_e( 'Forgot password', 'fmovie' ); ?></h2>
 						<p class="text-gray2"><?php esc_html_e( 'We will send an email to your box, just follow that link to set your new password.', 'fmovie' ); ?></p>
 						<div class="form-group">
 							<div id="passstatus"></div>
@@ -37,7 +37,7 @@ $fmovie_signup = fmovie_signup_enabled();
 					<?php if ( $fmovie_signup ) : ?>
 					<form id="signupform" method="post" hidden>
 						<button type="button" class="close" data-dismiss="modal" aria-label="<?php esc_attr_e( 'Close', 'fmovie' ); ?>"><span>&times;</span></button>
-						<h4><?php esc_html_e( 'Account Sign Up', 'fmovie' ); ?></h4>
+						<h2><?php esc_html_e( 'Account Sign Up', 'fmovie' ); ?></h2>
 						<div class="form-group">
 							<div id="signupstatus"></div>
 							<div>
@@ -73,7 +73,7 @@ $fmovie_signup = fmovie_signup_enabled();
 					<?php endif; ?>
 					<form id="loginform" method="post">
 						<button type="button" class="close" data-dismiss="modal" aria-label="<?php esc_attr_e( 'Close', 'fmovie' ); ?>"><span>&times;</span></button>
-						<h4><?php esc_html_e( 'Welcome back!', 'fmovie' ); ?></h4>
+						<h2><?php esc_html_e( 'Welcome back!', 'fmovie' ); ?></h2>
 						<div class="form-group">
 							<div class="loginstatus"></div>
 							<div>

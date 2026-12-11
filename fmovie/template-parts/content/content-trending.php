@@ -14,7 +14,7 @@ $fmovie_query = fmovie_section_query( 'trending' );
 <section id="trending">
 	<div class="container">
 		<div class="head d-flex justify-content-center w-100 mb-4 pt-4">
-			<h5><i class="bi bi-fire"></i> <?php esc_html_e( 'Trending Now', 'fmovie' ); ?> <i class="bi bi-fire"></i></h5>
+			<h2 class="h5"><i class="bi bi-fire"></i> <?php esc_html_e( 'Trending Now', 'fmovie' ); ?> <i class="bi bi-fire"></i></h2>
 		</div>
 		<div class="body">
 			<div class="slider" id="trend" data-group="2">
@@ -24,7 +24,7 @@ $fmovie_query = fmovie_section_query( 'trending' );
 						$fmovie_query->the_post();
 						?>
 						<div class="slide">
-							<a href="<?php the_permalink(); ?>"<?php fmovie_backdrop( 'w780' ); ?>>
+							<a href="<?php the_permalink(); ?>"<?php fmovie_backdrop( 'w780', true, FMOVIE_BACKDROP_CARD_SMALL ); ?>>
 								<?php the_title( '<div class="title">', '</div>' ); ?>
 								<div class="genre"><?php fmovie_genre_labels(); ?></div>
 							</a>

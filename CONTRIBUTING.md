@@ -4,7 +4,7 @@ Thanks for taking the time to help.
 
 ## Before you open an issue
 
-- **Setup questions are not answered in issues.** Installing and configuring the theme is covered step by step in the [setup guide](https://vincenzopiromalli.github.io/fmovies/guide/) (also inside `fmovies-5.0.1-package.zip`). Please read it first.
+- **Setup questions are not answered in issues.** Installing and configuring the theme is covered step by step in the [setup guide](https://vincenzopiromalli.github.io/fmovies/guide/) (also inside `fmovies-5.0.2-package.zip`). Please read it first.
 - **Servers are not discussed here.** The theme ships with no player server, and which servers a site uses is up to its owner. Issues asking for server addresses are closed.
 - Search the existing issues: your problem may already be known.
 

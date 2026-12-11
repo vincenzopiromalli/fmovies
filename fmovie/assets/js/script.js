@@ -101,6 +101,13 @@
 	});
 	document.addEventListener("modal:hide", closeModal);
 
+	on("keydown", '[role="button"]', (event, button) => {
+		if (event.target === button && (event.key === "Enter" || event.key === " ")) {
+			event.preventDefault();
+			button.click();
+		}
+	});
+
 	on("click", '[data-toggle="collapse"]', (event, button) => {
 		const target = find(button.dataset.target);
 
@@ -347,17 +354,43 @@
 		}
 	});
 
+	const smallScreen = window.matchMedia("(max-width: 767.98px)");
+	let nearbyToo = false;
+
 	const backgrounds = new IntersectionObserver(
 		(entries) => {
-			entries.forEach((entry) => {
-				if (entry.isIntersecting) {
-					entry.target.style.backgroundImage = `url("${entry.target.dataset.bg}")`;
-					backgrounds.unobserve(entry.target);
+			entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
+				if (isIntersecting && (intersectionRatio > 0 || nearbyToo)) {
+					const { bg, bgS } = target.dataset;
+
+					target.style.backgroundImage = `url("${bgS && smallScreen.matches ? bgS : bg}")`;
+					target.removeAttribute("data-bg");
+					backgrounds.unobserve(target);
 				}
 			});
 		},
 		{ rootMargin: "300px" },
 	);
 
-	findAll("[data-bg]").forEach((element) => backgrounds.observe(element));
+	const watchBackgrounds = () => {
+		findAll("[data-bg]").forEach((element) => {
+			backgrounds.unobserve(element);
+			backgrounds.observe(element);
+		});
+	};
+
+	watchBackgrounds();
+
+	const NEARBY_EVENTS = ["pointerdown", "keydown", "scroll", "touchstart"];
+
+	const loadNearby = () => {
+		if (!nearbyToo) {
+			nearbyToo = true;
+			NEARBY_EVENTS.forEach((type) => window.removeEventListener(type, loadNearby));
+			watchBackgrounds();
+		}
+	};
+
+	NEARBY_EVENTS.forEach((type) => window.addEventListener(type, loadNearby, { passive: true }));
+	setTimeout(loadNearby, 8000);
 })();

@@ -26,7 +26,7 @@ $fmovie_release = get_post_meta( get_the_ID(), 'release_date', true );
 			<div id="report_modal_body">
 				<div class="wprc-form">
 					<div class="form-group">
-						<h5 class="text-primary name"><?php the_title(); ?><?php echo $fmovie_release ? ' (' . esc_html( $fmovie_release ) . ')' : ''; ?></h5>
+						<h2 class="h5 text-primary name"><?php the_title(); ?><?php echo $fmovie_release ? ' (' . esc_html( $fmovie_release ) . ')' : ''; ?></h2>
 						<span class="episode text-muted"><?php fmovie_type_label(); ?></span>
 					</div>
 					<div class="form-group">

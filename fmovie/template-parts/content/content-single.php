@@ -19,9 +19,9 @@ $fmovie_share = 1 === (int) get_option( 'admin_sharebuttons' );
 		<?php endif; ?>
 		<?php get_template_part( 'template-parts/watch/content', 'servers' ); ?>
 		<div class="aside-wrapper info-ep">
-			<aside class="main">
+			<div class="main">
 				<section id="w-info">
-					<div class="poster post-thumbnail"><?php fmovie_poster(); ?></div>
+					<div class="poster post-thumbnail"><?php fmovie_poster( 'page' ); ?></div>
 					<div class="info">
 						<div class="rating-box">
 							<?php echo fmovie_rating_shortcode( array() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
@@ -45,16 +45,16 @@ $fmovie_share = 1 === (int) get_option( 'admin_sharebuttons' );
 						</dl>
 					</div>
 				</section>
-			</aside>
+			</div>
 			<?php get_template_part( 'template-parts/watch/content', fmovie_is_tv() ? 'episodes' : 'folder' ); ?>
 		</div>
 		<div class="aside-wrapper mt-5">
-			<aside class="main">
+			<div class="main">
 				<?php
 				get_template_part( 'template-parts/content/content', 'feature' );
 				comments_template();
 				?>
-			</aside>
+			</div>
 			<aside class="sidebar">
 				<?php get_template_part( 'template-parts/content/content', 'recommended' ); ?>
 			</aside>

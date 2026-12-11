@@ -11,7 +11,7 @@
 	<div class="container watch-page">
 		<div class="player-main">
 			<div id="player">
-				<div class="btn-watchnow" id="play"><i class="bi bi-play-circle-fill"></i></div>
+				<div class="btn-watchnow" id="play" role="button" tabindex="0" aria-label="<?php esc_attr_e( 'Watch Now', 'fmovie' ); ?>"><i class="bi bi-play-circle-fill"></i></div>
 				<?php echo fmovie_player_frame(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup. ?>
 			</div>
 		</div>

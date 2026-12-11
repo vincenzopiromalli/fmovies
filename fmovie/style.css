@@ -5,7 +5,7 @@ Author: fr0zen
 Author URI: https://fr0zen.store
 Description: Created with bootstrap front-end framework libraries, mobile friendly, fast, lightweight and functional template with built-in TMDB premium importer, allows you to create a movies, tv series & anime database.
 Tags: full-width-template, one-column, featured-images, footer-widgets, theme-options, threaded-comments, grid-layout, entertainment
-Version: 5.0.1
+Version: 5.0.2
 Tested up to: 7.2
 Requires PHP: 8.0
 License: All rights reserved
@@ -455,7 +455,7 @@ table {
 caption {
 	padding-top: 0.75rem;
 	padding-bottom: 0.75rem;
-	color: #7b7b7b;
+	color: #868686;
 	text-align: left;
 	caption-side: bottom;
 }
@@ -1714,7 +1714,7 @@ a.badge:hover {
 }
 
 .alert-light {
-	color: #7b7b7b;
+	color: #868686;
 	background-color: #f7f7f7;
 	border-color: #f7f7f7;
 }
@@ -2482,6 +2482,10 @@ a.close.disabled {
 	width: 100% !important;
 }
 
+.h-auto {
+	height: auto;
+}
+
 .mb-0 {
 	margin-bottom: 0 !important;
 }
@@ -2592,7 +2596,7 @@ a.text-danger:hover {
 }
 
 .text-muted {
-	color: #7b7b7b !important;
+	color: #868686 !important;
 }
 
 .visible {
@@ -2780,7 +2784,7 @@ button.btn-lg > i {
 	border-radius: 50%;
 	width: 3px;
 	height: 3px;
-	background: #7b7b7b;
+	background: #868686;
 	vertical-align: middle;
 	margin-right: 5px;
 	margin-left: 2px;
@@ -2836,6 +2840,7 @@ header .wrapper .start {
 header .wrapper .start .logo img {
 	height: 2.3rem;
 	max-width: 107px;
+	object-fit: contain;
 }
 
 header .wrapper .start #menu-toggler {
@@ -3122,6 +3127,7 @@ main .sidebar > *:last-child {
 	height: 100%;
 	left: 0;
 	top: 0;
+	object-fit: cover;
 }
 
 .scaff.items .item .info {
@@ -3155,7 +3161,7 @@ main .sidebar > *:last-child {
 
 .head-popup.items .item .meta {
 	font-size: 0.9rem;
-	color: #7b7b7b;
+	color: #868686;
 }
 
 .head-popup.items .item .meta .status {
@@ -3287,6 +3293,7 @@ main .sidebar > *:last-child {
 	width: 100%;
 	height: 100%;
 	z-index: 0;
+	object-fit: cover;
 }
 
 .movies.items .item .poster:hover a:after,
@@ -3407,7 +3414,7 @@ main .sidebar > *:last-child {
 }
 
 .top9.items .item .info > div {
-	color: #7b7b7b;
+	color: #868686;
 	font-size: 0.8rem;
 }
 
@@ -3583,6 +3590,7 @@ details.card > summary::-webkit-details-marker {
 
 #featured .slide {
 	position: relative;
+	background-image: var(--bg);
 	background-size: cover;
 	background-position: center;
 	overflow: hidden;
@@ -4082,6 +4090,10 @@ section .head .end .btn-outline-body-color:hover {
 	margin-left: 0;
 }
 
+#page-favorites {
+	min-height: 60vh;
+}
+
 #page-favorites .item[hidden] {
 	display: none;
 }
@@ -4130,6 +4142,7 @@ section .head .end .btn-outline-body-color:hover {
 	top: 0;
 	left: 0;
 	opacity: 0.6;
+	background-image: var(--bg);
 	background-repeat: no-repeat;
 	background-position: center 25%;
 	background-size: cover;
@@ -4352,6 +4365,9 @@ section .head .end .btn-outline-body-color:hover {
 	border-radius: 0.5rem;
 	overflow: hidden;
 	max-width: 280px;
+	height: auto;
+	aspect-ratio: 2 / 3;
+	object-fit: cover;
 }
 
 #w-info .info {
@@ -4548,7 +4564,7 @@ section .head .end .btn-outline-body-color:hover {
 }
 
 #episodes .body > ul > li a {
-	color: rgba(255, 255, 255, 0.4);
+	color: rgba(255, 255, 255, 0.5);
 	font-size: 0.9rem;
 	padding: 0.6rem 1.2rem;
 	display: block;
@@ -5012,7 +5028,7 @@ section .head .end .btn-outline-body-color:hover {
 }
 
 body.home main {
-	background: url(./assets/img/intro.jpg) no-repeat;
+	background: url(./assets/img/intro.webp) no-repeat;
 	background-size: cover;
 	background-position: center top;
 	background-attachment: fixed;
@@ -5058,6 +5074,7 @@ body.home main > div .i-wrapper .i-head .logo {
 body.home main > div .i-wrapper .i-head .logo img {
 	height: 4rem;
 	max-width: 147px;
+	object-fit: contain;
 }
 
 body.home main > div .i-wrapper .i-head .logo a {
@@ -5097,7 +5114,7 @@ body.home main > div .i-wrapper .i-head .topsearch a {
 
 body.home main > div .i-wrapper .i-head .topsearch a:after {
 	content: ",";
-	color: #7b7b7b;
+	color: #868686;
 }
 
 body.home main > div .i-wrapper .i-head .topsearch a:last-child:after {
@@ -5144,12 +5161,13 @@ body.home main > div .i-wrapper .i-article .heading {
 #error img {
 	width: 100%;
 	max-width: 500px;
+	height: auto;
 }
 
 footer {
 	margin-top: 4rem;
 	padding-top: 13rem;
-	background: url(./assets/img/footer.jpg) no-repeat #101010;
+	background: url(./assets/img/footer.webp) no-repeat #101010;
 	background-position: center;
 	background-size: cover;
 	font-size: 1rem;
@@ -5208,6 +5226,8 @@ footer .body .start > ul li + li {
 
 footer .body .end > ul li a,
 footer .body .start > ul li a {
+	display: inline-block;
+	line-height: 24px;
 	color: rgba(236, 236, 236, 0.4);
 	font-weight: 300;
 	font-size: 0.9em;
@@ -5388,12 +5408,12 @@ footer .abs .bottom-text {
 }
 
 .hover-card-body .info .body .meta > div span:first-child {
-	color: #7b7b7b;
+	color: #868686;
 }
 
 .hover-card-body .info .body .desc {
 	margin-top: 1rem;
-	color: #7b7b7b;
+	color: #868686;
 	display: -webkit-box;
 	-webkit-line-clamp: 4;
 	-webkit-box-orient: vertical;
@@ -5536,6 +5556,10 @@ footer .abs .bottom-text {
 		height: auto;
 		max-height: 250px;
 		overflow: auto;
+	}
+
+	.aside-wrapper.info-ep #episodes.tv .body {
+		height: 250px;
 	}
 
 	.aside-wrapper.info-ep #episodes .body .episodes {
@@ -5883,6 +5907,11 @@ footer .abs .bottom-text {
 		box-shadow: 1px 0 200px 200px var(--nero);
 	}
 
+	#featured .slide,
+	#player-wrapper .player-bg {
+		background-image: var(--bg-s, var(--bg));
+	}
+
 	#w-info .info {
 		padding: 15rem 1rem 0;
 	}
@@ -6145,7 +6174,7 @@ footer .abs .bottom-text {
 	color: #939ba2;
 }
 
-#comments > h4 {
+#comments > h2 {
 	margin-bottom: 10px;
 	color: #e9ecef;
 	font-weight: 300;
@@ -6166,14 +6195,14 @@ footer .abs .bottom-text {
 }
 
 #commentform > p.comment-notes {
-	color: #7b7b7b;
+	color: #868686;
 	font-size: 12px;
 	font-weight: 300;
 	margin-bottom: 10px;
 }
 
 #commentform > p.comment-form-cookies-consent > label {
-	color: #7b7b7b;
+	color: #868686;
 	font-size: 12px;
 	font-weight: 300;
 }
@@ -6275,8 +6304,8 @@ p.comment-form-comment > label {
 	padding: 5px;
 }
 
-h4.comment-author,
-h4.comment-author a {
+h3.comment-author,
+h3.comment-author a {
 	color: #f8f9fa;
 	font-size: 1.1em !important;
 	font-weight: 400;
@@ -6294,7 +6323,7 @@ h4.comment-author a {
 }
 
 .comment-date {
-	color: #7b7b7b;
+	color: #868686;
 	font-size: 12px;
 	font-weight: 300;
 	display: block;
@@ -6498,19 +6527,19 @@ h4.comment-author a {
 }
 
 ::-webkit-input-placeholder {
-	color: #7b7b7b;
+	color: #868686;
 }
 
 :-moz-placeholder {
-	color: #7b7b7b;
+	color: #868686;
 }
 
 ::-moz-placeholder {
-	color: #7b7b7b;
+	color: #868686;
 }
 
 :-ms-input-placeholder {
-	color: #7b7b7b;
+	color: #868686;
 }
 
 footer .widget ul li.page_item a:after {
@@ -6716,7 +6745,7 @@ footer .logo_txt {
 	overflow: auto;
 	background: #111;
 	outline: 0;
-	color: #7b7b7b;
+	color: #868686;
 	border-radius: 0.3rem;
 	border: 1px solid #495057;
 }
@@ -6737,7 +6766,7 @@ footer .logo_txt {
 	justify-content: space-between;
 	gap: 0.5rem;
 	margin-bottom: 0;
-	color: #7b7b7b;
+	color: #868686;
 	list-style: none;
 }
 
@@ -6776,7 +6805,7 @@ footer .logo_txt {
 .sidebar .widget > ul > li.cat-item > a > span.cat-count {
 	float: right;
 	font-style: normal;
-	color: #7b7b7b;
+	color: #868686;
 	font-size: 0.8rem;
 }
 
@@ -7083,7 +7112,7 @@ header .wrapper .start #menu > ul > li > a:not([href]):not([class]) {
 }
 
 .wprc-content .thank-you {
-	color: #7b7b7b !important;
+	color: #868686 !important;
 	font-size: 13.5px !important;
 	text-align: center !important;
 }
@@ -7115,9 +7144,9 @@ header .wrapper .start #menu > ul > li > a:not([href]):not([class]) {
 	box-shadow: none;
 }
 
-#signupform > h4,
-#loginform > h4,
-#lostpasswordform > h4 {
+#signupform > h2,
+#loginform > h2,
+#lostpasswordform > h2 {
 	font-size: 2.3rem;
 	color: rgb(236, 236, 236);
 	font-weight: 400;
@@ -7193,6 +7222,8 @@ footer .body .start > ul li::after {
 }
 
 .user-rating .stars > * {
+	min-width: 24px;
+	min-height: 24px;
 	padding: 0;
 	border: 0;
 	background: none;
@@ -7323,4 +7354,12 @@ footer .body .start > ul li::after {
 .wp-caption-text {
 }
 .gallery-caption {
+}
+
+@supports (-webkit-touch-callout: none) {
+	input,
+	select,
+	textarea {
+		font-size: 16px !important;
+	}
 }

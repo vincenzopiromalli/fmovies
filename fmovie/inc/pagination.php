@@ -19,13 +19,15 @@ add_filter( 'previous_posts_link_attributes', fn(): string => 'class="prev" rel=
  */
 function fmovie_page_link( int $page, string $label, string $rel = '' ): string {
 	$names = array(
-		'prev' => 'Previous',
-		'next' => 'Next',
+		'first' => __( 'First page', 'fmovie' ),
+		'prev'  => __( 'Previous', 'fmovie' ),
+		'next'  => __( 'Next', 'fmovie' ),
+		'last'  => __( 'Last page', 'fmovie' ),
 	);
 
 	return sprintf(
 		'<li class="page-item"><a class="page-link%s" href="%s"%s%s>%s</a></li>' . "\n",
-		isset( $names[ $rel ] ) ? ' ' . $rel : '',
+		in_array( $rel, array( 'prev', 'next' ), true ) ? ' ' . $rel : '',
 		esc_url( get_pagenum_link( $page ) ),
 		$rel ? ' rel="' . esc_attr( $rel ) . '"' : '',
 		isset( $names[ $rel ] ) ? ' aria-label="' . esc_attr( $names[ $rel ] ) . '"' : '',

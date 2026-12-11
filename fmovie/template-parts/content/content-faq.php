@@ -18,7 +18,7 @@ $fmovie_first = true;
 	<?php foreach ( $fmovie_faq as $fmovie_question => $fmovie_answer ) : ?>
 		<details class="card" name="faq"<?php echo $fmovie_first ? ' open' : ''; ?>>
 			<summary class="card-header p-2">
-				<h5 class="mb-0"><span class="btn btn-link"><?php echo esc_html( $fmovie_question ); ?></span></h5>
+				<h2 class="h5 mb-0"><span class="btn btn-link"><?php echo esc_html( $fmovie_question ); ?></span></h2>
 			</summary>
 			<div class="card-body"><?php echo esc_html( $fmovie_answer ); ?></div>
 		</details>

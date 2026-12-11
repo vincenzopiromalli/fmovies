@@ -2,9 +2,9 @@
 # This file is distributed under the Regular.
 msgid ""
 msgstr ""
-"Project-Id-Version: fmovie 5.0.1\n"
+"Project-Id-Version: fmovie 5.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
-"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"POT-Creation-Date: 2026-12-11T14:12:59+00:00\n"
 "PO-Revision-Date: 2026-12-10 22:00+0000\n"
 "Last-Translator: FMovies\n"
 "Language-Team: FMovies\n"
@@ -68,12 +68,13 @@ msgstr "1 комментарий"
 msgid "Comments"
 msgstr "Комментарии"
 
-#: comments.php:33 template-parts/content/content-featured.php:55
+#: comments.php:33 inc/pagination.php:23
+#: template-parts/content/content-featured.php:55
 #: template-parts/content/content-trending.php:40
 msgid "Previous"
 msgstr "Назад"
 
-#: comments.php:34 inc/importer.php:196
+#: comments.php:34 inc/importer.php:196 inc/pagination.php:24
 #: template-parts/content/content-featured.php:56
 #: template-parts/content/content-trending.php:39
 msgid "Next"
@@ -141,13 +142,13 @@ msgid "Reply"
 msgstr "Ответить"
 
 #: inc/core.php:139 inc/editor.php:33 inc/filters.php:418 inc/importer.php:180
-#: inc/template-tags.php:224
+#: inc/template-tags.php:295
 msgid "Year"
 msgstr "Год"
 
 #: inc/core.php:140 inc/filters.php:412 inc/importer.php:182
-#: inc/template-tags.php:223 inc/widgets.php:48 inc/widgets.php:61
-#: template-parts/content/content-loop.php:60
+#: inc/template-tags.php:294 inc/widgets.php:48 inc/widgets.php:61
+#: template-parts/content/content-loop.php:61
 msgid "Genre"
 msgstr "Жанр"
 
@@ -164,7 +165,7 @@ msgid "Score"
 msgstr "Оценка"
 
 #: inc/core.php:170 inc/editor.php:174 inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/template-tags.php:96
 msgid "TV"
 msgstr "Сериал"
 
@@ -329,7 +330,7 @@ msgid "Embed URL"
 msgstr "URL для встраивания"
 
 #: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
-#: template-parts/content/content-loop.php:15
+#: template-parts/content/content-loop.php:16
 msgid "Remove"
 msgstr "Удалить"
 
@@ -355,8 +356,8 @@ msgstr "Сервер %s"
 msgid "Link %s"
 msgstr "Ссылка %s"
 
-#: inc/editor.php:173 inc/seo.php:556 inc/suggestions.php:90
-#: inc/template-tags.php:83
+#: inc/editor.php:173 inc/seo.php:604 inc/suggestions.php:90
+#: inc/template-tags.php:96
 msgid "Movie"
 msgstr "Фильм"
 
@@ -529,12 +530,12 @@ msgstr "Поиск..."
 msgid "Movies"
 msgstr "Фильмы"
 
-#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:556
+#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:604
 #: pages/favorites.php:22 template-parts/content/content-tabs.php:15
 msgid "TV Series"
 msgstr "Сериалы"
 
-#: inc/filters.php:415 inc/template-tags.php:222 inc/template-tags.php:234
+#: inc/filters.php:415 inc/template-tags.php:293 inc/template-tags.php:305
 msgid "Country"
 msgstr "Страна"
 
@@ -1086,7 +1087,15 @@ msgstr "У вас нет прав на это действие."
 msgid "The settings are back to their default values."
 msgstr "Настройки возвращены к значениям по умолчанию."
 
-#: inc/queries.php:118 pages/favorites.php:14 pages/favorites.php:20
+#: inc/pagination.php:22
+msgid "First page"
+msgstr "Первая страница"
+
+#: inc/pagination.php:25
+msgid "Last page"
+msgstr "Последняя страница"
+
+#: inc/queries.php:121 pages/favorites.php:14 pages/favorites.php:20
 msgid "All"
 msgstr "Все"
 
@@ -1139,7 +1148,7 @@ msgid "Copyright Infringement"
 msgstr "Нарушение авторских прав"
 
 #. translators: %d: minutes left.
-#: inc/report.php:42 inc/styles.php:68
+#: inc/report.php:42 inc/styles.php:77
 msgid "You already sent a report. You can send another one in %d min."
 msgstr "Вы уже отправили жалобу. Следующую можно отправить через %d мин."
 
@@ -1151,7 +1160,7 @@ msgstr "Жалоба не должна быть пустой."
 msgid "The report could not be sent, please try again later."
 msgstr "Не удалось отправить жалобу, попробуйте позже."
 
-#: inc/report.php:74 inc/styles.php:69
+#: inc/report.php:74 inc/styles.php:78
 #: template-parts/watch/content-report.php:24
 msgid "Thanks for your report!"
 msgstr "Спасибо за ваше сообщение!"
@@ -1168,11 +1177,11 @@ msgstr[1] ""
 msgstr[2] ""
 "Вы уже отправили эту форму. Подождите %d минут перед повторной отправкой."
 
-#: inc/seo.php:552
+#: inc/seo.php:600
 msgid "Release year of the title"
 msgstr "Год выхода тайтла"
 
-#: inc/seo.php:558
+#: inc/seo.php:606
 msgid "Movie or TV Series"
 msgstr "Фильм или сериал"
 
@@ -1188,17 +1197,17 @@ msgstr "Подвал слева"
 msgid "Footer Right"
 msgstr "Подвал справа"
 
-#: inc/setup.php:132
+#: inc/setup.php:146
 msgid "Proudly powered by WordPress"
 msgstr "Сайт работает на WordPress"
 
 #. translators: 1: theme name, 2: theme author.
-#: inc/setup.php:135
+#: inc/setup.php:149
 msgid "Theme: %1$s by %2$s."
 msgstr "Тема: %1$s, автор: %2$s."
 
 #. translators: %s: theme version.
-#: inc/setup.php:140
+#: inc/setup.php:154
 msgid "Version: %s"
 msgstr "Версия: %s"
 
@@ -1206,19 +1215,19 @@ msgstr "Версия: %s"
 msgid "View all results"
 msgstr "Показать все результаты"
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Creator"
 msgstr "Создатель"
 
-#: inc/template-tags.php:225
+#: inc/template-tags.php:296
 msgid "Director"
 msgstr "Режиссёр"
 
-#: inc/template-tags.php:226
+#: inc/template-tags.php:297
 msgid "Stars"
 msgstr "В ролях"
 
-#: inc/template-tags.php:227
+#: inc/template-tags.php:298
 msgid "Tags"
 msgstr "Теги"
 
@@ -1447,20 +1456,21 @@ msgid "top imdb"
 msgstr "топ IMDb"
 
 #: template-parts/content/content-featured.php:40
-#: template-parts/content/content-loop.php:74
+#: template-parts/content/content-loop.php:75
+#: template-parts/watch/content-watch.php:14
 msgid "Watch Now"
 msgstr "Смотреть"
 
-#: template-parts/content/content-frontpage.php:27
+#: template-parts/content/content-frontpage.php:28
 msgid "Top search:"
 msgstr "Часто ищут:"
 
-#: template-parts/content/content-frontpage.php:33
+#: template-parts/content/content-frontpage.php:34
 msgid "Go to Homepage"
 msgstr "Перейти на главную"
 
 #. translators: %s: site name.
-#: template-parts/content/content-frontpage.php:41
+#: template-parts/content/content-frontpage.php:42
 msgid "Share %s to your friends!"
 msgstr "Расскажите друзьям о %s!"
 
@@ -1468,12 +1478,12 @@ msgstr "Расскажите друзьям о %s!"
 msgid "View more"
 msgstr "Показать ещё"
 
-#: template-parts/content/content-loop.php:64
+#: template-parts/content/content-loop.php:65
 msgid "Scores:"
 msgstr "Оценка:"
 
 #. translators: 1: score, 2: number of votes.
-#: template-parts/content/content-loop.php:65
+#: template-parts/content/content-loop.php:66
 msgid "%1$s by %2$s reviews"
 msgstr "%1$s (оценок: %2$s)"
 

@@ -85,8 +85,9 @@ function fmovie_meta_ranking_query( string $meta_key ): WP_Query {
  *
  * @param WP_Query $query      Listing query.
  * @param string   $empty_text Shown when there are no results.
+ * @param int      $eager      How many posters at the top of the page load at once.
  */
-function fmovie_render_items( WP_Query $query, string $empty_text = '' ): void {
+function fmovie_render_items( WP_Query $query, string $empty_text = '', int $eager = 0 ): void {
 	if ( ! $query->have_posts() ) {
 		if ( '' !== $empty_text ) {
 			echo '<div class="no-item text-center p-5">' . esc_html( $empty_text ) . '</div>';
@@ -96,7 +97,9 @@ function fmovie_render_items( WP_Query $query, string $empty_text = '' ): void {
 
 	while ( $query->have_posts() ) {
 		$query->the_post();
-		get_template_part( 'template-parts/content/content', 'loop' );
+
+		$load = 0 === $query->current_post ? 'first' : 'eager';
+		get_template_part( 'template-parts/content/content', 'loop', array( 'load' => $query->current_post < $eager ? $load : 'lazy' ) );
 	}
 	wp_reset_postdata();
 }
@@ -195,6 +198,17 @@ function fmovie_section_query( $section, $count = 0, $options = array() ) {
 	}
 
 	return new WP_Query( $args );
+}
+
+/**
+ * Titles of the home slider, asked once: the page head needs the first one too.
+ */
+function fmovie_slider_query(): WP_Query {
+	static $query = null;
+
+	$query ??= fmovie_section_query( 'slider', 6 );
+
+	return $query;
 }
 
 /**

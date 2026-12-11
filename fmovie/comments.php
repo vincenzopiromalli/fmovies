@@ -13,7 +13,7 @@ if ( post_password_required() ) {
 ?>
 <section id="comments" class="comments-area bl">
 	<?php if ( have_comments() ) : ?>
-		<h4 class="comments-title"><?php comments_number( esc_html__( 'No Comments', 'fmovie' ), esc_html__( '1 Comment', 'fmovie' ), '% ' . esc_html__( 'Comments', 'fmovie' ) ); ?></h4>
+		<h2 class="comments-title"><?php comments_number( esc_html__( 'No Comments', 'fmovie' ), esc_html__( '1 Comment', 'fmovie' ), '% ' . esc_html__( 'Comments', 'fmovie' ) ); ?></h2>
 		<span class="title-line"></span>
 		<ol class="comment-list">
 			<?php

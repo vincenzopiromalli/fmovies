@@ -10,7 +10,7 @@ if ( 1 !== (int) get_option( 'admin_slider' ) ) {
 	return;
 }
 
-$fmovie_query = fmovie_section_query( 'slider', 6 );
+$fmovie_query = fmovie_slider_query();
 ?>
 <div class="slider" id="featured" data-autoplay="15000">
 	<div class="slider-track">

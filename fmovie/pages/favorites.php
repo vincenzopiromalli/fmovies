@@ -29,11 +29,11 @@ $fmovie_labels = array(
 ?>
 <div class="container">
 	<div class="aside-wrapper fav-wrapper">
-		<aside class="main">
+		<div class="main">
 			<section>
 				<div class="head">
 					<div class="start">
-						<h2 class="title"><i class="bi bi-file-play-fill"></i> <?php the_title(); ?></h2>
+						<h1 class="title"><i class="bi bi-file-play-fill"></i> <?php the_title(); ?></h1>
 					</div>
 				</div>
 				<div class="clearfix"></div>
@@ -42,7 +42,7 @@ $fmovie_labels = array(
 					<p class="fav-none alert alert-dark p-5 m-5" hidden><?php esc_html_e( 'No favorites match these filters.', 'fmovie' ); ?></p>
 				</div>
 			</section>
-		</aside>
+		</div>
 		<aside class="sidebar">
 			<section class="fav-tools">
 				<div class="head">

@@ -517,6 +517,28 @@ function fmovie_yoast_schema_pieces( $pieces, $context ) {
 add_filter( 'wpseo_schema_graph_pieces', 'fmovie_yoast_schema_pieces', 11, 2 );
 
 /**
+ * Social image of a title: its poster, when Yoast SEO has none of its own.
+ * Yoast SEO stores a title's data when the post is created, before the theme
+ * sets the poster, and does not see the poster arrive afterwards.
+ *
+ * @param mixed $images Yoast SEO Open Graph images.
+ * @return mixed
+ */
+function fmovie_yoast_social_image( $images ) {
+	if ( ! is_singular( 'post' ) || ! is_object( $images ) || ! method_exists( $images, 'has_images' ) || $images->has_images() ) {
+		return $images;
+	}
+
+	$thumb = (int) get_post_thumbnail_id( get_queried_object_id() );
+	if ( $thumb ) {
+		$images->add_image_by_id( $thumb );
+	}
+
+	return $images;
+}
+add_filter( 'wpseo_add_opengraph_additional_images', 'fmovie_yoast_social_image' );
+
+/**
  * Without Yoast SEO, the theme prints the same data itself.
  */
 function fmovie_print_title_schema(): void {
@@ -529,6 +551,32 @@ function fmovie_print_title_schema(): void {
 	printf( '<script type="application/ld+json">%s</script>' . "\n", wp_json_encode( $data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) );
 }
 add_action( 'wp_head', 'fmovie_print_title_schema' );
+
+/**
+ * Without an SEO plugin, the theme prints a short page description itself:
+ * the plot of a title, the description of a genre, else the site tagline.
+ */
+function fmovie_meta_description(): void {
+	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || defined( 'SEOPRESS_VERSION' ) ) {
+		return;
+	}
+
+	$text = '';
+
+	if ( is_singular() && ! is_front_page() ) {
+		$text = get_the_excerpt( get_queried_object_id() );
+	} elseif ( is_category() || is_tag() || is_tax() ) {
+		$text = term_description();
+	}
+
+	$text = trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( (string) $text ) ) );
+	$text = '' !== $text ? $text : get_bloginfo( 'description', 'display' );
+
+	if ( '' !== $text ) {
+		echo '<meta name="description" content="' . esc_attr( wp_html_excerpt( $text, 160, '…' ) ) . '">' . "\n";
+	}
+}
+add_action( 'wp_head', 'fmovie_meta_description', 1 );
 
 /*
  * ---------------------------------------------------------------------------

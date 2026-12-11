@@ -2,7 +2,8 @@
 /**
  * A title in the grids: poster, short facts and the card shown on hover.
  *
- * Argument "favorite": the card of the Favorites page, with a remove button.
+ * Arguments: "favorite" (the card of the Favorites page, with a remove
+ * button), "load" (how the poster loads, see fmovie_poster()).
  *
  * @package fmovie
  */
@@ -18,7 +19,7 @@ $fmovie_favorite = ! empty( $args['favorite'] );
 <?php endif; ?>
 	<?php fmovie_quality_badge(); ?>
 	<div class="poster">
-		<a href="<?php the_permalink(); ?>" rel="bookmark"><?php fmovie_poster(); ?></a>
+		<a href="<?php the_permalink(); ?>" rel="bookmark"><?php fmovie_poster( 'card', $args['load'] ?? 'lazy' ); ?></a>
 	</div>
 	<div class="meta">
 		<div>

@@ -4,7 +4,7 @@ Author: fr0zen
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 5.0.1
+Stable tag: 5.0.2
 License: All rights reserved
 License URI: https://github.com/vincenzopiromalli/fmovies/blob/main/LICENSE
 
@@ -51,6 +51,20 @@ The Movie Database.
 - Behind Cloudflare or another proxy, add to wp-config.php the header that
   carries the visitor address, for example:
   define( 'FMOVIE_TRUSTED_IP_HEADER', 'HTTP_CF_CONNECTING_IP' );
+
+# Changelog 5.0.2
+
+- Updated: PageSpeed and Lighthouse: posters and backdrops load in the size
+  each screen needs, the picture at the top of a page loads first, theme
+  images are WebP; phones download far less.
+- Updated: Accessibility: one main heading per page with the others in order,
+  zoom allowed on phones, larger footer links, labels on the page links, and
+  the player toolbar works from the keyboard.
+- Updated: Without an SEO plugin the theme prints a page description itself.
+- Fixed: With Yoast SEO, imported titles share their poster on social media
+  instead of the site's default image.
+- Fixed: The title page and the Favorites page no longer jump while loading.
+- Fixed: Posters and the logo keep their proportions instead of stretching.
 
 # Changelog 5.0.1
 

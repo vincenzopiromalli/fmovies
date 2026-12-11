@@ -62,7 +62,7 @@ function fmovie_faq_details_markup( string $content, array $block ): string {
 	$answer   = trim( $match[2] );
 
 	return sprintf(
-		'<details class="card" name="faq"%s><summary class="card-header p-2"><h5 class="mb-0"><span class="btn btn-link">%s</span></h5></summary><div class="card-body">%s</div></details>',
+		'<details class="card" name="faq"%s><summary class="card-header p-2"><h2 class="h5 mb-0"><span class="btn btn-link">%s</span></h2></summary><div class="card-body">%s</div></details>',
 		$open,
 		$question,
 		$answer
