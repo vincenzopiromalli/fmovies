@@ -1,0 +1,19 @@
+Copyright (c) 2024-2026 fr0zen. All rights reserved.
+
+The source code in this repository is published so that it can be read and
+reviewed. No permission is granted to copy, modify, merge, publish,
+distribute, sublicense or sell copies of it, in whole or in part, without
+prior written permission from the copyright holder.
+
+Third-party files bundled with the theme keep their own licences, which sit
+next to them:
+
+- Oswald and Work Sans fonts: SIL Open Font License 1.1
+  (fmovie/assets/fonts/OFL-Oswald.txt, fmovie/assets/fonts/OFL-WorkSans.txt)
+- Bootstrap Icons: MIT License
+  (fmovie/assets/fonts/LICENSE-Bootstrap-Icons.txt)
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+ITS USE.

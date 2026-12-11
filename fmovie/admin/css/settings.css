@@ -1,0 +1,70 @@
+.fmovie-settings .title-count {
+	font-size: 13px;
+	vertical-align: middle;
+}
+
+.fmovie-settings .nav-tab-wrapper {
+	margin-bottom: 8px;
+}
+
+.fmovie-colors {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	max-width: 640px;
+}
+
+.form-table td .fmovie-colors label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 !important;
+	padding: 6px 12px 6px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.form-table td .fmovie-colors label:has(:checked) {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+}
+
+.fmovie-colors input {
+	margin: 0;
+}
+
+.fmovie-colors span {
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+}
+
+.fmovie-server {
+	max-width: 46rem;
+	margin: 0 0 0.5rem;
+	padding: 1rem 1rem 0.25rem;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.fmovie-server p {
+	margin: 0 0 0.75rem;
+}
+
+.fmovie-server label {
+	font-weight: 600;
+}
+
+.fmovie-server input {
+	font-weight: 400;
+}
+
+.fmovie-server-remove {
+	color: #b32d2e;
+}
+
+.fmovie-server-empty {
+	color: #646970;
+}

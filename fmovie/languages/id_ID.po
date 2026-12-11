@@ -1,0 +1,1667 @@
+# Copyright (C) 2026 fr0zen
+# This file is distributed under the Regular.
+msgid ""
+msgstr ""
+"Project-Id-Version: fmovie 5.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
+"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"PO-Revision-Date: 2026-12-10 22:00+0000\n"
+"Last-Translator: FMovies\n"
+"Language-Team: FMovies\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: fmovie\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "fmovie"
+msgstr "fmovie"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://fr0zen.store/fmovies/"
+msgstr "https://fr0zen.store/fmovies/"
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Created with bootstrap front-end framework libraries, mobile friendly, fast, "
+"lightweight and functional template with built-in TMDB premium importer, "
+"allows you to create a movies, tv series & anime database."
+msgstr ""
+"Tema yang dibuat dengan pustaka framework front-end Bootstrap: ramah "
+"seluler, cepat, ringan, dan fungsional. Dilengkapi pengimpor TMDB premium "
+"bawaan untuk membuat database film, serial TV & anime."
+
+#. Author of the theme
+#: style.css
+msgid "fr0zen"
+msgstr "fr0zen"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://fr0zen.store"
+msgstr "https://fr0zen.store"
+
+#: 404.php:15
+msgid "Page not found."
+msgstr "Halaman tidak ditemukan."
+
+#: 404.php:16
+msgid "Back to home page"
+msgstr "Kembali ke beranda"
+
+#: comments.php:16
+msgid "No Comments"
+msgstr "Belum ada komentar"
+
+#: comments.php:16
+msgid "1 Comment"
+msgstr "1 Komentar"
+
+#: comments.php:16 template-parts/watch/content-controls.php:14
+msgid "Comments"
+msgstr "Komentar"
+
+#: comments.php:33 template-parts/content/content-featured.php:55
+#: template-parts/content/content-trending.php:40
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: comments.php:34 inc/importer.php:196
+#: template-parts/content/content-featured.php:56
+#: template-parts/content/content-trending.php:39
+msgid "Next"
+msgstr "Berikutnya"
+
+#: comments.php:41
+msgid "Comments are closed."
+msgstr "Komentar ditutup."
+
+#. Template Name of the theme
+msgid "home"
+msgstr "Beranda"
+
+#: inc/colors.php:28
+msgid "Default"
+msgstr "Bawaan"
+
+#: inc/colors.php:29
+msgid "Blue"
+msgstr "Biru"
+
+#: inc/colors.php:30
+msgid "Grey"
+msgstr "Abu-abu"
+
+#: inc/colors.php:31
+msgid "Red"
+msgstr "Merah"
+
+#: inc/colors.php:32
+msgid "Purple"
+msgstr "Ungu"
+
+#: inc/colors.php:33
+msgid "Cherry"
+msgstr "Ceri"
+
+#: inc/colors.php:34
+msgid "Pink"
+msgstr "Merah muda"
+
+#: inc/colors.php:35
+msgid "Yellow"
+msgstr "Kuning"
+
+#: inc/colors.php:36
+msgid "Orange"
+msgstr "Oranye"
+
+#: inc/colors.php:37
+msgid "Light blue"
+msgstr "Biru muda"
+
+#. translators: 1: comment date, 2: comment time.
+#: inc/comments.php:42
+msgid "%1$s at %2$s"
+msgstr "%1$s pukul %2$s"
+
+#: inc/comments.php:46
+msgid "Comment awaiting approval"
+msgstr "Komentar menunggu persetujuan"
+
+#: inc/comments.php:55
+msgid "Reply"
+msgstr "Balas"
+
+#: inc/core.php:139 inc/editor.php:33 inc/filters.php:418 inc/importer.php:180
+#: inc/template-tags.php:224
+msgid "Year"
+msgstr "Tahun"
+
+#: inc/core.php:140 inc/filters.php:412 inc/importer.php:182
+#: inc/template-tags.php:223 inc/widgets.php:48 inc/widgets.php:61
+#: template-parts/content/content-loop.php:60
+msgid "Genre"
+msgstr "Genre"
+
+#: inc/core.php:141 inc/editor.php:52
+msgid "Poster"
+msgstr "Poster"
+
+#: inc/core.php:142 inc/filters.php:401 pages/favorites.php:27
+msgid "Type"
+msgstr "Jenis"
+
+#: inc/core.php:143
+msgid "Score"
+msgstr "Skor"
+
+#: inc/core.php:170 inc/editor.php:174 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "TV"
+msgstr "TV"
+
+#: inc/core.php:170
+msgid "MOVIE"
+msgstr "FILM"
+
+#: inc/core.php:235 inc/options.php:445 inc/options.php:587
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: inc/core.php:236 inc/importer.php:95 inc/importer.php:96
+#: inc/importer.php:169
+msgid "Importer"
+msgstr "Pengimpor"
+
+#: inc/core.php:309
+msgid "Activate it now."
+msgstr "Aktifkan sekarang."
+
+#: inc/core.php:310
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms."
+msgstr ""
+"FMovies memerlukan plugin FMovies Companion untuk detail judul (aktor, "
+"sutradara, negara...) dan formulir."
+
+#: inc/core.php:313
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms. Add it to the plugins folder and "
+"activate it."
+msgstr ""
+"FMovies memerlukan plugin FMovies Companion untuk detail judul (aktor, "
+"sutradara, negara...) dan formulir. Tambahkan ke folder plugin lalu aktifkan."
+
+#: inc/editor.php:29
+msgid "TMDb"
+msgstr "TMDb"
+
+#: inc/editor.php:30
+msgid "IMDb"
+msgstr "IMDb"
+
+#: inc/editor.php:31
+msgid "Vote average"
+msgstr "Nilai rata-rata"
+
+#: inc/editor.php:32
+msgid "Vote count"
+msgstr "Jumlah suara"
+
+#: inc/editor.php:34
+msgid "Runtime"
+msgstr "Durasi"
+
+#: inc/editor.php:35
+msgid "Certification"
+msgstr "Klasifikasi usia"
+
+#: inc/editor.php:36
+msgid "Status"
+msgstr "Status"
+
+#: inc/editor.php:37
+msgid "Original title"
+msgstr "Judul asli"
+
+#: inc/editor.php:38
+msgid "Original name"
+msgstr "Nama asli"
+
+#: inc/editor.php:39
+msgid "Tagline"
+msgstr "Tagline"
+
+#: inc/editor.php:40 inc/filters.php:29
+msgid "Release date"
+msgstr "Tanggal rilis"
+
+#: inc/editor.php:41
+msgid "First air date"
+msgstr "Tanggal tayang perdana"
+
+#: inc/editor.php:42
+msgid "Last air date"
+msgstr "Tanggal tayang terakhir"
+
+#: inc/editor.php:43
+msgid "Seasons"
+msgstr "Musim"
+
+#: inc/editor.php:44
+msgid "Episodes"
+msgstr "Episode"
+
+#: inc/editor.php:45
+msgid "Last episode"
+msgstr "Episode terakhir"
+
+#: inc/editor.php:46
+msgid "YouTube"
+msgstr "YouTube"
+
+#: inc/editor.php:47
+msgid "Homepage"
+msgstr "Situs resmi"
+
+#: inc/editor.php:48 inc/filters.php:33
+msgid "Popularity"
+msgstr "Popularitas"
+
+#: inc/editor.php:49
+msgid "Budget"
+msgstr "Anggaran"
+
+#: inc/editor.php:50
+msgid "Revenue"
+msgstr "Pendapatan"
+
+#: inc/editor.php:51
+msgid "Production"
+msgstr "Produksi"
+
+#: inc/editor.php:53
+msgid "Backdrop"
+msgstr "Gambar latar"
+
+#: inc/editor.php:83
+msgid "TMDB"
+msgstr "TMDB"
+
+#: inc/editor.php:85
+msgid "Details"
+msgstr "Detail"
+
+#: inc/editor.php:86 inc/options.php:351
+msgid "Servers"
+msgstr "Server"
+
+#: inc/editor.php:138
+msgid "Fetching…"
+msgstr "Mengambil…"
+
+#: inc/editor.php:139 inc/importer.php:124
+msgid "The request failed, try again."
+msgstr "Permintaan gagal, coba lagi."
+
+#. translators: %s: title name
+#: inc/editor.php:141
+msgid "%s loaded. Check the data and save the post."
+msgstr "%s dimuat. Periksa datanya lalu simpan pos."
+
+#: inc/editor.php:142
+msgid "Host name"
+msgstr "Nama host"
+
+#: inc/editor.php:143
+msgid "Embed URL"
+msgstr "URL embed"
+
+#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
+#: template-parts/content/content-loop.php:15
+msgid "Remove"
+msgstr "Hapus"
+
+#: inc/editor.php:145 inc/watch.php:136
+msgid "Season"
+msgstr "Musim"
+
+#: inc/editor.php:146 inc/watch.php:137
+msgid "Episode"
+msgstr "Episode"
+
+#: inc/editor.php:147
+msgid "Add episode"
+msgstr "Tambah episode"
+
+#. translators: %s: server number
+#: inc/editor.php:149
+msgid "Server %s"
+msgstr "Server %s"
+
+#. translators: %s: link number
+#: inc/editor.php:151
+msgid "Link %s"
+msgstr "Link %s"
+
+#: inc/editor.php:173 inc/seo.php:556 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "Movie"
+msgstr "Film"
+
+#: inc/editor.php:175
+msgid "TMDb ID"
+msgstr "ID TMDb"
+
+#: inc/editor.php:175
+msgid "TMDb or IMDb ID"
+msgstr "ID TMDb atau IMDb"
+
+#: inc/editor.php:176
+msgid "Fetch"
+msgstr "Ambil"
+
+#: inc/editor.php:217
+msgid "TMDB image path, for example /abc123.jpg"
+msgstr "Path gambar TMDB, misalnya /abc123.jpg"
+
+#: inc/editor.php:219
+msgid "Trailer: YouTube video ID or address"
+msgstr "Trailer: ID atau alamat video YouTube"
+
+#: inc/editor.php:221
+msgid "For example 109 min"
+msgstr "Misalnya 109 min"
+
+#: inc/editor.php:254 inc/editor.php:267
+msgid "Autoembed"
+msgstr "Embed otomatis"
+
+#: inc/editor.php:255 inc/editor.php:268
+msgid "Yes"
+msgstr "Ya"
+
+#: inc/editor.php:256 inc/editor.php:269
+msgid "No"
+msgstr "Tidak"
+
+#: inc/editor.php:259
+msgid ""
+"These servers replace the automatic ones. With an empty list the automatic "
+"servers stay."
+msgstr ""
+"Server ini menggantikan server otomatis. Kalau daftarnya kosong, server "
+"otomatis tetap dipakai."
+
+#: inc/editor.php:261
+msgid "Add Server"
+msgstr "Tambah Server"
+
+#: inc/editor.php:272
+msgid ""
+"Add only the episodes you have links for: every other episode keeps the "
+"automatic servers."
+msgstr ""
+"Tambahkan hanya episode yang kamu punya link-nya: episode lainnya tetap "
+"memakai server otomatis."
+
+#: inc/editor.php:274
+msgid "Add season"
+msgstr "Tambah musim"
+
+#: inc/editor.php:344 inc/importer.php:208
+msgid "You are not allowed to do this, reload the page and try again."
+msgstr "Kamu tidak diizinkan melakukan ini, muat ulang halaman lalu coba lagi."
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid "Is it legal to watch movies on %s ?"
+msgstr "Apakah menonton film di %s legal?"
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid ""
+"Absolutely, Watching is totally legal. We also do not host the movies, we "
+"link to them."
+msgstr ""
+"Tentu saja, menonton sepenuhnya legal. Kami juga tidak menyimpan filmnya, "
+"kami hanya menyediakan link-nya."
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "I can't find my favorite movies, what can I do?"
+msgstr "Aku tidak menemukan film favoritku, apa yang bisa kulakukan?"
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "Please use the Request form and we will upload these movies for you."
+msgstr ""
+"Silakan gunakan formulir Permintaan, nanti kami unggah filmnya untukmu."
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid "How to change quality of the movie i am watching ?"
+msgstr "Bagaimana cara mengganti kualitas film yang sedang kutonton?"
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid ""
+"Most of movies have some quality options (1080p, 720p, 480p, 360p). You can "
+"choose which you want. Some of them just have 720p and 360p and it will "
+"display HD/SD badge."
+msgstr ""
+"Sebagian besar film punya beberapa pilihan kualitas (1080p, 720p, 480p, "
+"360p). Kamu bisa pilih yang kamu mau. Sebagian hanya punya 720p dan 360p, "
+"dan akan menampilkan lencana HD/SD."
+
+#: inc/favorites.php:31
+msgid "Favorite"
+msgstr "Favorit"
+
+#: inc/favorites.php:33
+msgid "It looks like you haven't added any favorites!"
+msgstr "Sepertinya kamu belum menambahkan favorit!"
+
+#: inc/favorites.php:34
+msgid "An error occurred, please reload the page."
+msgstr "Terjadi kesalahan, silakan muat ulang halaman."
+
+#. translators: %d: number of titles shown.
+#: inc/favorites.php:36
+msgid "Titles: %d"
+msgstr "Judul: %d"
+
+#: inc/favorites.php:37
+msgid "Remove all your favorites?"
+msgstr "Hapus semua favorit Anda?"
+
+#: inc/filters.php:27
+msgid "Updated"
+msgstr "Baru diperbarui"
+
+#: inc/filters.php:28 pages/favorites.php:26
+msgid "Added"
+msgstr "Baru ditambahkan"
+
+#: inc/filters.php:30
+msgid "Name A-Z"
+msgstr "Nama A-Z"
+
+#: inc/filters.php:31
+msgid "Name Z-A"
+msgstr "Nama Z-A"
+
+#: inc/filters.php:32
+msgid "Average"
+msgstr "Nilai rata-rata"
+
+#: inc/filters.php:34
+msgid "Votes"
+msgstr "Jumlah suara"
+
+#: inc/filters.php:35
+msgid "Views"
+msgstr "Tayangan"
+
+#: inc/filters.php:36
+msgid "Random"
+msgstr "Acak"
+
+#. translators: %d: number of selected options.
+#: inc/filters.php:351
+msgid "Selected: %d"
+msgstr "Dipilih: %d"
+
+#: inc/filters.php:394 searchform.php:11 searchform.php:12
+#: template-parts/header/search-form.php:15
+msgid "Search..."
+msgstr "Cari..."
+
+#: inc/filters.php:404 inc/importer.php:173 pages/favorites.php:21
+#: template-parts/content/content-tabs.php:14
+msgid "Movies"
+msgstr "Film"
+
+#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:556
+#: pages/favorites.php:22 template-parts/content/content-tabs.php:15
+msgid "TV Series"
+msgstr "Serial TV"
+
+#: inc/filters.php:415 inc/template-tags.php:222 inc/template-tags.php:234
+msgid "Country"
+msgstr "Negara"
+
+#: inc/filters.php:421
+msgctxt "age rating of a title"
+msgid "Rating"
+msgstr "Rating usia"
+
+#: inc/filters.php:424 inc/importer.php:181
+msgid "Sort by"
+msgstr "Urutkan"
+
+#: inc/filters.php:427
+msgid "reset"
+msgstr "atur ulang"
+
+#: inc/filters.php:430 template-parts/header/search-form.php:11
+#: template-parts/header/search-form.php:13
+msgid "Filter"
+msgstr "Filter"
+
+#: inc/forms.php:28
+msgid "Send"
+msgstr "Kirim"
+
+#: inc/forms.php:33 inc/forms.php:55 inc/forms.php:58
+#: template-parts/login/modal.php:27
+msgid "Your email"
+msgstr "Email kamu"
+
+#: inc/forms.php:38
+msgid "Subject"
+msgstr "Subjek"
+
+#: inc/forms.php:42
+msgid "What we can help you with?"
+msgstr "Ada yang bisa kami bantu?"
+
+#: inc/forms.php:44
+msgid "Message"
+msgstr "Pesan"
+
+#: inc/forms.php:50
+msgid "Send request"
+msgstr "Kirim permintaan"
+
+#: inc/forms.php:61
+msgid "Title"
+msgstr "Judul"
+
+#: inc/forms.php:64
+msgid "Movie/TV name"
+msgstr "Judul film/serial TV"
+
+#: inc/forms.php:67
+msgid "Link to IMDb or any if possible"
+msgstr "Link IMDb atau lainnya kalau ada"
+
+#: inc/forms.php:70
+msgid "Enter link here"
+msgstr "Masukkan link di sini"
+
+#: inc/forms.php:71
+msgid "Link"
+msgstr "Link"
+
+#: inc/forms.php:74
+msgid "Description"
+msgstr "Deskripsi"
+
+#: inc/forms.php:77
+msgid "More details about it if possible"
+msgstr "Detail tambahan kalau ada"
+
+#: inc/forms.php:95
+msgid "There was an error trying to send your message. Please try again later."
+msgstr "Terjadi kesalahan saat mengirim pesanmu. Silakan coba lagi nanti."
+
+#: inc/forms.php:123
+msgid "Please fill out this field."
+msgstr "Silakan isi kolom ini."
+
+#: inc/forms.php:126
+msgid "This field has a too long input."
+msgstr "Isian kolom ini terlalu panjang."
+
+#: inc/forms.php:128
+msgid "Please enter an email address."
+msgstr "Silakan masukkan alamat email."
+
+#: inc/forms.php:130
+msgid "Please enter a URL."
+msgstr "Silakan masukkan URL."
+
+#: inc/forms.php:152
+msgid "One or more fields have an error. Please check and try again."
+msgstr ""
+"Ada kesalahan di satu atau beberapa kolom. Silakan periksa lalu coba lagi."
+
+#. translators: 1: site name, 2: site address
+#: inc/forms.php:168
+msgid "This message was sent from a form on your website (%1$s %2$s)."
+msgstr "Pesan ini dikirim dari formulir di situs web kamu (%1$s %2$s)."
+
+#: inc/forms.php:185
+msgid "Thank you for your message. It has been sent."
+msgstr "Terima kasih atas pesanmu. Pesan sudah terkirim."
+
+#: inc/forms.php:265
+msgid "Leave this field empty"
+msgstr "Biarkan kolom ini kosong"
+
+#: inc/importer.php:73
+msgid "Most popular"
+msgstr "Paling populer"
+
+#: inc/importer.php:74
+msgid "Least popular"
+msgstr "Paling tidak populer"
+
+#: inc/importer.php:75
+msgid "Newest"
+msgstr "Terbaru"
+
+#: inc/importer.php:76
+msgid "Oldest"
+msgstr "Terlama"
+
+#: inc/importer.php:77
+msgid "Best rated"
+msgstr "Rating tertinggi"
+
+#: inc/importer.php:78
+msgid "Worst rated"
+msgstr "Rating terendah"
+
+#: inc/importer.php:82
+msgid "Highest revenue"
+msgstr "Pendapatan tertinggi"
+
+#: inc/importer.php:83
+msgid "Most voted"
+msgstr "Suara terbanyak"
+
+#. translators: 1: page number, 2: number of pages, 3: number of titles
+#: inc/importer.php:117
+msgid "Page %1$s of %2$s, %3$s titles"
+msgstr "Halaman %1$s dari %2$s, %3$s judul"
+
+#: inc/importer.php:118
+msgid "No results were found for your query."
+msgstr "Tidak ada hasil untuk pencarianmu."
+
+#: inc/importer.php:119
+msgid "In the catalogue"
+msgstr "Ada di katalog"
+
+#. translators: 1: titles done, 2: titles to import
+#: inc/importer.php:121
+msgid "Importing %1$s of %2$s…"
+msgstr "Mengimpor %1$s dari %2$s…"
+
+#. translators: 1: imported titles, 2: failed titles
+#: inc/importer.php:123
+msgid "Imported: %1$s. Failed: %2$s."
+msgstr "Diimpor: %1$s. Gagal: %2$s."
+
+#: inc/importer.php:178
+msgid "Listing"
+msgstr "Daftar"
+
+#: inc/importer.php:179
+msgid "Enter TV Show title"
+msgstr "Masukkan judul serial TV"
+
+#: inc/importer.php:179
+msgid "Enter Movie title"
+msgstr "Masukkan judul film"
+
+#: inc/importer.php:183 inc/tmdb.php:108 inc/tmdb.php:118
+msgid "Search"
+msgstr "Cari"
+
+#: inc/importer.php:187
+msgid "Bulk import"
+msgstr "Impor massal"
+
+#: inc/importer.php:194
+msgid "Back"
+msgstr "Kembali"
+
+#: inc/login.php:87
+msgid "Sending user info, please wait..."
+msgstr "Mengirim data pengguna, mohon tunggu..."
+
+#: inc/login.php:88
+msgid "Something went wrong. Please try again."
+msgstr "Terjadi kesalahan. Silakan coba lagi."
+
+#: inc/login.php:89 inc/login.php:191 inc/login.php:199 inc/login.php:268
+msgid "This field is required"
+msgstr "Kolom ini wajib diisi"
+
+#: inc/login.php:90 inc/login.php:201
+msgid "Please enter a valid email address"
+msgstr "Silakan masukkan alamat email yang valid"
+
+#: inc/login.php:91 inc/login.php:210
+msgid "Please enter the same value again."
+msgstr "Silakan masukkan nilai yang sama lagi."
+
+#. translators: %d: number of characters.
+#: inc/login.php:93 inc/login.php:208
+msgid "Enter at least %d characters"
+msgstr "Masukkan minimal %d karakter"
+
+#: inc/login.php:94 inc/login.php:193
+msgid "Letters, numbers and underscores only"
+msgstr "Hanya huruf, angka, dan garis bawah"
+
+#: inc/login.php:111
+msgid "Sign in is not available."
+msgstr "Fitur masuk tidak tersedia."
+
+#: inc/login.php:114
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Sesi kamu sudah berakhir. Muat ulang halaman lalu coba lagi."
+
+#: inc/login.php:117
+msgid "Too many attempts. Please try again later."
+msgstr "Terlalu banyak percobaan. Silakan coba lagi nanti."
+
+#: inc/login.php:163
+msgid "Wrong username or password."
+msgstr "Nama pengguna atau kata sandi salah."
+
+#: inc/login.php:168
+msgid "Login successful, redirecting..."
+msgstr "Berhasil masuk, mengalihkan..."
+
+#: inc/login.php:182
+msgid "User registration is currently not allowed."
+msgstr "Pendaftaran pengguna saat ini tidak dibuka."
+
+#: inc/login.php:195
+msgid "This username is already taken."
+msgstr "Nama pengguna ini sudah dipakai."
+
+#: inc/login.php:203
+msgid "This email is already registered"
+msgstr "Email ini sudah terdaftar"
+
+#: inc/login.php:216
+msgid "Please check the fields below."
+msgstr "Silakan periksa kolom di bawah ini."
+
+#: inc/login.php:247
+msgid "Signup successful"
+msgstr "Pendaftaran berhasil"
+
+#: inc/login.php:267
+msgid "Please enter your Username or E-mail address"
+msgstr "Silakan masukkan nama pengguna atau alamat email kamu"
+
+#: inc/login.php:277
+msgid ""
+"If that account exists, we have just sent it an email with password reset "
+"instructions."
+msgstr ""
+"Kalau akun itu ada, kami baru saja mengirim email berisi petunjuk untuk "
+"mengatur ulang kata sandi."
+
+#: inc/options.php:267
+msgid "General"
+msgstr "Umum"
+
+#: inc/options.php:270
+msgid "The Movie Database"
+msgstr "The Movie Database"
+
+#: inc/options.php:271
+msgid "Titles, posters and episodes are read from TMDB."
+msgstr "Judul, poster, dan episode diambil dari TMDB."
+
+#: inc/options.php:275
+msgid "API key"
+msgstr "Kunci API"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "Your TMDB API key. %s"
+msgstr "Kunci API TMDB kamu. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "How to get one"
+msgstr "Cara mendapatkannya"
+
+#: inc/options.php:281
+msgid "Language"
+msgstr "Bahasa"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid ""
+"Language of titles and plots, for example en-US, es-ES, fr-FR, it-IT, de-DE, "
+"pt-BR, hi-IN. %s"
+msgstr ""
+"Bahasa judul dan sinopsis, misalnya en-US, es-ES, fr-FR, it-IT, de-DE, pt-"
+"BR, hi-IN. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid "All languages"
+msgstr "Semua bahasa"
+
+#: inc/options.php:290
+msgid "Home"
+msgstr "Beranda"
+
+#: inc/options.php:293
+msgid "Home page"
+msgstr "Halaman beranda"
+
+#: inc/options.php:295
+msgid "Slider"
+msgstr "Slider"
+
+#: inc/options.php:295
+msgid "Show the slider"
+msgstr "Tampilkan slider"
+
+#: inc/options.php:295
+msgid "It lists the titles of the \"Slider\" category."
+msgstr "Menampilkan judul dari kategori \"Slider\"."
+
+#: inc/options.php:296 template-parts/content/content-tabs.php:22
+msgid "Recommended"
+msgstr "Rekomendasi"
+
+#: inc/options.php:296
+msgid "Show the recommended tabs"
+msgstr "Tampilkan tab rekomendasi"
+
+#: inc/options.php:296
+msgid "They list the titles of the \"Recommended\" category."
+msgstr "Menampilkan judul dari kategori \"Recommended\"."
+
+#: inc/options.php:297
+msgid "Trending"
+msgstr "Trending"
+
+#: inc/options.php:297
+msgid "Show the trending row"
+msgstr "Tampilkan baris trending"
+
+#: inc/options.php:297
+msgid "It lists the titles of the \"Trending\" category."
+msgstr "Menampilkan judul dari kategori \"Trending\"."
+
+#: inc/options.php:298 template-parts/content/content-latest.php:9
+msgid "Latest Movies"
+msgstr "Film Terbaru"
+
+#: inc/options.php:298
+msgid "Show the latest movies"
+msgstr "Tampilkan film terbaru"
+
+#: inc/options.php:299 template-parts/content/content-latest.php:10
+msgid "Latest TV Series"
+msgstr "Serial TV Terbaru"
+
+#: inc/options.php:299
+msgid "Show the latest TV series"
+msgstr "Tampilkan serial TV terbaru"
+
+#: inc/options.php:303
+msgid "Whole site"
+msgstr "Seluruh situs"
+
+#: inc/options.php:305 template-parts/header/site-login.php:20
+msgid "Login"
+msgstr "Masuk"
+
+#: inc/options.php:305
+msgid "Show the Login / Logout button in the header"
+msgstr "Tampilkan tombol Masuk / Keluar di header"
+
+#: inc/options.php:305
+msgid ""
+"New accounts can sign up only while \"Anyone can register\" is ticked in "
+"Settings > General."
+msgstr ""
+"Akun baru hanya bisa mendaftar selama \"Siapa pun dapat mendaftar\" "
+"dicentang di Pengaturan > Umum."
+
+#: inc/options.php:306
+msgid "Related titles"
+msgstr "Judul terkait"
+
+#: inc/options.php:306
+msgid "Show \"You may also like\" under every title"
+msgstr "Tampilkan \"Mungkin kamu juga suka\" di bawah setiap judul"
+
+#: inc/options.php:307
+msgid "Share buttons"
+msgstr "Tombol bagikan"
+
+#: inc/options.php:307
+msgid "Show the social sharing buttons"
+msgstr "Tampilkan tombol berbagi media sosial"
+
+#: inc/options.php:313
+msgid "Appearance"
+msgstr "Tampilan"
+
+#: inc/options.php:320
+msgid "Theme color"
+msgstr "Warna tema"
+
+#: inc/options.php:323
+msgid "Home description"
+msgstr "Deskripsi beranda"
+
+#: inc/options.php:323
+msgid ""
+"Text under the search box of the front page. Leave empty for the standard "
+"text."
+msgstr ""
+"Teks di bawah kotak pencarian halaman depan. Kosongkan untuk memakai teks "
+"standar."
+
+#: inc/options.php:324
+msgid "Footer description"
+msgstr "Deskripsi footer"
+
+#: inc/options.php:324
+msgid "Text of the footer. Leave empty for the standard text."
+msgstr "Teks footer. Kosongkan untuk memakai teks standar."
+
+#: inc/options.php:330
+msgid "Advertising"
+msgstr "Iklan"
+
+#: inc/options.php:334
+msgid "Banners"
+msgstr "Banner"
+
+#: inc/options.php:334
+msgid "Show the two banners"
+msgstr "Tampilkan dua banner"
+
+#: inc/options.php:335
+msgid "Link of banner 1"
+msgstr "Link banner 1"
+
+#: inc/options.php:335 inc/options.php:337
+msgid "Where the banner sends people when clicked."
+msgstr "Tujuan banner saat diklik."
+
+#: inc/options.php:336
+msgid "Text of banner 1"
+msgstr "Teks banner 1"
+
+#: inc/options.php:337
+msgid "Link of banner 2"
+msgstr "Link banner 2"
+
+#: inc/options.php:338
+msgid "Text of banner 2"
+msgstr "Teks banner 2"
+
+#: inc/options.php:344
+msgid "Player"
+msgstr "Pemutar"
+
+#: inc/options.php:352
+msgid ""
+"The theme comes with no server. Add your own: a name, the movie address and "
+"the TV address. Leave the list empty to show no player source at all."
+msgstr ""
+"Tema tidak menyertakan server. Tambahkan milik Anda: nama, alamat film, dan "
+"alamat serial TV. Biarkan daftar kosong agar pemutar tidak menampilkan "
+"sumber apa pun."
+
+#: inc/options.php:359
+msgid "Reset"
+msgstr "Atur Ulang"
+
+#: inc/options.php:537
+msgid "Name"
+msgstr "Nama"
+
+#: inc/options.php:541
+msgid "e.g. Server 1"
+msgstr "mis. Server 1"
+
+#: inc/options.php:542
+msgid "Movie address"
+msgstr "Alamat film"
+
+#: inc/options.php:545
+msgid "TV address"
+msgstr "Alamat serial TV"
+
+#: inc/options.php:559
+msgid "No server yet."
+msgstr "Belum ada server."
+
+#: inc/options.php:560
+msgid "Add server"
+msgstr "Tambah server"
+
+#. translators: %s: list of the placeholders, already formatted.
+#: inc/options.php:565
+msgid ""
+"In the addresses you can use these placeholders: %s. The theme replaces them "
+"with the real values."
+msgstr ""
+"Di alamat Anda dapat memakai placeholder ini: %s. Tema menggantinya dengan "
+"nilai sebenarnya."
+
+#: inc/options.php:596
+msgid "Restore the default settings"
+msgstr "Pulihkan pengaturan bawaan"
+
+#: inc/options.php:597
+msgid ""
+"Every setting of these tabs goes back to its starting value. Titles, pages, "
+"menus and widgets are not touched."
+msgstr ""
+"Semua pengaturan di tab ini kembali ke nilai awalnya. Judul, halaman, menu, "
+"dan widget tidak diubah."
+
+#: inc/options.php:598
+msgid "Yes, reset the settings"
+msgstr "Ya, atur ulang pengaturan"
+
+#: inc/options.php:599
+msgid "Reset settings"
+msgstr "Atur ulang pengaturan"
+
+#: inc/options.php:619
+msgid "You are not allowed to do this."
+msgstr "Kamu tidak diizinkan melakukan ini."
+
+#: inc/options.php:626
+msgid "The settings are back to their default values."
+msgstr "Pengaturan sudah kembali ke nilai bawaan."
+
+#: inc/queries.php:118 pages/favorites.php:14 pages/favorites.php:20
+msgid "All"
+msgstr "Semua"
+
+#. translators: %d: number of stars
+#: inc/rating.php:115
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d bintang"
+
+#. translators: 1: average vote, 2: number of votes
+#: inc/rating.php:122
+msgid "%1$s out of 5. %2$s vote."
+msgid_plural "%1$s out of 5. %2$s votes."
+msgstr[0] "%1$s dari 5. %2$s suara."
+
+#: inc/rating.php:162 inc/report.php:35
+msgid "Your session expired, reload the page and try again."
+msgstr "Sesi kamu sudah berakhir, muat ulang halaman lalu coba lagi."
+
+#: inc/rating.php:169
+msgid "Invalid vote."
+msgstr "Suara tidak valid."
+
+#: inc/rating.php:173
+msgid "You already voted."
+msgstr "Kamu sudah memberi suara."
+
+#: inc/report.php:19
+msgid "No video"
+msgstr "Tidak ada video"
+
+#: inc/report.php:20
+msgid "Spam"
+msgstr "Spam"
+
+#: inc/report.php:21
+msgid "Wrong video"
+msgstr "Video salah"
+
+#: inc/report.php:22
+msgid "No Audio"
+msgstr "Tidak Ada Audio"
+
+#: inc/report.php:23
+msgid "Copyright Infringement"
+msgstr "Pelanggaran Hak Cipta"
+
+#. translators: %d: minutes left.
+#: inc/report.php:42 inc/styles.php:68
+msgid "You already sent a report. You can send another one in %d min."
+msgstr "Anda sudah mengirim laporan. Anda bisa mengirim lagi dalam %d menit."
+
+#: inc/report.php:50 template-parts/watch/content-report.php:20
+msgid "Report data must not be empty."
+msgstr "Laporan tidak boleh kosong."
+
+#: inc/report.php:71
+msgid "The report could not be sent, please try again later."
+msgstr "Laporan tidak bisa dikirim, silakan coba lagi nanti."
+
+#: inc/report.php:74 inc/styles.php:69
+#: template-parts/watch/content-report.php:24
+msgid "Thanks for your report!"
+msgstr "Terima kasih atas laporanmu!"
+
+#. translators: %d: minutes left.
+#: inc/security.php:151
+msgid "You already sent this. Please wait %d minute before sending again."
+msgid_plural ""
+"You already sent this. Please wait %d minutes before sending again."
+msgstr[0] "Anda sudah mengirim ini. Tunggu %d menit sebelum mengirim lagi."
+
+#: inc/seo.php:552
+msgid "Release year of the title"
+msgstr "Tahun rilis judul"
+
+#: inc/seo.php:558
+msgid "Movie or TV Series"
+msgstr "Film atau Serial TV"
+
+#: inc/setup.php:39
+msgid "Header"
+msgstr "Header"
+
+#: inc/setup.php:40
+msgid "Footer Left"
+msgstr "Footer Kiri"
+
+#: inc/setup.php:41
+msgid "Footer Right"
+msgstr "Footer Kanan"
+
+#: inc/setup.php:132
+msgid "Proudly powered by WordPress"
+msgstr "Dengan bangga didukung oleh WordPress"
+
+#. translators: 1: theme name, 2: theme author.
+#: inc/setup.php:135
+msgid "Theme: %1$s by %2$s."
+msgstr "Tema: %1$s oleh %2$s."
+
+#. translators: %s: theme version.
+#: inc/setup.php:140
+msgid "Version: %s"
+msgstr "Versi: %s"
+
+#: inc/suggestions.php:27
+msgid "View all results"
+msgstr "Lihat semua hasil"
+
+#: inc/template-tags.php:225
+msgid "Creator"
+msgstr "Kreator"
+
+#: inc/template-tags.php:225
+msgid "Director"
+msgstr "Sutradara"
+
+#: inc/template-tags.php:226
+msgid "Stars"
+msgstr "Pemeran"
+
+#: inc/template-tags.php:227
+msgid "Tags"
+msgstr "Tag"
+
+#: inc/tmdb.php:54
+msgid "Add your TMDB API key in FMovies > Settings."
+msgstr "Tambahkan kunci API TMDB Anda di FMovies > Pengaturan."
+
+#: inc/tmdb.php:63
+msgid "TMDB could not be reached, try again in a moment."
+msgstr "TMDB tidak bisa dihubungi, coba lagi sebentar lagi."
+
+#: inc/tmdb.php:71
+msgid "TMDB is receiving too many requests, try again in a moment."
+msgstr ""
+"TMDB sedang menerima terlalu banyak permintaan, coba lagi sebentar lagi."
+
+#. translators: %s: error reported by TMDB
+#: inc/tmdb.php:76
+msgid "TMDB answered: %s"
+msgstr "Jawaban TMDB: %s"
+
+#: inc/tmdb.php:109 inc/tmdb.php:119 template-parts/content/content-tabs.php:16
+msgid "Popular"
+msgstr "Populer"
+
+#: inc/tmdb.php:110 inc/tmdb.php:120
+msgid "Top Rated"
+msgstr "Rating Tertinggi"
+
+#: inc/tmdb.php:111
+msgid "On the air"
+msgstr "Sedang tayang"
+
+#: inc/tmdb.php:112 inc/tmdb.php:123
+msgid "Anime"
+msgstr "Anime"
+
+#: inc/tmdb.php:113 inc/tmdb.php:124
+msgid "Discover"
+msgstr "Jelajahi"
+
+#: inc/tmdb.php:121
+msgid "Upcoming"
+msgstr "Segera Tayang"
+
+#: inc/tmdb.php:122
+msgid "Now Playing"
+msgstr "Tayang di Bioskop"
+
+#: inc/tmdb.php:142
+msgid "Unknown listing."
+msgstr "Daftar tidak dikenal."
+
+#: inc/tmdb.php:153
+msgid "Type a title to search for."
+msgstr "Ketik judul yang ingin dicari."
+
+#: inc/tmdb.php:261
+msgid "Enter a TMDB id."
+msgstr "Masukkan ID TMDB."
+
+#: inc/tmdb.php:607
+msgid "This title is already in the catalogue."
+msgstr "Judul ini sudah ada di katalog."
+
+#: inc/tmdb.php:613
+msgid "This title is being imported."
+msgstr "Judul ini sedang diimpor."
+
+#: inc/tmdb.php:624
+msgid "TMDB has no title for this entry."
+msgstr "TMDB tidak punya judul untuk entri ini."
+
+#. translators: %d: server number
+#: inc/watch.php:90
+msgid "Server %d"
+msgstr "Server %d"
+
+#: inc/watch.php:166
+msgid "This title has no TMDB id."
+msgstr "Judul ini tidak punya ID TMDB."
+
+#: inc/watch.php:221
+msgid "Series not found."
+msgstr "Serial tidak ditemukan."
+
+#: inc/widgets.php:13
+msgid "Sidebar"
+msgstr "Bilah Sisi"
+
+#: inc/widgets.php:15
+msgid "Add widgets here to appear in your right sidebar."
+msgstr "Tambahkan widget di sini agar tampil di bilah sisi kanan."
+
+#: inc/widgets.php:51
+msgid "A list of genres, with slightly tweaked output."
+msgstr "Daftar genre dengan tampilan yang sedikit disesuaikan."
+
+#: inc/widgets.php:100 inc/widgets.php:257 inc/widgets.php:364
+msgid "Title:"
+msgstr "Judul:"
+
+#: inc/widgets.php:119
+msgid "Top titles"
+msgstr "Paling banyak ditonton"
+
+#: inc/widgets.php:122
+msgid "The most viewed titles of the day, the week and the month."
+msgstr "Judul yang paling banyak ditonton hari ini, minggu ini, dan bulan ini."
+
+#: inc/widgets.php:134
+msgid "Day"
+msgstr "Hari"
+
+#: inc/widgets.php:135 pages/favorites.php:16
+msgid "Week"
+msgstr "Minggu"
+
+#: inc/widgets.php:136 pages/favorites.php:17
+msgid "Month"
+msgstr "Bulan"
+
+#: inc/widgets.php:214 inc/widgets.php:260
+msgid "Top 10"
+msgstr "Top 10"
+
+#: inc/widgets.php:277 inc/widgets.php:336 inc/widgets.php:367
+msgid "Most Commented"
+msgstr "Paling banyak dikomentari"
+
+#: inc/widgets.php:280
+msgid "The titles with the most comments."
+msgstr "Judul dengan komentar terbanyak."
+
+#. Template Name of the theme
+msgid "az-list"
+msgstr "Daftar A-Z"
+
+#. translators: 1: page title, 2: letter.
+#: pages/az-list.php:14
+msgid "%1$s - Letter %2$s"
+msgstr "%1$s - Huruf %2$s"
+
+#: pages/az-list.php:25
+msgid "No results found"
+msgstr "Tidak ada hasil"
+
+#. Template Name of the theme
+msgid "Contact"
+msgstr "Kontak"
+
+#: pages/contact.php:17
+msgid "Get in touch with us"
+msgstr "Hubungi kami"
+
+#. Template Name of the theme
+msgid "Faq"
+msgstr "FAQ"
+
+#. Template Name of the theme
+msgid "favorites"
+msgstr "Favorit"
+
+#: pages/favorites.php:15
+msgid "Today"
+msgstr "Hari ini"
+
+#: pages/favorites.php:42
+msgid "No favorites match these filters."
+msgstr "Tidak ada favorit yang cocok dengan filter ini."
+
+#: pages/favorites.php:50
+msgid "My list"
+msgstr "Daftar saya"
+
+#: pages/favorites.php:63
+msgid "Remove all"
+msgstr "Hapus semua"
+
+#. Template Name of the theme
+msgid "Filters"
+msgstr "Filter"
+
+#: pages/filters.php:18
+msgid "No result found"
+msgstr "Tidak ada hasil"
+
+#. Template Name of the theme
+msgid "Letter"
+msgstr "Huruf"
+
+#. Template Name of the theme
+msgid "Most Watched"
+msgstr "Paling Banyak Ditonton"
+
+#. Template Name of the theme
+msgid "Policy"
+msgstr "Kebijakan"
+
+#. Template Name of the theme
+#: template-parts/content/content-sidebar.php:25
+msgid "Recently Updated"
+msgstr "Baru Diperbarui"
+
+#: pages/recently-updated.php:26
+msgid "No data available"
+msgstr "Tidak ada data"
+
+#. Template Name of the theme
+msgid "Request"
+msgstr "Permintaan"
+
+#: pages/request.php:12
+msgid "Send a Request"
+msgstr "Kirim Permintaan"
+
+#: pages/request.php:13
+msgid ""
+"If you can't find your favourite movie/tv-show in our library, please submit "
+"a request. We will try to make it available as soon as possible."
+msgstr ""
+"Kalau film atau serial TV favoritmu tidak ada di koleksi kami, silakan kirim "
+"permintaan. Kami akan berusaha menyediakannya secepat mungkin."
+
+#. Template Name of the theme
+msgid "top imdb"
+msgstr "Top IMDb"
+
+#: template-parts/content/content-featured.php:40
+#: template-parts/content/content-loop.php:74
+msgid "Watch Now"
+msgstr "Tonton Sekarang"
+
+#: template-parts/content/content-frontpage.php:27
+msgid "Top search:"
+msgstr "Paling dicari:"
+
+#: template-parts/content/content-frontpage.php:33
+msgid "Go to Homepage"
+msgstr "Ke Beranda"
+
+#. translators: %s: site name.
+#: template-parts/content/content-frontpage.php:41
+msgid "Share %s to your friends!"
+msgstr "Bagikan %s ke teman-temanmu!"
+
+#: template-parts/content/content-latest.php:24
+msgid "View more"
+msgstr "Lihat lainnya"
+
+#: template-parts/content/content-loop.php:64
+msgid "Scores:"
+msgstr "Skor:"
+
+#. translators: 1: score, 2: number of votes.
+#: template-parts/content/content-loop.php:65
+msgid "%1$s by %2$s reviews"
+msgstr "%1$s dari %2$s ulasan"
+
+#: template-parts/content/content-recommended.php:21
+msgid "You may also like"
+msgstr "Mungkin kamu juga suka"
+
+#: template-parts/content/content-sharing.php:18
+#: template-parts/login/modal.php:51
+msgid "Email"
+msgstr "Email"
+
+#. translators: %s: name of a social network.
+#: template-parts/content/content-sharing.php:24
+msgid "Share on %s"
+msgstr "Bagikan ke %s"
+
+#: template-parts/content/content-trending.php:17
+msgid "Trending Now"
+msgstr "Sedang Trending"
+
+#: template-parts/footer/site-footer.php:45
+msgid ""
+"This site does not store any files on our server, we only linked to the "
+"media which is hosted on 3rd party services."
+msgstr ""
+"Situs ini tidak menyimpan file apa pun di server kami, kami hanya menautkan "
+"ke media yang di-host di layanan pihak ketiga."
+
+#. translators: 1: site name, 2: year.
+#: template-parts/footer/site-footer.php:48
+msgid "%1$s © %2$s. All Rights Reserved"
+msgstr "%1$s © %2$s. Hak Cipta Dilindungi"
+
+#: template-parts/header/search-form.php:16
+#: template-parts/header/search-form.php:18
+msgid "Submit"
+msgstr "Cari"
+
+#: template-parts/header/site-login.php:15
+msgid "Logout"
+msgstr "Keluar"
+
+#: template-parts/login/modal.php:20 template-parts/login/modal.php:39
+#: template-parts/login/modal.php:75 template-parts/watch/content-report.php:15
+#: template-parts/watch/content-trailer.php:15
+msgid "Close"
+msgstr "Tutup"
+
+#: template-parts/login/modal.php:21
+msgid "Forgot password"
+msgstr "Lupa kata sandi"
+
+#: template-parts/login/modal.php:22
+msgid ""
+"We will send an email to your box, just follow that link to set your new "
+"password."
+msgstr ""
+"Kami akan mengirim email ke kotak masukmu, cukup ikuti link di dalamnya "
+"untuk membuat kata sandi baru."
+
+#: template-parts/login/modal.php:26 template-parts/login/modal.php:80
+msgid "Account"
+msgstr "Akun"
+
+#: template-parts/login/modal.php:32
+msgid "Reset Password"
+msgstr "Atur Ulang Kata Sandi"
+
+#: template-parts/login/modal.php:35
+msgid "Back to sign in"
+msgstr "Kembali ke halaman masuk"
+
+#: template-parts/login/modal.php:40
+msgid "Account Sign Up"
+msgstr "Daftar Akun"
+
+#: template-parts/login/modal.php:44
+msgid "Username*"
+msgstr "Nama pengguna*"
+
+#: template-parts/login/modal.php:45
+msgid "Username"
+msgstr "Nama pengguna"
+
+#: template-parts/login/modal.php:50
+msgid "Email*"
+msgstr "Email*"
+
+#: template-parts/login/modal.php:56
+msgid "Password*"
+msgstr "Kata sandi*"
+
+#: template-parts/login/modal.php:57 template-parts/login/modal.php:86
+msgid "Password"
+msgstr "Kata sandi"
+
+#: template-parts/login/modal.php:62
+msgid "Repeat password*"
+msgstr "Ulangi kata sandi*"
+
+#: template-parts/login/modal.php:63
+msgid "Repeat password"
+msgstr "Ulangi kata sandi"
+
+#: template-parts/login/modal.php:68
+msgid "Sign up"
+msgstr "Daftar"
+
+#: template-parts/login/modal.php:71
+msgid "Already have account?"
+msgstr "Sudah punya akun?"
+
+#: template-parts/login/modal.php:71
+msgid "Sign In"
+msgstr "Masuk"
+
+#: template-parts/login/modal.php:76
+msgid "Welcome back!"
+msgstr "Selamat datang kembali!"
+
+#: template-parts/login/modal.php:81
+msgid "Username or email"
+msgstr "Nama pengguna atau email"
+
+#: template-parts/login/modal.php:87
+msgid "Your password"
+msgstr "Kata sandi kamu"
+
+#: template-parts/login/modal.php:92
+msgid "Sign in"
+msgstr "Masuk"
+
+#: template-parts/login/modal.php:96
+msgid "Forgot your password"
+msgstr "Lupa kata sandi"
+
+#: template-parts/login/modal.php:98
+msgid "Sign up for a new account"
+msgstr "Daftar akun baru"
+
+#: template-parts/watch/content-controls.php:12
+msgid "Trailer"
+msgstr "Trailer"
+
+#. translators: %s: number of views.
+#: template-parts/watch/content-controls.php:15
+msgid "%s View"
+msgid_plural "%s Views"
+msgstr[0] "%s tayangan"
+
+#: template-parts/watch/content-controls.php:17
+msgid "Light"
+msgstr "Lampu"
+
+#: template-parts/watch/content-controls.php:19
+msgid "Share"
+msgstr "Bagikan"
+
+#: template-parts/watch/content-controls.php:21
+msgid "Report"
+msgstr "Laporkan"
+
+#: template-parts/watch/content-episodes.php:22
+msgid "Go to episode"
+msgstr "Ke episode"
+
+#: template-parts/watch/content-episodes.php:24
+msgid "Find number"
+msgstr "Cari nomor"
+
+#: template-parts/watch/content-folder.php:12
+msgid "Movie Files"
+msgstr "File Film"
+
+#: template-parts/watch/content-folder.php:16
+msgid "Movie 1"
+msgstr "Film 1"
+
+#: template-parts/watch/content-report.php:14
+msgid "Report an Issue"
+msgstr "Laporkan Masalah"
+
+#: template-parts/watch/content-report.php:17
+msgid "Please let us know what's wrong so we can fix it as soon as possible."
+msgstr "Tolong beri tahu kami apa masalahnya supaya bisa segera kami perbaiki."
+
+#: template-parts/watch/content-report.php:33
+msgid "Issue:"
+msgstr "Masalah:"
+
+#: template-parts/watch/content-report.php:35
+msgid "-- What's wrong --"
+msgstr "-- Apa masalahnya --"
+
+#: template-parts/watch/content-report.php:43
+msgid "Send Report"
+msgstr "Kirim Laporan"
+
+#: template-parts/watch/content-servers.php:13
+msgid "If current server doesn't work please try other servers below."
+msgstr "Kalau server ini tidak jalan, silakan coba server lain di bawah."

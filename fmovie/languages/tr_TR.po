@@ -1,0 +1,1667 @@
+# Copyright (C) 2026 fr0zen
+# This file is distributed under the Regular.
+msgid ""
+msgstr ""
+"Project-Id-Version: fmovie 5.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
+"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"PO-Revision-Date: 2026-12-10 22:00+0000\n"
+"Last-Translator: FMovies\n"
+"Language-Team: FMovies\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: fmovie\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "fmovie"
+msgstr "fmovie"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://fr0zen.store/fmovies/"
+msgstr "https://fr0zen.store/fmovies/"
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Created with bootstrap front-end framework libraries, mobile friendly, fast, "
+"lightweight and functional template with built-in TMDB premium importer, "
+"allows you to create a movies, tv series & anime database."
+msgstr ""
+"Bootstrap ön yüz kütüphaneleriyle hazırlanmış; mobil uyumlu, hızlı, hafif ve "
+"kullanışlı bir tema. Dahili premium TMDB içe aktarıcısıyla film, dizi ve "
+"anime veritabanı oluşturmanı sağlar."
+
+#. Author of the theme
+#: style.css
+msgid "fr0zen"
+msgstr "fr0zen"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://fr0zen.store"
+msgstr "https://fr0zen.store"
+
+#: 404.php:15
+msgid "Page not found."
+msgstr "Sayfa bulunamadı."
+
+#: 404.php:16
+msgid "Back to home page"
+msgstr "Ana sayfaya dön"
+
+#: comments.php:16
+msgid "No Comments"
+msgstr "Yorum yok"
+
+#: comments.php:16
+msgid "1 Comment"
+msgstr "1 Yorum"
+
+#: comments.php:16 template-parts/watch/content-controls.php:14
+msgid "Comments"
+msgstr "Yorum"
+
+#: comments.php:33 template-parts/content/content-featured.php:55
+#: template-parts/content/content-trending.php:40
+msgid "Previous"
+msgstr "Önceki"
+
+#: comments.php:34 inc/importer.php:196
+#: template-parts/content/content-featured.php:56
+#: template-parts/content/content-trending.php:39
+msgid "Next"
+msgstr "Sonraki"
+
+#: comments.php:41
+msgid "Comments are closed."
+msgstr "Yorumlar kapalı."
+
+#. Template Name of the theme
+msgid "home"
+msgstr "Ana sayfa"
+
+#: inc/colors.php:28
+msgid "Default"
+msgstr "Varsayılan"
+
+#: inc/colors.php:29
+msgid "Blue"
+msgstr "Mavi"
+
+#: inc/colors.php:30
+msgid "Grey"
+msgstr "Gri"
+
+#: inc/colors.php:31
+msgid "Red"
+msgstr "Kırmızı"
+
+#: inc/colors.php:32
+msgid "Purple"
+msgstr "Mor"
+
+#: inc/colors.php:33
+msgid "Cherry"
+msgstr "Vişne"
+
+#: inc/colors.php:34
+msgid "Pink"
+msgstr "Pembe"
+
+#: inc/colors.php:35
+msgid "Yellow"
+msgstr "Sarı"
+
+#: inc/colors.php:36
+msgid "Orange"
+msgstr "Turuncu"
+
+#: inc/colors.php:37
+msgid "Light blue"
+msgstr "Açık mavi"
+
+#. translators: 1: comment date, 2: comment time.
+#: inc/comments.php:42
+msgid "%1$s at %2$s"
+msgstr "%1$s, %2$s"
+
+#: inc/comments.php:46
+msgid "Comment awaiting approval"
+msgstr "Yorum onay bekliyor"
+
+#: inc/comments.php:55
+msgid "Reply"
+msgstr "Yanıtla"
+
+#: inc/core.php:139 inc/editor.php:33 inc/filters.php:418 inc/importer.php:180
+#: inc/template-tags.php:224
+msgid "Year"
+msgstr "Yıl"
+
+#: inc/core.php:140 inc/filters.php:412 inc/importer.php:182
+#: inc/template-tags.php:223 inc/widgets.php:48 inc/widgets.php:61
+#: template-parts/content/content-loop.php:60
+msgid "Genre"
+msgstr "Tür"
+
+#: inc/core.php:141 inc/editor.php:52
+msgid "Poster"
+msgstr "Afiş"
+
+#: inc/core.php:142 inc/filters.php:401 pages/favorites.php:27
+msgid "Type"
+msgstr "Tip"
+
+#: inc/core.php:143
+msgid "Score"
+msgstr "Puan"
+
+#: inc/core.php:170 inc/editor.php:174 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "TV"
+msgstr "Dizi"
+
+#: inc/core.php:170
+msgid "MOVIE"
+msgstr "FİLM"
+
+#: inc/core.php:235 inc/options.php:445 inc/options.php:587
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: inc/core.php:236 inc/importer.php:95 inc/importer.php:96
+#: inc/importer.php:169
+msgid "Importer"
+msgstr "İçe Aktarıcı"
+
+#: inc/core.php:309
+msgid "Activate it now."
+msgstr "Şimdi etkinleştir."
+
+#: inc/core.php:310
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms."
+msgstr ""
+"FMovies, başlık ayrıntıları (oyuncular, yönetmenler, ülkeler...) ve formlar "
+"için FMovies Companion eklentisine ihtiyaç duyar."
+
+#: inc/core.php:313
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms. Add it to the plugins folder and "
+"activate it."
+msgstr ""
+"FMovies, başlık ayrıntıları (oyuncular, yönetmenler, ülkeler...) ve formlar "
+"için FMovies Companion eklentisine ihtiyaç duyar. Eklentiler klasörüne "
+"ekleyip etkinleştir."
+
+#: inc/editor.php:29
+msgid "TMDb"
+msgstr "TMDb"
+
+#: inc/editor.php:30
+msgid "IMDb"
+msgstr "IMDb"
+
+#: inc/editor.php:31
+msgid "Vote average"
+msgstr "Ortalama puan"
+
+#: inc/editor.php:32
+msgid "Vote count"
+msgstr "Oy sayısı"
+
+#: inc/editor.php:34
+msgid "Runtime"
+msgstr "Süre"
+
+#: inc/editor.php:35
+msgid "Certification"
+msgstr "Yaş sınırı"
+
+#: inc/editor.php:36
+msgid "Status"
+msgstr "Durum"
+
+#: inc/editor.php:37
+msgid "Original title"
+msgstr "Orijinal başlık"
+
+#: inc/editor.php:38
+msgid "Original name"
+msgstr "Orijinal ad"
+
+#: inc/editor.php:39
+msgid "Tagline"
+msgstr "Slogan"
+
+#: inc/editor.php:40 inc/filters.php:29
+msgid "Release date"
+msgstr "Çıkış tarihi"
+
+#: inc/editor.php:41
+msgid "First air date"
+msgstr "İlk yayın tarihi"
+
+#: inc/editor.php:42
+msgid "Last air date"
+msgstr "Son yayın tarihi"
+
+#: inc/editor.php:43
+msgid "Seasons"
+msgstr "Sezonlar"
+
+#: inc/editor.php:44
+msgid "Episodes"
+msgstr "Bölümler"
+
+#: inc/editor.php:45
+msgid "Last episode"
+msgstr "Son bölüm"
+
+#: inc/editor.php:46
+msgid "YouTube"
+msgstr "YouTube"
+
+#: inc/editor.php:47
+msgid "Homepage"
+msgstr "Resmi site"
+
+#: inc/editor.php:48 inc/filters.php:33
+msgid "Popularity"
+msgstr "Popülerlik"
+
+#: inc/editor.php:49
+msgid "Budget"
+msgstr "Bütçe"
+
+#: inc/editor.php:50
+msgid "Revenue"
+msgstr "Hasılat"
+
+#: inc/editor.php:51
+msgid "Production"
+msgstr "Yapım"
+
+#: inc/editor.php:53
+msgid "Backdrop"
+msgstr "Arka plan görseli"
+
+#: inc/editor.php:83
+msgid "TMDB"
+msgstr "TMDB"
+
+#: inc/editor.php:85
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: inc/editor.php:86 inc/options.php:351
+msgid "Servers"
+msgstr "Sunucular"
+
+#: inc/editor.php:138
+msgid "Fetching…"
+msgstr "Getiriliyor…"
+
+#: inc/editor.php:139 inc/importer.php:124
+msgid "The request failed, try again."
+msgstr "İstek başarısız oldu, tekrar dene."
+
+#. translators: %s: title name
+#: inc/editor.php:141
+msgid "%s loaded. Check the data and save the post."
+msgstr "%s yüklendi. Verileri kontrol edip yazıyı kaydet."
+
+#: inc/editor.php:142
+msgid "Host name"
+msgstr "Host adı"
+
+#: inc/editor.php:143
+msgid "Embed URL"
+msgstr "Gömme URL'si"
+
+#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
+#: template-parts/content/content-loop.php:15
+msgid "Remove"
+msgstr "Kaldır"
+
+#: inc/editor.php:145 inc/watch.php:136
+msgid "Season"
+msgstr "Sezon"
+
+#: inc/editor.php:146 inc/watch.php:137
+msgid "Episode"
+msgstr "Bölüm"
+
+#: inc/editor.php:147
+msgid "Add episode"
+msgstr "Bölüm ekle"
+
+#. translators: %s: server number
+#: inc/editor.php:149
+msgid "Server %s"
+msgstr "Sunucu %s"
+
+#. translators: %s: link number
+#: inc/editor.php:151
+msgid "Link %s"
+msgstr "Bağlantı %s"
+
+#: inc/editor.php:173 inc/seo.php:556 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "Movie"
+msgstr "Film"
+
+#: inc/editor.php:175
+msgid "TMDb ID"
+msgstr "TMDb ID"
+
+#: inc/editor.php:175
+msgid "TMDb or IMDb ID"
+msgstr "TMDb veya IMDb ID"
+
+#: inc/editor.php:176
+msgid "Fetch"
+msgstr "Getir"
+
+#: inc/editor.php:217
+msgid "TMDB image path, for example /abc123.jpg"
+msgstr "TMDB görsel yolu, örneğin /abc123.jpg"
+
+#: inc/editor.php:219
+msgid "Trailer: YouTube video ID or address"
+msgstr "Fragman: YouTube video ID'si veya adresi"
+
+#: inc/editor.php:221
+msgid "For example 109 min"
+msgstr "Örneğin 109 min"
+
+#: inc/editor.php:254 inc/editor.php:267
+msgid "Autoembed"
+msgstr "Otomatik gömme"
+
+#: inc/editor.php:255 inc/editor.php:268
+msgid "Yes"
+msgstr "Evet"
+
+#: inc/editor.php:256 inc/editor.php:269
+msgid "No"
+msgstr "Hayır"
+
+#: inc/editor.php:259
+msgid ""
+"These servers replace the automatic ones. With an empty list the automatic "
+"servers stay."
+msgstr ""
+"Bu sunucular otomatik olanların yerine geçer. Liste boşsa otomatik sunucular "
+"kalır."
+
+#: inc/editor.php:261
+msgid "Add Server"
+msgstr "Sunucu Ekle"
+
+#: inc/editor.php:272
+msgid ""
+"Add only the episodes you have links for: every other episode keeps the "
+"automatic servers."
+msgstr ""
+"Yalnızca bağlantısı elinde olan bölümleri ekle: diğer tüm bölümlerde "
+"otomatik sunucular kalır."
+
+#: inc/editor.php:274
+msgid "Add season"
+msgstr "Sezon ekle"
+
+#: inc/editor.php:344 inc/importer.php:208
+msgid "You are not allowed to do this, reload the page and try again."
+msgstr "Bunu yapma iznin yok, sayfayı yenileyip tekrar dene."
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid "Is it legal to watch movies on %s ?"
+msgstr "%s üzerinde film izlemek yasal mı?"
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid ""
+"Absolutely, Watching is totally legal. We also do not host the movies, we "
+"link to them."
+msgstr ""
+"Kesinlikle, izlemek tamamen yasal. Ayrıca filmleri biz barındırmıyoruz, "
+"yalnızca bağlantı veriyoruz."
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "I can't find my favorite movies, what can I do?"
+msgstr "Sevdiğim filmleri bulamıyorum, ne yapabilirim?"
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "Please use the Request form and we will upload these movies for you."
+msgstr "Lütfen İstek formunu kullan, bu filmleri senin için yükleyelim."
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid "How to change quality of the movie i am watching ?"
+msgstr "İzlediğim filmin kalitesini nasıl değiştirebilirim?"
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid ""
+"Most of movies have some quality options (1080p, 720p, 480p, 360p). You can "
+"choose which you want. Some of them just have 720p and 360p and it will "
+"display HD/SD badge."
+msgstr ""
+"Filmlerin çoğunda birkaç kalite seçeneği bulunur (1080p, 720p, 480p, 360p). "
+"İstediğini seçebilirsin. Bazılarında yalnızca 720p ve 360p vardır; bu "
+"durumda HD/SD rozeti görünür."
+
+#: inc/favorites.php:31
+msgid "Favorite"
+msgstr "Favori"
+
+#: inc/favorites.php:33
+msgid "It looks like you haven't added any favorites!"
+msgstr "Görünüşe göre henüz hiç favori eklememişsin!"
+
+#: inc/favorites.php:34
+msgid "An error occurred, please reload the page."
+msgstr "Bir hata oluştu, lütfen sayfayı yenile."
+
+#. translators: %d: number of titles shown.
+#: inc/favorites.php:36
+msgid "Titles: %d"
+msgstr "Başlık: %d"
+
+#: inc/favorites.php:37
+msgid "Remove all your favorites?"
+msgstr "Tüm favorilerin kaldırılsın mı?"
+
+#: inc/filters.php:27
+msgid "Updated"
+msgstr "Son güncellenen"
+
+#: inc/filters.php:28 pages/favorites.php:26
+msgid "Added"
+msgstr "Son eklenen"
+
+#: inc/filters.php:30
+msgid "Name A-Z"
+msgstr "İsim A-Z"
+
+#: inc/filters.php:31
+msgid "Name Z-A"
+msgstr "İsim Z-A"
+
+#: inc/filters.php:32
+msgid "Average"
+msgstr "Ortalama puan"
+
+#: inc/filters.php:34
+msgid "Votes"
+msgstr "Oy sayısı"
+
+#: inc/filters.php:35
+msgid "Views"
+msgstr "İzlenme"
+
+#: inc/filters.php:36
+msgid "Random"
+msgstr "Rastgele"
+
+#. translators: %d: number of selected options.
+#: inc/filters.php:351
+msgid "Selected: %d"
+msgstr "Seçilen: %d"
+
+#: inc/filters.php:394 searchform.php:11 searchform.php:12
+#: template-parts/header/search-form.php:15
+msgid "Search..."
+msgstr "Ara..."
+
+#: inc/filters.php:404 inc/importer.php:173 pages/favorites.php:21
+#: template-parts/content/content-tabs.php:14
+msgid "Movies"
+msgstr "Filmler"
+
+#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:556
+#: pages/favorites.php:22 template-parts/content/content-tabs.php:15
+msgid "TV Series"
+msgstr "Diziler"
+
+#: inc/filters.php:415 inc/template-tags.php:222 inc/template-tags.php:234
+msgid "Country"
+msgstr "Ülke"
+
+#: inc/filters.php:421
+msgctxt "age rating of a title"
+msgid "Rating"
+msgstr "Yaş sınırı"
+
+#: inc/filters.php:424 inc/importer.php:181
+msgid "Sort by"
+msgstr "Sırala"
+
+#: inc/filters.php:427
+msgid "reset"
+msgstr "sıfırla"
+
+#: inc/filters.php:430 template-parts/header/search-form.php:11
+#: template-parts/header/search-form.php:13
+msgid "Filter"
+msgstr "Filtrele"
+
+#: inc/forms.php:28
+msgid "Send"
+msgstr "Gönder"
+
+#: inc/forms.php:33 inc/forms.php:55 inc/forms.php:58
+#: template-parts/login/modal.php:27
+msgid "Your email"
+msgstr "E-posta adresin"
+
+#: inc/forms.php:38
+msgid "Subject"
+msgstr "Konu"
+
+#: inc/forms.php:42
+msgid "What we can help you with?"
+msgstr "Sana nasıl yardımcı olabiliriz?"
+
+#: inc/forms.php:44
+msgid "Message"
+msgstr "Mesaj"
+
+#: inc/forms.php:50
+msgid "Send request"
+msgstr "İstek gönder"
+
+#: inc/forms.php:61
+msgid "Title"
+msgstr "Başlık"
+
+#: inc/forms.php:64
+msgid "Movie/TV name"
+msgstr "Film/Dizi adı"
+
+#: inc/forms.php:67
+msgid "Link to IMDb or any if possible"
+msgstr "Varsa IMDb veya başka bir bağlantı"
+
+#: inc/forms.php:70
+msgid "Enter link here"
+msgstr "Bağlantıyı buraya gir"
+
+#: inc/forms.php:71
+msgid "Link"
+msgstr "Bağlantı"
+
+#: inc/forms.php:74
+msgid "Description"
+msgstr "Açıklama"
+
+#: inc/forms.php:77
+msgid "More details about it if possible"
+msgstr "Mümkünse biraz daha ayrıntı ver"
+
+#: inc/forms.php:95
+msgid "There was an error trying to send your message. Please try again later."
+msgstr "Mesajın gönderilirken bir hata oluştu. Lütfen daha sonra tekrar dene."
+
+#: inc/forms.php:123
+msgid "Please fill out this field."
+msgstr "Lütfen bu alanı doldur."
+
+#: inc/forms.php:126
+msgid "This field has a too long input."
+msgstr "Bu alana girilen metin çok uzun."
+
+#: inc/forms.php:128
+msgid "Please enter an email address."
+msgstr "Lütfen bir e-posta adresi gir."
+
+#: inc/forms.php:130
+msgid "Please enter a URL."
+msgstr "Lütfen bir URL gir."
+
+#: inc/forms.php:152
+msgid "One or more fields have an error. Please check and try again."
+msgstr "Bir veya daha fazla alanda hata var. Lütfen kontrol edip tekrar dene."
+
+#. translators: 1: site name, 2: site address
+#: inc/forms.php:168
+msgid "This message was sent from a form on your website (%1$s %2$s)."
+msgstr "Bu mesaj web sitendeki bir formdan gönderildi (%1$s %2$s)."
+
+#: inc/forms.php:185
+msgid "Thank you for your message. It has been sent."
+msgstr "Mesajın için teşekkürler. Gönderildi."
+
+#: inc/forms.php:265
+msgid "Leave this field empty"
+msgstr "Bu alanı boş bırak"
+
+#: inc/importer.php:73
+msgid "Most popular"
+msgstr "En popüler"
+
+#: inc/importer.php:74
+msgid "Least popular"
+msgstr "En az popüler"
+
+#: inc/importer.php:75
+msgid "Newest"
+msgstr "En yeni"
+
+#: inc/importer.php:76
+msgid "Oldest"
+msgstr "En eski"
+
+#: inc/importer.php:77
+msgid "Best rated"
+msgstr "En yüksek puanlı"
+
+#: inc/importer.php:78
+msgid "Worst rated"
+msgstr "En düşük puanlı"
+
+#: inc/importer.php:82
+msgid "Highest revenue"
+msgstr "En yüksek hasılat"
+
+#: inc/importer.php:83
+msgid "Most voted"
+msgstr "En çok oylanan"
+
+#. translators: 1: page number, 2: number of pages, 3: number of titles
+#: inc/importer.php:117
+msgid "Page %1$s of %2$s, %3$s titles"
+msgstr "Sayfa %1$s / %2$s, %3$s içerik"
+
+#: inc/importer.php:118
+msgid "No results were found for your query."
+msgstr "Aramanla eşleşen sonuç bulunamadı."
+
+#: inc/importer.php:119
+msgid "In the catalogue"
+msgstr "Katalogda"
+
+#. translators: 1: titles done, 2: titles to import
+#: inc/importer.php:121
+msgid "Importing %1$s of %2$s…"
+msgstr "İçe aktarılıyor: %1$s / %2$s…"
+
+#. translators: 1: imported titles, 2: failed titles
+#: inc/importer.php:123
+msgid "Imported: %1$s. Failed: %2$s."
+msgstr "İçe aktarılan: %1$s. Başarısız: %2$s."
+
+#: inc/importer.php:178
+msgid "Listing"
+msgstr "Liste"
+
+#: inc/importer.php:179
+msgid "Enter TV Show title"
+msgstr "Dizi adını gir"
+
+#: inc/importer.php:179
+msgid "Enter Movie title"
+msgstr "Film adını gir"
+
+#: inc/importer.php:183 inc/tmdb.php:108 inc/tmdb.php:118
+msgid "Search"
+msgstr "Ara"
+
+#: inc/importer.php:187
+msgid "Bulk import"
+msgstr "Toplu içe aktar"
+
+#: inc/importer.php:194
+msgid "Back"
+msgstr "Geri"
+
+#: inc/login.php:87
+msgid "Sending user info, please wait..."
+msgstr "Bilgilerin gönderiliyor, lütfen bekle..."
+
+#: inc/login.php:88
+msgid "Something went wrong. Please try again."
+msgstr "Bir şeyler ters gitti. Lütfen tekrar dene."
+
+#: inc/login.php:89 inc/login.php:191 inc/login.php:199 inc/login.php:268
+msgid "This field is required"
+msgstr "Bu alan zorunlu"
+
+#: inc/login.php:90 inc/login.php:201
+msgid "Please enter a valid email address"
+msgstr "Lütfen geçerli bir e-posta adresi gir"
+
+#: inc/login.php:91 inc/login.php:210
+msgid "Please enter the same value again."
+msgstr "Lütfen aynı değeri tekrar gir."
+
+#. translators: %d: number of characters.
+#: inc/login.php:93 inc/login.php:208
+msgid "Enter at least %d characters"
+msgstr "En az %d karakter gir"
+
+#: inc/login.php:94 inc/login.php:193
+msgid "Letters, numbers and underscores only"
+msgstr "Yalnızca harf, rakam ve alt çizgi"
+
+#: inc/login.php:111
+msgid "Sign in is not available."
+msgstr "Giriş kullanılamıyor."
+
+#: inc/login.php:114
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Oturumunun süresi doldu. Sayfayı yenileyip tekrar dene."
+
+#: inc/login.php:117
+msgid "Too many attempts. Please try again later."
+msgstr "Çok fazla deneme yapıldı. Lütfen daha sonra tekrar dene."
+
+#: inc/login.php:163
+msgid "Wrong username or password."
+msgstr "Kullanıcı adı veya şifre yanlış."
+
+#: inc/login.php:168
+msgid "Login successful, redirecting..."
+msgstr "Giriş başarılı, yönlendiriliyorsun..."
+
+#: inc/login.php:182
+msgid "User registration is currently not allowed."
+msgstr "Şu anda yeni üye kaydı alınmıyor."
+
+#: inc/login.php:195
+msgid "This username is already taken."
+msgstr "Bu kullanıcı adı zaten alınmış."
+
+#: inc/login.php:203
+msgid "This email is already registered"
+msgstr "Bu e-posta zaten kayıtlı"
+
+#: inc/login.php:216
+msgid "Please check the fields below."
+msgstr "Lütfen aşağıdaki alanları kontrol et."
+
+#: inc/login.php:247
+msgid "Signup successful"
+msgstr "Kayıt başarılı"
+
+#: inc/login.php:267
+msgid "Please enter your Username or E-mail address"
+msgstr "Lütfen kullanıcı adını veya e-posta adresini gir"
+
+#: inc/login.php:277
+msgid ""
+"If that account exists, we have just sent it an email with password reset "
+"instructions."
+msgstr ""
+"Böyle bir hesap varsa, şifre sıfırlama talimatlarını içeren bir e-postayı az "
+"önce gönderdik."
+
+#: inc/options.php:267
+msgid "General"
+msgstr "Genel"
+
+#: inc/options.php:270
+msgid "The Movie Database"
+msgstr "The Movie Database"
+
+#: inc/options.php:271
+msgid "Titles, posters and episodes are read from TMDB."
+msgstr "Başlıklar, afişler ve bölümler TMDB'den alınır."
+
+#: inc/options.php:275
+msgid "API key"
+msgstr "API anahtarı"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "Your TMDB API key. %s"
+msgstr "TMDB API anahtarın. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "How to get one"
+msgstr "Nasıl alınır"
+
+#: inc/options.php:281
+msgid "Language"
+msgstr "Dil"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid ""
+"Language of titles and plots, for example en-US, es-ES, fr-FR, it-IT, de-DE, "
+"pt-BR, hi-IN. %s"
+msgstr ""
+"Başlıkların ve konu özetlerinin dili, örneğin en-US, es-ES, fr-FR, it-IT, de-"
+"DE, pt-BR, hi-IN. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid "All languages"
+msgstr "Tüm diller"
+
+#: inc/options.php:290
+msgid "Home"
+msgstr "Ana Sayfa"
+
+#: inc/options.php:293
+msgid "Home page"
+msgstr "Ana sayfa"
+
+#: inc/options.php:295
+msgid "Slider"
+msgstr "Slider"
+
+#: inc/options.php:295
+msgid "Show the slider"
+msgstr "Slider'ı göster"
+
+#: inc/options.php:295
+msgid "It lists the titles of the \"Slider\" category."
+msgstr "\"Slider\" kategorisindeki içerikleri listeler."
+
+#: inc/options.php:296 template-parts/content/content-tabs.php:22
+msgid "Recommended"
+msgstr "Önerilenler"
+
+#: inc/options.php:296
+msgid "Show the recommended tabs"
+msgstr "Önerilenler sekmelerini göster"
+
+#: inc/options.php:296
+msgid "They list the titles of the \"Recommended\" category."
+msgstr "\"Recommended\" kategorisindeki içerikleri listeler."
+
+#: inc/options.php:297
+msgid "Trending"
+msgstr "Trendler"
+
+#: inc/options.php:297
+msgid "Show the trending row"
+msgstr "Trendler satırını göster"
+
+#: inc/options.php:297
+msgid "It lists the titles of the \"Trending\" category."
+msgstr "\"Trending\" kategorisindeki içerikleri listeler."
+
+#: inc/options.php:298 template-parts/content/content-latest.php:9
+msgid "Latest Movies"
+msgstr "Son Eklenen Filmler"
+
+#: inc/options.php:298
+msgid "Show the latest movies"
+msgstr "Son eklenen filmleri göster"
+
+#: inc/options.php:299 template-parts/content/content-latest.php:10
+msgid "Latest TV Series"
+msgstr "Son Eklenen Diziler"
+
+#: inc/options.php:299
+msgid "Show the latest TV series"
+msgstr "Son eklenen dizileri göster"
+
+#: inc/options.php:303
+msgid "Whole site"
+msgstr "Tüm site"
+
+#: inc/options.php:305 template-parts/header/site-login.php:20
+msgid "Login"
+msgstr "Giriş Yap"
+
+#: inc/options.php:305
+msgid "Show the Login / Logout button in the header"
+msgstr "Üst kısımda Giriş Yap / Çıkış Yap düğmesini göster"
+
+#: inc/options.php:305
+msgid ""
+"New accounts can sign up only while \"Anyone can register\" is ticked in "
+"Settings > General."
+msgstr ""
+"Yeni hesaplar yalnızca Ayarlar > Genel bölümünde \"Herkes kayıt olabilir\" "
+"işaretliyken oluşturulabilir."
+
+#: inc/options.php:306
+msgid "Related titles"
+msgstr "Benzer içerikler"
+
+#: inc/options.php:306
+msgid "Show \"You may also like\" under every title"
+msgstr "Her içeriğin altında \"Bunları da beğenebilirsin\" bölümünü göster"
+
+#: inc/options.php:307
+msgid "Share buttons"
+msgstr "Paylaşım düğmeleri"
+
+#: inc/options.php:307
+msgid "Show the social sharing buttons"
+msgstr "Sosyal paylaşım düğmelerini göster"
+
+#: inc/options.php:313
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: inc/options.php:320
+msgid "Theme color"
+msgstr "Tema rengi"
+
+#: inc/options.php:323
+msgid "Home description"
+msgstr "Ana sayfa açıklaması"
+
+#: inc/options.php:323
+msgid ""
+"Text under the search box of the front page. Leave empty for the standard "
+"text."
+msgstr ""
+"Ön sayfadaki arama kutusunun altındaki metin. Standart metin için boş bırak."
+
+#: inc/options.php:324
+msgid "Footer description"
+msgstr "Alt kısım açıklaması"
+
+#: inc/options.php:324
+msgid "Text of the footer. Leave empty for the standard text."
+msgstr "Alt kısım metni. Standart metin için boş bırak."
+
+#: inc/options.php:330
+msgid "Advertising"
+msgstr "Reklam"
+
+#: inc/options.php:334
+msgid "Banners"
+msgstr "Bannerlar"
+
+#: inc/options.php:334
+msgid "Show the two banners"
+msgstr "İki bannerı göster"
+
+#: inc/options.php:335
+msgid "Link of banner 1"
+msgstr "Banner 1 bağlantısı"
+
+#: inc/options.php:335 inc/options.php:337
+msgid "Where the banner sends people when clicked."
+msgstr "Bannera tıklandığında gidilecek adres."
+
+#: inc/options.php:336
+msgid "Text of banner 1"
+msgstr "Banner 1 metni"
+
+#: inc/options.php:337
+msgid "Link of banner 2"
+msgstr "Banner 2 bağlantısı"
+
+#: inc/options.php:338
+msgid "Text of banner 2"
+msgstr "Banner 2 metni"
+
+#: inc/options.php:344
+msgid "Player"
+msgstr "Oynatıcı"
+
+#: inc/options.php:352
+msgid ""
+"The theme comes with no server. Add your own: a name, the movie address and "
+"the TV address. Leave the list empty to show no player source at all."
+msgstr ""
+"Tema hiçbir sunucu içermez. Kendi sunucularını ekle: bir ad, film adresi ve "
+"dizi adresi. Oynatıcıda hiç kaynak göstermemek için listeyi boş bırak."
+
+#: inc/options.php:359
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: inc/options.php:537
+msgid "Name"
+msgstr "Ad"
+
+#: inc/options.php:541
+msgid "e.g. Server 1"
+msgstr "örn. Sunucu 1"
+
+#: inc/options.php:542
+msgid "Movie address"
+msgstr "Film adresi"
+
+#: inc/options.php:545
+msgid "TV address"
+msgstr "Dizi adresi"
+
+#: inc/options.php:559
+msgid "No server yet."
+msgstr "Henüz sunucu yok."
+
+#: inc/options.php:560
+msgid "Add server"
+msgstr "Sunucu ekle"
+
+#. translators: %s: list of the placeholders, already formatted.
+#: inc/options.php:565
+msgid ""
+"In the addresses you can use these placeholders: %s. The theme replaces them "
+"with the real values."
+msgstr ""
+"Adreslerde şu yer tutucuları kullanabilirsin: %s. Tema bunları gerçek "
+"değerlerle değiştirir."
+
+#: inc/options.php:596
+msgid "Restore the default settings"
+msgstr "Varsayılan ayarları geri yükle"
+
+#: inc/options.php:597
+msgid ""
+"Every setting of these tabs goes back to its starting value. Titles, pages, "
+"menus and widgets are not touched."
+msgstr ""
+"Bu sekmelerdeki tüm ayarlar başlangıç değerine döner. İçeriklere, sayfalara, "
+"menülere ve bileşenlere dokunulmaz."
+
+#: inc/options.php:598
+msgid "Yes, reset the settings"
+msgstr "Evet, ayarları sıfırla"
+
+#: inc/options.php:599
+msgid "Reset settings"
+msgstr "Ayarları sıfırla"
+
+#: inc/options.php:619
+msgid "You are not allowed to do this."
+msgstr "Bunu yapma iznin yok."
+
+#: inc/options.php:626
+msgid "The settings are back to their default values."
+msgstr "Ayarlar varsayılan değerlerine döndü."
+
+#: inc/queries.php:118 pages/favorites.php:14 pages/favorites.php:20
+msgid "All"
+msgstr "Tümü"
+
+#. translators: %d: number of stars
+#: inc/rating.php:115
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d yıldız"
+msgstr[1] "%d yıldız"
+
+#. translators: 1: average vote, 2: number of votes
+#: inc/rating.php:122
+msgid "%1$s out of 5. %2$s vote."
+msgid_plural "%1$s out of 5. %2$s votes."
+msgstr[0] "5 üzerinden %1$s. %2$s oy."
+msgstr[1] "5 üzerinden %1$s. %2$s oy."
+
+#: inc/rating.php:162 inc/report.php:35
+msgid "Your session expired, reload the page and try again."
+msgstr "Oturumunun süresi doldu, sayfayı yenileyip tekrar dene."
+
+#: inc/rating.php:169
+msgid "Invalid vote."
+msgstr "Geçersiz oy."
+
+#: inc/rating.php:173
+msgid "You already voted."
+msgstr "Zaten oy verdin."
+
+#: inc/report.php:19
+msgid "No video"
+msgstr "Video yok"
+
+#: inc/report.php:20
+msgid "Spam"
+msgstr "Spam"
+
+#: inc/report.php:21
+msgid "Wrong video"
+msgstr "Yanlış video"
+
+#: inc/report.php:22
+msgid "No Audio"
+msgstr "Ses Yok"
+
+#: inc/report.php:23
+msgid "Copyright Infringement"
+msgstr "Telif Hakkı İhlali"
+
+#. translators: %d: minutes left.
+#: inc/report.php:42 inc/styles.php:68
+msgid "You already sent a report. You can send another one in %d min."
+msgstr "Zaten bir bildirim gönderdin. %d dk sonra yenisini gönderebilirsin."
+
+#: inc/report.php:50 template-parts/watch/content-report.php:20
+msgid "Report data must not be empty."
+msgstr "Bildirim boş olamaz."
+
+#: inc/report.php:71
+msgid "The report could not be sent, please try again later."
+msgstr "Bildirim gönderilemedi, lütfen daha sonra tekrar dene."
+
+#: inc/report.php:74 inc/styles.php:69
+#: template-parts/watch/content-report.php:24
+msgid "Thanks for your report!"
+msgstr "Bildirimin için teşekkürler!"
+
+#. translators: %d: minutes left.
+#: inc/security.php:151
+msgid "You already sent this. Please wait %d minute before sending again."
+msgid_plural ""
+"You already sent this. Please wait %d minutes before sending again."
+msgstr[0] "Bunu zaten gönderdin. Tekrar göndermeden önce %d dakika bekle."
+msgstr[1] "Bunu zaten gönderdin. Tekrar göndermeden önce %d dakika bekle."
+
+#: inc/seo.php:552
+msgid "Release year of the title"
+msgstr "Başlığın çıkış yılı"
+
+#: inc/seo.php:558
+msgid "Movie or TV Series"
+msgstr "Film veya Dizi"
+
+#: inc/setup.php:39
+msgid "Header"
+msgstr "Üst Kısım"
+
+#: inc/setup.php:40
+msgid "Footer Left"
+msgstr "Alt Kısım Sol"
+
+#: inc/setup.php:41
+msgid "Footer Right"
+msgstr "Alt Kısım Sağ"
+
+#: inc/setup.php:132
+msgid "Proudly powered by WordPress"
+msgstr "WordPress gururla sunar"
+
+#. translators: 1: theme name, 2: theme author.
+#: inc/setup.php:135
+msgid "Theme: %1$s by %2$s."
+msgstr "Tema: %1$s, geliştiren: %2$s."
+
+#. translators: %s: theme version.
+#: inc/setup.php:140
+msgid "Version: %s"
+msgstr "Sürüm: %s"
+
+#: inc/suggestions.php:27
+msgid "View all results"
+msgstr "Tüm sonuçları gör"
+
+#: inc/template-tags.php:225
+msgid "Creator"
+msgstr "Yaratıcı"
+
+#: inc/template-tags.php:225
+msgid "Director"
+msgstr "Yönetmen"
+
+#: inc/template-tags.php:226
+msgid "Stars"
+msgstr "Oyuncular"
+
+#: inc/template-tags.php:227
+msgid "Tags"
+msgstr "Etiketler"
+
+#: inc/tmdb.php:54
+msgid "Add your TMDB API key in FMovies > Settings."
+msgstr "TMDB API anahtarınızı FMovies > Ayarlar bölümüne ekleyin."
+
+#: inc/tmdb.php:63
+msgid "TMDB could not be reached, try again in a moment."
+msgstr "TMDB'ye ulaşılamadı, birazdan tekrar dene."
+
+#: inc/tmdb.php:71
+msgid "TMDB is receiving too many requests, try again in a moment."
+msgstr "TMDB çok fazla istek alıyor, birazdan tekrar dene."
+
+#. translators: %s: error reported by TMDB
+#: inc/tmdb.php:76
+msgid "TMDB answered: %s"
+msgstr "TMDB yanıtı: %s"
+
+#: inc/tmdb.php:109 inc/tmdb.php:119 template-parts/content/content-tabs.php:16
+msgid "Popular"
+msgstr "Popüler"
+
+#: inc/tmdb.php:110 inc/tmdb.php:120
+msgid "Top Rated"
+msgstr "En Yüksek Puanlılar"
+
+#: inc/tmdb.php:111
+msgid "On the air"
+msgstr "Yayında"
+
+#: inc/tmdb.php:112 inc/tmdb.php:123
+msgid "Anime"
+msgstr "Anime"
+
+#: inc/tmdb.php:113 inc/tmdb.php:124
+msgid "Discover"
+msgstr "Keşfet"
+
+#: inc/tmdb.php:121
+msgid "Upcoming"
+msgstr "Yakında"
+
+#: inc/tmdb.php:122
+msgid "Now Playing"
+msgstr "Vizyonda"
+
+#: inc/tmdb.php:142
+msgid "Unknown listing."
+msgstr "Bilinmeyen liste."
+
+#: inc/tmdb.php:153
+msgid "Type a title to search for."
+msgstr "Aramak için bir başlık yaz."
+
+#: inc/tmdb.php:261
+msgid "Enter a TMDB id."
+msgstr "Bir TMDB ID'si gir."
+
+#: inc/tmdb.php:607
+msgid "This title is already in the catalogue."
+msgstr "Bu içerik zaten katalogda."
+
+#: inc/tmdb.php:613
+msgid "This title is being imported."
+msgstr "Bu içerik içe aktarılıyor."
+
+#: inc/tmdb.php:624
+msgid "TMDB has no title for this entry."
+msgstr "TMDB'de bu kayıt için başlık yok."
+
+#. translators: %d: server number
+#: inc/watch.php:90
+msgid "Server %d"
+msgstr "Sunucu %d"
+
+#: inc/watch.php:166
+msgid "This title has no TMDB id."
+msgstr "Bu içeriğin TMDB ID'si yok."
+
+#: inc/watch.php:221
+msgid "Series not found."
+msgstr "Dizi bulunamadı."
+
+#: inc/widgets.php:13
+msgid "Sidebar"
+msgstr "Yan Menü"
+
+#: inc/widgets.php:15
+msgid "Add widgets here to appear in your right sidebar."
+msgstr "Sağ yan menüde görünmesi için bileşenleri buraya ekle."
+
+#: inc/widgets.php:51
+msgid "A list of genres, with slightly tweaked output."
+msgstr "Çıktısı biraz düzenlenmiş bir tür listesi."
+
+#: inc/widgets.php:100 inc/widgets.php:257 inc/widgets.php:364
+msgid "Title:"
+msgstr "Başlık:"
+
+#: inc/widgets.php:119
+msgid "Top titles"
+msgstr "En çok izlenenler"
+
+#: inc/widgets.php:122
+msgid "The most viewed titles of the day, the week and the month."
+msgstr "Günün, haftanın ve ayın en çok izlenen yapımları."
+
+#: inc/widgets.php:134
+msgid "Day"
+msgstr "Gün"
+
+#: inc/widgets.php:135 pages/favorites.php:16
+msgid "Week"
+msgstr "Hafta"
+
+#: inc/widgets.php:136 pages/favorites.php:17
+msgid "Month"
+msgstr "Ay"
+
+#: inc/widgets.php:214 inc/widgets.php:260
+msgid "Top 10"
+msgstr "Top 10"
+
+#: inc/widgets.php:277 inc/widgets.php:336 inc/widgets.php:367
+msgid "Most Commented"
+msgstr "En çok yorumlananlar"
+
+#: inc/widgets.php:280
+msgid "The titles with the most comments."
+msgstr "En çok yorum alan başlıklar."
+
+#. Template Name of the theme
+msgid "az-list"
+msgstr "A-Z listesi"
+
+#. translators: 1: page title, 2: letter.
+#: pages/az-list.php:14
+msgid "%1$s - Letter %2$s"
+msgstr "%1$s - %2$s Harfi"
+
+#: pages/az-list.php:25
+msgid "No results found"
+msgstr "Sonuç bulunamadı"
+
+#. Template Name of the theme
+msgid "Contact"
+msgstr "İletişim"
+
+#: pages/contact.php:17
+msgid "Get in touch with us"
+msgstr "Bize ulaş"
+
+#. Template Name of the theme
+msgid "Faq"
+msgstr "SSS"
+
+#. Template Name of the theme
+msgid "favorites"
+msgstr "Favoriler"
+
+#: pages/favorites.php:15
+msgid "Today"
+msgstr "Bugün"
+
+#: pages/favorites.php:42
+msgid "No favorites match these filters."
+msgstr "Bu filtrelere uyan favori yok."
+
+#: pages/favorites.php:50
+msgid "My list"
+msgstr "Listem"
+
+#: pages/favorites.php:63
+msgid "Remove all"
+msgstr "Tümünü kaldır"
+
+#. Template Name of the theme
+msgid "Filters"
+msgstr "Filtreler"
+
+#: pages/filters.php:18
+msgid "No result found"
+msgstr "Sonuç bulunamadı"
+
+#. Template Name of the theme
+msgid "Letter"
+msgstr "Harf"
+
+#. Template Name of the theme
+msgid "Most Watched"
+msgstr "En Çok İzlenenler"
+
+#. Template Name of the theme
+msgid "Policy"
+msgstr "Politika"
+
+#. Template Name of the theme
+#: template-parts/content/content-sidebar.php:25
+msgid "Recently Updated"
+msgstr "Son Güncellenenler"
+
+#: pages/recently-updated.php:26
+msgid "No data available"
+msgstr "Veri yok"
+
+#. Template Name of the theme
+msgid "Request"
+msgstr "İstek"
+
+#: pages/request.php:12
+msgid "Send a Request"
+msgstr "İstek Gönder"
+
+#: pages/request.php:13
+msgid ""
+"If you can't find your favourite movie/tv-show in our library, please submit "
+"a request. We will try to make it available as soon as possible."
+msgstr ""
+"Sevdiğin filmi veya diziyi arşivimizde bulamıyorsan lütfen bir istek gönder. "
+"En kısa sürede eklemeye çalışacağız."
+
+#. Template Name of the theme
+msgid "top imdb"
+msgstr "IMDb en iyileri"
+
+#: template-parts/content/content-featured.php:40
+#: template-parts/content/content-loop.php:74
+msgid "Watch Now"
+msgstr "Hemen İzle"
+
+#: template-parts/content/content-frontpage.php:27
+msgid "Top search:"
+msgstr "Çok arananlar:"
+
+#: template-parts/content/content-frontpage.php:33
+msgid "Go to Homepage"
+msgstr "Ana Sayfaya Git"
+
+#. translators: %s: site name.
+#: template-parts/content/content-frontpage.php:41
+msgid "Share %s to your friends!"
+msgstr "%s sitesini arkadaşlarınla paylaş!"
+
+#: template-parts/content/content-latest.php:24
+msgid "View more"
+msgstr "Daha fazla gör"
+
+#: template-parts/content/content-loop.php:64
+msgid "Scores:"
+msgstr "Puan:"
+
+#. translators: 1: score, 2: number of votes.
+#: template-parts/content/content-loop.php:65
+msgid "%1$s by %2$s reviews"
+msgstr "%1$s (%2$s değerlendirme)"
+
+#: template-parts/content/content-recommended.php:21
+msgid "You may also like"
+msgstr "Bunları da beğenebilirsin"
+
+#: template-parts/content/content-sharing.php:18
+#: template-parts/login/modal.php:51
+msgid "Email"
+msgstr "E-posta"
+
+#. translators: %s: name of a social network.
+#: template-parts/content/content-sharing.php:24
+msgid "Share on %s"
+msgstr "%s üzerinde paylaş"
+
+#: template-parts/content/content-trending.php:17
+msgid "Trending Now"
+msgstr "Trend Olanlar"
+
+#: template-parts/footer/site-footer.php:45
+msgid ""
+"This site does not store any files on our server, we only linked to the "
+"media which is hosted on 3rd party services."
+msgstr ""
+"Bu sitede sunucumuzda hiçbir dosya saklanmaz; yalnızca üçüncü taraf "
+"hizmetlerde barındırılan içeriklere bağlantı veriyoruz."
+
+#. translators: 1: site name, 2: year.
+#: template-parts/footer/site-footer.php:48
+msgid "%1$s © %2$s. All Rights Reserved"
+msgstr "%1$s © %2$s. Tüm Hakları Saklıdır"
+
+#: template-parts/header/search-form.php:16
+#: template-parts/header/search-form.php:18
+msgid "Submit"
+msgstr "Ara"
+
+#: template-parts/header/site-login.php:15
+msgid "Logout"
+msgstr "Çıkış Yap"
+
+#: template-parts/login/modal.php:20 template-parts/login/modal.php:39
+#: template-parts/login/modal.php:75 template-parts/watch/content-report.php:15
+#: template-parts/watch/content-trailer.php:15
+msgid "Close"
+msgstr "Kapat"
+
+#: template-parts/login/modal.php:21
+msgid "Forgot password"
+msgstr "Şifremi unuttum"
+
+#: template-parts/login/modal.php:22
+msgid ""
+"We will send an email to your box, just follow that link to set your new "
+"password."
+msgstr ""
+"Sana bir e-posta göndereceğiz; yeni şifreni belirlemek için içindeki "
+"bağlantıya tıklaman yeterli."
+
+#: template-parts/login/modal.php:26 template-parts/login/modal.php:80
+msgid "Account"
+msgstr "Hesap"
+
+#: template-parts/login/modal.php:32
+msgid "Reset Password"
+msgstr "Şifreyi Sıfırla"
+
+#: template-parts/login/modal.php:35
+msgid "Back to sign in"
+msgstr "Girişe dön"
+
+#: template-parts/login/modal.php:40
+msgid "Account Sign Up"
+msgstr "Hesap Oluştur"
+
+#: template-parts/login/modal.php:44
+msgid "Username*"
+msgstr "Kullanıcı adı*"
+
+#: template-parts/login/modal.php:45
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: template-parts/login/modal.php:50
+msgid "Email*"
+msgstr "E-posta*"
+
+#: template-parts/login/modal.php:56
+msgid "Password*"
+msgstr "Şifre*"
+
+#: template-parts/login/modal.php:57 template-parts/login/modal.php:86
+msgid "Password"
+msgstr "Şifre"
+
+#: template-parts/login/modal.php:62
+msgid "Repeat password*"
+msgstr "Şifreyi tekrarla*"
+
+#: template-parts/login/modal.php:63
+msgid "Repeat password"
+msgstr "Şifreyi tekrarla"
+
+#: template-parts/login/modal.php:68
+msgid "Sign up"
+msgstr "Kayıt ol"
+
+#: template-parts/login/modal.php:71
+msgid "Already have account?"
+msgstr "Zaten hesabın var mı?"
+
+#: template-parts/login/modal.php:71
+msgid "Sign In"
+msgstr "Giriş Yap"
+
+#: template-parts/login/modal.php:76
+msgid "Welcome back!"
+msgstr "Tekrar hoş geldin!"
+
+#: template-parts/login/modal.php:81
+msgid "Username or email"
+msgstr "Kullanıcı adı veya e-posta"
+
+#: template-parts/login/modal.php:87
+msgid "Your password"
+msgstr "Şifren"
+
+#: template-parts/login/modal.php:92
+msgid "Sign in"
+msgstr "Giriş yap"
+
+#: template-parts/login/modal.php:96
+msgid "Forgot your password"
+msgstr "Şifremi unuttum"
+
+#: template-parts/login/modal.php:98
+msgid "Sign up for a new account"
+msgstr "Yeni hesap oluştur"
+
+#: template-parts/watch/content-controls.php:12
+msgid "Trailer"
+msgstr "Fragman"
+
+#. translators: %s: number of views.
+#: template-parts/watch/content-controls.php:15
+msgid "%s View"
+msgid_plural "%s Views"
+msgstr[0] "%s izlenme"
+msgstr[1] "%s izlenme"
+
+#: template-parts/watch/content-controls.php:17
+msgid "Light"
+msgstr "Işık"
+
+#: template-parts/watch/content-controls.php:19
+msgid "Share"
+msgstr "Paylaş"
+
+#: template-parts/watch/content-controls.php:21
+msgid "Report"
+msgstr "Bildir"
+
+#: template-parts/watch/content-episodes.php:22
+msgid "Go to episode"
+msgstr "Bölüme git"
+
+#: template-parts/watch/content-episodes.php:24
+msgid "Find number"
+msgstr "Numara ara"
+
+#: template-parts/watch/content-folder.php:12
+msgid "Movie Files"
+msgstr "Film Dosyaları"
+
+#: template-parts/watch/content-folder.php:16
+msgid "Movie 1"
+msgstr "Film 1"
+
+#: template-parts/watch/content-report.php:14
+msgid "Report an Issue"
+msgstr "Sorun Bildir"
+
+#: template-parts/watch/content-report.php:17
+msgid "Please let us know what's wrong so we can fix it as soon as possible."
+msgstr "Lütfen sorunun ne olduğunu bize bildir, en kısa sürede düzeltelim."
+
+#: template-parts/watch/content-report.php:33
+msgid "Issue:"
+msgstr "Sorun:"
+
+#: template-parts/watch/content-report.php:35
+msgid "-- What's wrong --"
+msgstr "-- Sorun nedir --"
+
+#: template-parts/watch/content-report.php:43
+msgid "Send Report"
+msgstr "Bildirimi Gönder"
+
+#: template-parts/watch/content-servers.php:13
+msgid "If current server doesn't work please try other servers below."
+msgstr "Mevcut sunucu çalışmıyorsa lütfen aşağıdaki diğer sunucuları dene."

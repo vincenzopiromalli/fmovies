@@ -1,0 +1,1694 @@
+# Copyright (C) 2026 fr0zen
+# This file is distributed under the Regular.
+msgid ""
+msgstr ""
+"Project-Id-Version: fmovie 5.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fmovie\n"
+"POT-Creation-Date: 2026-12-11T01:18:24+00:00\n"
+"PO-Revision-Date: 2026-12-10 22:00+0000\n"
+"Last-Translator: FMovies\n"
+"Language-Team: FMovies\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: fmovie\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "fmovie"
+msgstr "fmovie"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://fr0zen.store/fmovies/"
+msgstr "https://fr0zen.store/fmovies/"
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Created with bootstrap front-end framework libraries, mobile friendly, fast, "
+"lightweight and functional template with built-in TMDB premium importer, "
+"allows you to create a movies, tv series & anime database."
+msgstr ""
+"Mit den Bibliotheken des Front-End-Frameworks Bootstrap erstelltes, "
+"mobilfreundliches, schnelles, schlankes und funktionales Template mit "
+"integriertem TMDB-Premium-Importer, mit dem du eine Datenbank für Filme, "
+"Serien & Anime aufbauen kannst."
+
+#. Author of the theme
+#: style.css
+msgid "fr0zen"
+msgstr "fr0zen"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://fr0zen.store"
+msgstr "https://fr0zen.store"
+
+#: 404.php:15
+msgid "Page not found."
+msgstr "Seite nicht gefunden."
+
+#: 404.php:16
+msgid "Back to home page"
+msgstr "Zurück zur Startseite"
+
+#: comments.php:16
+msgid "No Comments"
+msgstr "Keine Kommentare"
+
+#: comments.php:16
+msgid "1 Comment"
+msgstr "1 Kommentar"
+
+#: comments.php:16 template-parts/watch/content-controls.php:14
+msgid "Comments"
+msgstr "Kommentare"
+
+#: comments.php:33 template-parts/content/content-featured.php:55
+#: template-parts/content/content-trending.php:40
+msgid "Previous"
+msgstr "Zurück"
+
+#: comments.php:34 inc/importer.php:196
+#: template-parts/content/content-featured.php:56
+#: template-parts/content/content-trending.php:39
+msgid "Next"
+msgstr "Weiter"
+
+#: comments.php:41
+msgid "Comments are closed."
+msgstr "Die Kommentare sind geschlossen."
+
+#. Template Name of the theme
+msgid "home"
+msgstr "Startseite"
+
+#: inc/colors.php:28
+msgid "Default"
+msgstr "Standard"
+
+#: inc/colors.php:29
+msgid "Blue"
+msgstr "Blau"
+
+#: inc/colors.php:30
+msgid "Grey"
+msgstr "Grau"
+
+#: inc/colors.php:31
+msgid "Red"
+msgstr "Rot"
+
+#: inc/colors.php:32
+msgid "Purple"
+msgstr "Lila"
+
+#: inc/colors.php:33
+msgid "Cherry"
+msgstr "Kirschrot"
+
+#: inc/colors.php:34
+msgid "Pink"
+msgstr "Pink"
+
+#: inc/colors.php:35
+msgid "Yellow"
+msgstr "Gelb"
+
+#: inc/colors.php:36
+msgid "Orange"
+msgstr "Orange"
+
+#: inc/colors.php:37
+msgid "Light blue"
+msgstr "Hellblau"
+
+#. translators: 1: comment date, 2: comment time.
+#: inc/comments.php:42
+msgid "%1$s at %2$s"
+msgstr "%1$s um %2$s"
+
+#: inc/comments.php:46
+msgid "Comment awaiting approval"
+msgstr "Kommentar wartet auf Freigabe"
+
+#: inc/comments.php:55
+msgid "Reply"
+msgstr "Antworten"
+
+#: inc/core.php:139 inc/editor.php:33 inc/filters.php:418 inc/importer.php:180
+#: inc/template-tags.php:224
+msgid "Year"
+msgstr "Jahr"
+
+#: inc/core.php:140 inc/filters.php:412 inc/importer.php:182
+#: inc/template-tags.php:223 inc/widgets.php:48 inc/widgets.php:61
+#: template-parts/content/content-loop.php:60
+msgid "Genre"
+msgstr "Genre"
+
+#: inc/core.php:141 inc/editor.php:52
+msgid "Poster"
+msgstr "Poster"
+
+#: inc/core.php:142 inc/filters.php:401 pages/favorites.php:27
+msgid "Type"
+msgstr "Typ"
+
+#: inc/core.php:143
+msgid "Score"
+msgstr "Bewertung"
+
+#: inc/core.php:170 inc/editor.php:174 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "TV"
+msgstr "TV"
+
+#: inc/core.php:170
+msgid "MOVIE"
+msgstr "FILM"
+
+#: inc/core.php:235 inc/options.php:445 inc/options.php:587
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: inc/core.php:236 inc/importer.php:95 inc/importer.php:96
+#: inc/importer.php:169
+msgid "Importer"
+msgstr "Importer"
+
+#: inc/core.php:309
+msgid "Activate it now."
+msgstr "Jetzt aktivieren."
+
+#: inc/core.php:310
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms."
+msgstr ""
+"FMovies benötigt das Plugin FMovies Companion für die Titeldetails "
+"(Schauspieler, Regie, Länder ...) und die Formulare."
+
+#: inc/core.php:313
+msgid ""
+"FMovies needs the FMovies Companion plugin for the title details (actors, "
+"directors, countries...) and the forms. Add it to the plugins folder and "
+"activate it."
+msgstr ""
+"FMovies benötigt das Plugin FMovies Companion für die Titeldetails "
+"(Schauspieler, Regie, Länder ...) und die Formulare. Lege es in den Plugin-"
+"Ordner und aktiviere es."
+
+#: inc/editor.php:29
+msgid "TMDb"
+msgstr "TMDb"
+
+#: inc/editor.php:30
+msgid "IMDb"
+msgstr "IMDb"
+
+#: inc/editor.php:31
+msgid "Vote average"
+msgstr "Durchschnittsbewertung"
+
+#: inc/editor.php:32
+msgid "Vote count"
+msgstr "Anzahl der Stimmen"
+
+#: inc/editor.php:34
+msgid "Runtime"
+msgstr "Laufzeit"
+
+#: inc/editor.php:35
+msgid "Certification"
+msgstr "Altersfreigabe"
+
+#: inc/editor.php:36
+msgid "Status"
+msgstr "Status"
+
+#: inc/editor.php:37
+msgid "Original title"
+msgstr "Originaltitel"
+
+#: inc/editor.php:38
+msgid "Original name"
+msgstr "Originalname"
+
+#: inc/editor.php:39
+msgid "Tagline"
+msgstr "Tagline"
+
+#: inc/editor.php:40 inc/filters.php:29
+msgid "Release date"
+msgstr "Erscheinungsdatum"
+
+#: inc/editor.php:41
+msgid "First air date"
+msgstr "Erstausstrahlung"
+
+#: inc/editor.php:42
+msgid "Last air date"
+msgstr "Letzte Ausstrahlung"
+
+#: inc/editor.php:43
+msgid "Seasons"
+msgstr "Staffeln"
+
+#: inc/editor.php:44
+msgid "Episodes"
+msgstr "Folgen"
+
+#: inc/editor.php:45
+msgid "Last episode"
+msgstr "Letzte Folge"
+
+#: inc/editor.php:46
+msgid "YouTube"
+msgstr "YouTube"
+
+#: inc/editor.php:47
+msgid "Homepage"
+msgstr "Homepage"
+
+#: inc/editor.php:48 inc/filters.php:33
+msgid "Popularity"
+msgstr "Beliebtheit"
+
+#: inc/editor.php:49
+msgid "Budget"
+msgstr "Budget"
+
+#: inc/editor.php:50
+msgid "Revenue"
+msgstr "Einnahmen"
+
+#: inc/editor.php:51
+msgid "Production"
+msgstr "Produktion"
+
+#: inc/editor.php:53
+msgid "Backdrop"
+msgstr "Hintergrundbild"
+
+#: inc/editor.php:83
+msgid "TMDB"
+msgstr "TMDB"
+
+#: inc/editor.php:85
+msgid "Details"
+msgstr "Details"
+
+#: inc/editor.php:86 inc/options.php:351
+msgid "Servers"
+msgstr "Server"
+
+#: inc/editor.php:138
+msgid "Fetching…"
+msgstr "Wird abgerufen…"
+
+#: inc/editor.php:139 inc/importer.php:124
+msgid "The request failed, try again."
+msgstr "Die Anfrage ist fehlgeschlagen, versuche es noch einmal."
+
+#. translators: %s: title name
+#: inc/editor.php:141
+msgid "%s loaded. Check the data and save the post."
+msgstr "%s geladen. Prüfe die Daten und speichere den Beitrag."
+
+#: inc/editor.php:142
+msgid "Host name"
+msgstr "Name des Hosts"
+
+#: inc/editor.php:143
+msgid "Embed URL"
+msgstr "Embed-URL"
+
+#: inc/editor.php:144 inc/favorites.php:32 inc/options.php:548
+#: template-parts/content/content-loop.php:15
+msgid "Remove"
+msgstr "Entfernen"
+
+#: inc/editor.php:145 inc/watch.php:136
+msgid "Season"
+msgstr "Staffel"
+
+#: inc/editor.php:146 inc/watch.php:137
+msgid "Episode"
+msgstr "Folge"
+
+#: inc/editor.php:147
+msgid "Add episode"
+msgstr "Folge hinzufügen"
+
+#. translators: %s: server number
+#: inc/editor.php:149
+msgid "Server %s"
+msgstr "Server %s"
+
+#. translators: %s: link number
+#: inc/editor.php:151
+msgid "Link %s"
+msgstr "Link %s"
+
+#: inc/editor.php:173 inc/seo.php:556 inc/suggestions.php:90
+#: inc/template-tags.php:83
+msgid "Movie"
+msgstr "Film"
+
+#: inc/editor.php:175
+msgid "TMDb ID"
+msgstr "TMDb-ID"
+
+#: inc/editor.php:175
+msgid "TMDb or IMDb ID"
+msgstr "TMDb- oder IMDb-ID"
+
+#: inc/editor.php:176
+msgid "Fetch"
+msgstr "Abrufen"
+
+#: inc/editor.php:217
+msgid "TMDB image path, for example /abc123.jpg"
+msgstr "TMDB-Bildpfad, zum Beispiel /abc123.jpg"
+
+#: inc/editor.php:219
+msgid "Trailer: YouTube video ID or address"
+msgstr "Trailer: ID oder Adresse des YouTube-Videos"
+
+#: inc/editor.php:221
+msgid "For example 109 min"
+msgstr "Zum Beispiel 109 min"
+
+#: inc/editor.php:254 inc/editor.php:267
+msgid "Autoembed"
+msgstr "Auto-Embed"
+
+#: inc/editor.php:255 inc/editor.php:268
+msgid "Yes"
+msgstr "Ja"
+
+#: inc/editor.php:256 inc/editor.php:269
+msgid "No"
+msgstr "Nein"
+
+#: inc/editor.php:259
+msgid ""
+"These servers replace the automatic ones. With an empty list the automatic "
+"servers stay."
+msgstr ""
+"Diese Server ersetzen die automatischen. Bei leerer Liste bleiben die "
+"automatischen Server erhalten."
+
+#: inc/editor.php:261
+msgid "Add Server"
+msgstr "Server hinzufügen"
+
+#: inc/editor.php:272
+msgid ""
+"Add only the episodes you have links for: every other episode keeps the "
+"automatic servers."
+msgstr ""
+"Füge nur die Folgen hinzu, für die du Links hast: Alle anderen Folgen "
+"behalten die automatischen Server."
+
+#: inc/editor.php:274
+msgid "Add season"
+msgstr "Staffel hinzufügen"
+
+#: inc/editor.php:344 inc/importer.php:208
+msgid "You are not allowed to do this, reload the page and try again."
+msgstr ""
+"Du darfst das nicht tun, lade die Seite neu und versuche es noch einmal."
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid "Is it legal to watch movies on %s ?"
+msgstr "Ist es legal, Filme auf %s anzusehen?"
+
+#. translators: %s: site name.
+#: inc/faq.php:23 template-parts/content/content-faq.php:10
+msgid ""
+"Absolutely, Watching is totally legal. We also do not host the movies, we "
+"link to them."
+msgstr ""
+"Auf jeden Fall, das Ansehen ist völlig legal. Außerdem hosten wir die Filme "
+"nicht, wir verlinken nur darauf."
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "I can't find my favorite movies, what can I do?"
+msgstr "Ich finde meine Lieblingsfilme nicht, was kann ich tun?"
+
+#: inc/faq.php:24 template-parts/content/content-faq.php:11
+msgid "Please use the Request form and we will upload these movies for you."
+msgstr ""
+"Nutze bitte das Anfrageformular, und wir laden diese Filme für dich hoch."
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid "How to change quality of the movie i am watching ?"
+msgstr "Wie ändere ich die Qualität des Films, den ich gerade ansehe?"
+
+#: inc/faq.php:25 template-parts/content/content-faq.php:12
+msgid ""
+"Most of movies have some quality options (1080p, 720p, 480p, 360p). You can "
+"choose which you want. Some of them just have 720p and 360p and it will "
+"display HD/SD badge."
+msgstr ""
+"Die meisten Filme bieten mehrere Qualitätsstufen (1080p, 720p, 480p, 360p). "
+"Du kannst wählen, welche du möchtest. Manche haben nur 720p und 360p, dann "
+"wird ein HD/SD-Badge angezeigt."
+
+#: inc/favorites.php:31
+msgid "Favorite"
+msgstr "Favorit"
+
+#: inc/favorites.php:33
+msgid "It looks like you haven't added any favorites!"
+msgstr "Du hast anscheinend noch keine Favoriten hinzugefügt!"
+
+#: inc/favorites.php:34
+msgid "An error occurred, please reload the page."
+msgstr "Ein Fehler ist aufgetreten, bitte lade die Seite neu."
+
+#. translators: %d: number of titles shown.
+#: inc/favorites.php:36
+msgid "Titles: %d"
+msgstr "Titel: %d"
+
+#: inc/favorites.php:37
+msgid "Remove all your favorites?"
+msgstr "Alle Favoriten entfernen?"
+
+#: inc/filters.php:27
+msgid "Updated"
+msgstr "Zuletzt aktualisiert"
+
+#: inc/filters.php:28 pages/favorites.php:26
+msgid "Added"
+msgstr "Zuletzt hinzugefügt"
+
+#: inc/filters.php:30
+msgid "Name A-Z"
+msgstr "Name A-Z"
+
+#: inc/filters.php:31
+msgid "Name Z-A"
+msgstr "Name Z-A"
+
+#: inc/filters.php:32
+msgid "Average"
+msgstr "Durchschnittsbewertung"
+
+#: inc/filters.php:34
+msgid "Votes"
+msgstr "Stimmen"
+
+#: inc/filters.php:35
+msgid "Views"
+msgstr "Aufrufe"
+
+#: inc/filters.php:36
+msgid "Random"
+msgstr "Zufällig"
+
+#. translators: %d: number of selected options.
+#: inc/filters.php:351
+msgid "Selected: %d"
+msgstr "Ausgewählt: %d"
+
+#: inc/filters.php:394 searchform.php:11 searchform.php:12
+#: template-parts/header/search-form.php:15
+msgid "Search..."
+msgstr "Suchen..."
+
+#: inc/filters.php:404 inc/importer.php:173 pages/favorites.php:21
+#: template-parts/content/content-tabs.php:14
+msgid "Movies"
+msgstr "Filme"
+
+#: inc/filters.php:405 inc/importer.php:174 inc/seo.php:556
+#: pages/favorites.php:22 template-parts/content/content-tabs.php:15
+msgid "TV Series"
+msgstr "Serien"
+
+#: inc/filters.php:415 inc/template-tags.php:222 inc/template-tags.php:234
+msgid "Country"
+msgstr "Land"
+
+#: inc/filters.php:421
+msgctxt "age rating of a title"
+msgid "Rating"
+msgstr "Altersfreigabe"
+
+#: inc/filters.php:424 inc/importer.php:181
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+#: inc/filters.php:427
+msgid "reset"
+msgstr "zurücksetzen"
+
+#: inc/filters.php:430 template-parts/header/search-form.php:11
+#: template-parts/header/search-form.php:13
+msgid "Filter"
+msgstr "Filter"
+
+#: inc/forms.php:28
+msgid "Send"
+msgstr "Senden"
+
+#: inc/forms.php:33 inc/forms.php:55 inc/forms.php:58
+#: template-parts/login/modal.php:27
+msgid "Your email"
+msgstr "Deine E-Mail"
+
+#: inc/forms.php:38
+msgid "Subject"
+msgstr "Betreff"
+
+#: inc/forms.php:42
+msgid "What we can help you with?"
+msgstr "Wobei können wir dir helfen?"
+
+#: inc/forms.php:44
+msgid "Message"
+msgstr "Nachricht"
+
+#: inc/forms.php:50
+msgid "Send request"
+msgstr "Anfrage senden"
+
+#: inc/forms.php:61
+msgid "Title"
+msgstr "Titel"
+
+#: inc/forms.php:64
+msgid "Movie/TV name"
+msgstr "Name des Films/der Serie"
+
+#: inc/forms.php:67
+msgid "Link to IMDb or any if possible"
+msgstr "Link zu IMDb oder einer anderen Seite, wenn möglich"
+
+#: inc/forms.php:70
+msgid "Enter link here"
+msgstr "Link hier eingeben"
+
+#: inc/forms.php:71
+msgid "Link"
+msgstr "Link"
+
+#: inc/forms.php:74
+msgid "Description"
+msgstr "Beschreibung"
+
+#: inc/forms.php:77
+msgid "More details about it if possible"
+msgstr "Weitere Details dazu, wenn möglich"
+
+#: inc/forms.php:95
+msgid "There was an error trying to send your message. Please try again later."
+msgstr ""
+"Beim Senden deiner Nachricht ist ein Fehler aufgetreten. Bitte versuche es "
+"später noch einmal."
+
+#: inc/forms.php:123
+msgid "Please fill out this field."
+msgstr "Bitte fülle dieses Feld aus."
+
+#: inc/forms.php:126
+msgid "This field has a too long input."
+msgstr "Die Eingabe in diesem Feld ist zu lang."
+
+#: inc/forms.php:128
+msgid "Please enter an email address."
+msgstr "Bitte gib eine E-Mail-Adresse ein."
+
+#: inc/forms.php:130
+msgid "Please enter a URL."
+msgstr "Bitte gib eine URL ein."
+
+#: inc/forms.php:152
+msgid "One or more fields have an error. Please check and try again."
+msgstr ""
+"Ein oder mehrere Felder enthalten einen Fehler. Bitte prüfe sie und versuche "
+"es noch einmal."
+
+#. translators: 1: site name, 2: site address
+#: inc/forms.php:168
+msgid "This message was sent from a form on your website (%1$s %2$s)."
+msgstr ""
+"Diese Nachricht wurde über ein Formular auf deiner Website gesendet (%1$s "
+"%2$s)."
+
+#: inc/forms.php:185
+msgid "Thank you for your message. It has been sent."
+msgstr "Danke für deine Nachricht. Sie wurde gesendet."
+
+#: inc/forms.php:265
+msgid "Leave this field empty"
+msgstr "Lass dieses Feld leer"
+
+#: inc/importer.php:73
+msgid "Most popular"
+msgstr "Am beliebtesten"
+
+#: inc/importer.php:74
+msgid "Least popular"
+msgstr "Am wenigsten beliebt"
+
+#: inc/importer.php:75
+msgid "Newest"
+msgstr "Neueste"
+
+#: inc/importer.php:76
+msgid "Oldest"
+msgstr "Älteste"
+
+#: inc/importer.php:77
+msgid "Best rated"
+msgstr "Am besten bewertet"
+
+#: inc/importer.php:78
+msgid "Worst rated"
+msgstr "Am schlechtesten bewertet"
+
+#: inc/importer.php:82
+msgid "Highest revenue"
+msgstr "Höchste Einnahmen"
+
+#: inc/importer.php:83
+msgid "Most voted"
+msgstr "Meiste Stimmen"
+
+#. translators: 1: page number, 2: number of pages, 3: number of titles
+#: inc/importer.php:117
+msgid "Page %1$s of %2$s, %3$s titles"
+msgstr "Seite %1$s von %2$s, %3$s Titel"
+
+#: inc/importer.php:118
+msgid "No results were found for your query."
+msgstr "Für deine Suche wurden keine Ergebnisse gefunden."
+
+#: inc/importer.php:119
+msgid "In the catalogue"
+msgstr "Im Katalog"
+
+#. translators: 1: titles done, 2: titles to import
+#: inc/importer.php:121
+msgid "Importing %1$s of %2$s…"
+msgstr "Importiere %1$s von %2$s…"
+
+#. translators: 1: imported titles, 2: failed titles
+#: inc/importer.php:123
+msgid "Imported: %1$s. Failed: %2$s."
+msgstr "Importiert: %1$s. Fehlgeschlagen: %2$s."
+
+#: inc/importer.php:178
+msgid "Listing"
+msgstr "Liste"
+
+#: inc/importer.php:179
+msgid "Enter TV Show title"
+msgstr "Serientitel eingeben"
+
+#: inc/importer.php:179
+msgid "Enter Movie title"
+msgstr "Filmtitel eingeben"
+
+#: inc/importer.php:183 inc/tmdb.php:108 inc/tmdb.php:118
+msgid "Search"
+msgstr "Suchen"
+
+#: inc/importer.php:187
+msgid "Bulk import"
+msgstr "Massenimport"
+
+#: inc/importer.php:194
+msgid "Back"
+msgstr "Zurück"
+
+#: inc/login.php:87
+msgid "Sending user info, please wait..."
+msgstr "Daten werden gesendet, bitte warten..."
+
+#: inc/login.php:88
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuche es noch einmal."
+
+#: inc/login.php:89 inc/login.php:191 inc/login.php:199 inc/login.php:268
+msgid "This field is required"
+msgstr "Dieses Feld ist erforderlich"
+
+#: inc/login.php:90 inc/login.php:201
+msgid "Please enter a valid email address"
+msgstr "Bitte gib eine gültige E-Mail-Adresse ein"
+
+#: inc/login.php:91 inc/login.php:210
+msgid "Please enter the same value again."
+msgstr "Bitte gib denselben Wert noch einmal ein."
+
+#. translators: %d: number of characters.
+#: inc/login.php:93 inc/login.php:208
+msgid "Enter at least %d characters"
+msgstr "Gib mindestens %d Zeichen ein"
+
+#: inc/login.php:94 inc/login.php:193
+msgid "Letters, numbers and underscores only"
+msgstr "Nur Buchstaben, Zahlen und Unterstriche"
+
+#: inc/login.php:111
+msgid "Sign in is not available."
+msgstr "Die Anmeldung ist nicht verfügbar."
+
+#: inc/login.php:114
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+"Deine Sitzung ist abgelaufen. Lade die Seite neu und versuche es noch einmal."
+
+#: inc/login.php:117
+msgid "Too many attempts. Please try again later."
+msgstr "Zu viele Versuche. Bitte versuche es später noch einmal."
+
+#: inc/login.php:163
+msgid "Wrong username or password."
+msgstr "Benutzername oder Passwort falsch."
+
+#: inc/login.php:168
+msgid "Login successful, redirecting..."
+msgstr "Anmeldung erfolgreich, du wirst weitergeleitet..."
+
+#: inc/login.php:182
+msgid "User registration is currently not allowed."
+msgstr "Die Registrierung ist derzeit nicht möglich."
+
+#: inc/login.php:195
+msgid "This username is already taken."
+msgstr "Dieser Benutzername ist bereits vergeben."
+
+#: inc/login.php:203
+msgid "This email is already registered"
+msgstr "Diese E-Mail-Adresse ist bereits registriert"
+
+#: inc/login.php:216
+msgid "Please check the fields below."
+msgstr "Bitte prüfe die Felder unten."
+
+#: inc/login.php:247
+msgid "Signup successful"
+msgstr "Registrierung erfolgreich"
+
+#: inc/login.php:267
+msgid "Please enter your Username or E-mail address"
+msgstr "Bitte gib deinen Benutzernamen oder deine E-Mail-Adresse ein"
+
+#: inc/login.php:277
+msgid ""
+"If that account exists, we have just sent it an email with password reset "
+"instructions."
+msgstr ""
+"Falls dieses Konto existiert, haben wir gerade eine E-Mail mit Anweisungen "
+"zum Zurücksetzen des Passworts dorthin geschickt."
+
+#: inc/options.php:267
+msgid "General"
+msgstr "Allgemein"
+
+#: inc/options.php:270
+msgid "The Movie Database"
+msgstr "The Movie Database"
+
+#: inc/options.php:271
+msgid "Titles, posters and episodes are read from TMDB."
+msgstr "Titel, Poster und Folgen werden von TMDB geladen."
+
+#: inc/options.php:275
+msgid "API key"
+msgstr "API-Schlüssel"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "Your TMDB API key. %s"
+msgstr "Dein TMDB-API-Schlüssel. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:277
+msgid "How to get one"
+msgstr "So bekommst du einen"
+
+#: inc/options.php:281
+msgid "Language"
+msgstr "Sprache"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid ""
+"Language of titles and plots, for example en-US, es-ES, fr-FR, it-IT, de-DE, "
+"pt-BR, hi-IN. %s"
+msgstr ""
+"Sprache der Titel und Handlungen, zum Beispiel en-US, es-ES, fr-FR, it-IT, "
+"de-DE, pt-BR, hi-IN. %s"
+
+#. translators: %s: link to the TMDB documentation.
+#: inc/options.php:283
+msgid "All languages"
+msgstr "Alle Sprachen"
+
+#: inc/options.php:290
+msgid "Home"
+msgstr "Startseite"
+
+#: inc/options.php:293
+msgid "Home page"
+msgstr "Startseite"
+
+#: inc/options.php:295
+msgid "Slider"
+msgstr "Slider"
+
+#: inc/options.php:295
+msgid "Show the slider"
+msgstr "Slider anzeigen"
+
+#: inc/options.php:295
+msgid "It lists the titles of the \"Slider\" category."
+msgstr "Er zeigt die Titel der Kategorie \"Slider\"."
+
+#: inc/options.php:296 template-parts/content/content-tabs.php:22
+msgid "Recommended"
+msgstr "Empfohlen"
+
+#: inc/options.php:296
+msgid "Show the recommended tabs"
+msgstr "Tabs mit Empfehlungen anzeigen"
+
+#: inc/options.php:296
+msgid "They list the titles of the \"Recommended\" category."
+msgstr "Sie zeigen die Titel der Kategorie \"Recommended\"."
+
+#: inc/options.php:297
+msgid "Trending"
+msgstr "Im Trend"
+
+#: inc/options.php:297
+msgid "Show the trending row"
+msgstr "Trend-Reihe anzeigen"
+
+#: inc/options.php:297
+msgid "It lists the titles of the \"Trending\" category."
+msgstr "Sie zeigt die Titel der Kategorie \"Trending\"."
+
+#: inc/options.php:298 template-parts/content/content-latest.php:9
+msgid "Latest Movies"
+msgstr "Neueste Filme"
+
+#: inc/options.php:298
+msgid "Show the latest movies"
+msgstr "Neueste Filme anzeigen"
+
+#: inc/options.php:299 template-parts/content/content-latest.php:10
+msgid "Latest TV Series"
+msgstr "Neueste Serien"
+
+#: inc/options.php:299
+msgid "Show the latest TV series"
+msgstr "Neueste Serien anzeigen"
+
+#: inc/options.php:303
+msgid "Whole site"
+msgstr "Gesamte Website"
+
+#: inc/options.php:305 template-parts/header/site-login.php:20
+msgid "Login"
+msgstr "Anmelden"
+
+#: inc/options.php:305
+msgid "Show the Login / Logout button in the header"
+msgstr "Button zum Anmelden / Abmelden im Header anzeigen"
+
+#: inc/options.php:305
+msgid ""
+"New accounts can sign up only while \"Anyone can register\" is ticked in "
+"Settings > General."
+msgstr ""
+"Neue Konten können nur erstellt werden, solange unter Einstellungen > "
+"Allgemein \"Jeder kann sich registrieren\" aktiviert ist."
+
+#: inc/options.php:306
+msgid "Related titles"
+msgstr "Ähnliche Titel"
+
+#: inc/options.php:306
+msgid "Show \"You may also like\" under every title"
+msgstr "\"Das könnte dir auch gefallen\" unter jedem Titel anzeigen"
+
+#: inc/options.php:307
+msgid "Share buttons"
+msgstr "Teilen-Buttons"
+
+#: inc/options.php:307
+msgid "Show the social sharing buttons"
+msgstr "Buttons zum Teilen in sozialen Netzwerken anzeigen"
+
+#: inc/options.php:313
+msgid "Appearance"
+msgstr "Design"
+
+#: inc/options.php:320
+msgid "Theme color"
+msgstr "Theme-Farbe"
+
+#: inc/options.php:323
+msgid "Home description"
+msgstr "Beschreibung der Startseite"
+
+#: inc/options.php:323
+msgid ""
+"Text under the search box of the front page. Leave empty for the standard "
+"text."
+msgstr ""
+"Text unter dem Suchfeld der Startseite. Leer lassen für den Standardtext."
+
+#: inc/options.php:324
+msgid "Footer description"
+msgstr "Beschreibung im Footer"
+
+#: inc/options.php:324
+msgid "Text of the footer. Leave empty for the standard text."
+msgstr "Text des Footers. Leer lassen für den Standardtext."
+
+#: inc/options.php:330
+msgid "Advertising"
+msgstr "Werbung"
+
+#: inc/options.php:334
+msgid "Banners"
+msgstr "Banner"
+
+#: inc/options.php:334
+msgid "Show the two banners"
+msgstr "Die zwei Banner anzeigen"
+
+#: inc/options.php:335
+msgid "Link of banner 1"
+msgstr "Link von Banner 1"
+
+#: inc/options.php:335 inc/options.php:337
+msgid "Where the banner sends people when clicked."
+msgstr "Wohin das Banner beim Klicken führt."
+
+#: inc/options.php:336
+msgid "Text of banner 1"
+msgstr "Text von Banner 1"
+
+#: inc/options.php:337
+msgid "Link of banner 2"
+msgstr "Link von Banner 2"
+
+#: inc/options.php:338
+msgid "Text of banner 2"
+msgstr "Text von Banner 2"
+
+#: inc/options.php:344
+msgid "Player"
+msgstr "Player"
+
+#: inc/options.php:352
+msgid ""
+"The theme comes with no server. Add your own: a name, the movie address and "
+"the TV address. Leave the list empty to show no player source at all."
+msgstr ""
+"Das Theme enthält keine Server. Füge deine eigenen hinzu: einen Namen, die "
+"Film-Adresse und die Serien-Adresse. Lass die Liste leer, um im Player keine "
+"Quelle anzuzeigen."
+
+#: inc/options.php:359
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: inc/options.php:537
+msgid "Name"
+msgstr "Name"
+
+#: inc/options.php:541
+msgid "e.g. Server 1"
+msgstr "z. B. Server 1"
+
+#: inc/options.php:542
+msgid "Movie address"
+msgstr "Film-Adresse"
+
+#: inc/options.php:545
+msgid "TV address"
+msgstr "Serien-Adresse"
+
+#: inc/options.php:559
+msgid "No server yet."
+msgstr "Noch kein Server."
+
+#: inc/options.php:560
+msgid "Add server"
+msgstr "Server hinzufügen"
+
+#. translators: %s: list of the placeholders, already formatted.
+#: inc/options.php:565
+msgid ""
+"In the addresses you can use these placeholders: %s. The theme replaces them "
+"with the real values."
+msgstr ""
+"In den Adressen kannst du diese Platzhalter verwenden: %s. Das Theme ersetzt "
+"sie durch die echten Werte."
+
+#: inc/options.php:596
+msgid "Restore the default settings"
+msgstr "Standardeinstellungen wiederherstellen"
+
+#: inc/options.php:597
+msgid ""
+"Every setting of these tabs goes back to its starting value. Titles, pages, "
+"menus and widgets are not touched."
+msgstr ""
+"Alle Einstellungen dieser Tabs werden auf ihren Ausgangswert zurückgesetzt. "
+"Titel, Seiten, Menüs und Widgets bleiben unberührt."
+
+#: inc/options.php:598
+msgid "Yes, reset the settings"
+msgstr "Ja, Einstellungen zurücksetzen"
+
+#: inc/options.php:599
+msgid "Reset settings"
+msgstr "Einstellungen zurücksetzen"
+
+#: inc/options.php:619
+msgid "You are not allowed to do this."
+msgstr "Du darfst das nicht tun."
+
+#: inc/options.php:626
+msgid "The settings are back to their default values."
+msgstr "Die Einstellungen wurden auf die Standardwerte zurückgesetzt."
+
+#: inc/queries.php:118 pages/favorites.php:14 pages/favorites.php:20
+msgid "All"
+msgstr "Alle"
+
+#. translators: %d: number of stars
+#: inc/rating.php:115
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d Stern"
+msgstr[1] "%d Sterne"
+
+#. translators: 1: average vote, 2: number of votes
+#: inc/rating.php:122
+msgid "%1$s out of 5. %2$s vote."
+msgid_plural "%1$s out of 5. %2$s votes."
+msgstr[0] "%1$s von 5. %2$s Stimme."
+msgstr[1] "%1$s von 5. %2$s Stimmen."
+
+#: inc/rating.php:162 inc/report.php:35
+msgid "Your session expired, reload the page and try again."
+msgstr ""
+"Deine Sitzung ist abgelaufen, lade die Seite neu und versuche es noch einmal."
+
+#: inc/rating.php:169
+msgid "Invalid vote."
+msgstr "Ungültige Bewertung."
+
+#: inc/rating.php:173
+msgid "You already voted."
+msgstr "Du hast bereits abgestimmt."
+
+#: inc/report.php:19
+msgid "No video"
+msgstr "Kein Video"
+
+#: inc/report.php:20
+msgid "Spam"
+msgstr "Spam"
+
+#: inc/report.php:21
+msgid "Wrong video"
+msgstr "Falsches Video"
+
+#: inc/report.php:22
+msgid "No Audio"
+msgstr "Kein Ton"
+
+#: inc/report.php:23
+msgid "Copyright Infringement"
+msgstr "Urheberrechtsverletzung"
+
+#. translators: %d: minutes left.
+#: inc/report.php:42 inc/styles.php:68
+msgid "You already sent a report. You can send another one in %d min."
+msgstr ""
+"Du hast bereits eine Meldung gesendet. In %d Min. kannst du eine weitere "
+"senden."
+
+#: inc/report.php:50 template-parts/watch/content-report.php:20
+msgid "Report data must not be empty."
+msgstr "Die Meldung darf nicht leer sein."
+
+#: inc/report.php:71
+msgid "The report could not be sent, please try again later."
+msgstr ""
+"Die Meldung konnte nicht gesendet werden, bitte versuche es später noch "
+"einmal."
+
+#: inc/report.php:74 inc/styles.php:69
+#: template-parts/watch/content-report.php:24
+msgid "Thanks for your report!"
+msgstr "Danke für deine Meldung!"
+
+#. translators: %d: minutes left.
+#: inc/security.php:151
+msgid "You already sent this. Please wait %d minute before sending again."
+msgid_plural ""
+"You already sent this. Please wait %d minutes before sending again."
+msgstr[0] ""
+"Du hast das bereits gesendet. Bitte warte %d Minute, bevor du es erneut "
+"sendest."
+msgstr[1] ""
+"Du hast das bereits gesendet. Bitte warte %d Minuten, bevor du es erneut "
+"sendest."
+
+#: inc/seo.php:552
+msgid "Release year of the title"
+msgstr "Erscheinungsjahr des Titels"
+
+#: inc/seo.php:558
+msgid "Movie or TV Series"
+msgstr "Film oder Serie"
+
+#: inc/setup.php:39
+msgid "Header"
+msgstr "Header"
+
+#: inc/setup.php:40
+msgid "Footer Left"
+msgstr "Footer links"
+
+#: inc/setup.php:41
+msgid "Footer Right"
+msgstr "Footer rechts"
+
+#: inc/setup.php:132
+msgid "Proudly powered by WordPress"
+msgstr "Stolz präsentiert von WordPress"
+
+#. translators: 1: theme name, 2: theme author.
+#: inc/setup.php:135
+msgid "Theme: %1$s by %2$s."
+msgstr "Theme: %1$s von %2$s."
+
+#. translators: %s: theme version.
+#: inc/setup.php:140
+msgid "Version: %s"
+msgstr "Version: %s"
+
+#: inc/suggestions.php:27
+msgid "View all results"
+msgstr "Alle Ergebnisse anzeigen"
+
+#: inc/template-tags.php:225
+msgid "Creator"
+msgstr "Schöpfer"
+
+#: inc/template-tags.php:225
+msgid "Director"
+msgstr "Regie"
+
+#: inc/template-tags.php:226
+msgid "Stars"
+msgstr "Besetzung"
+
+#: inc/template-tags.php:227
+msgid "Tags"
+msgstr "Tags"
+
+#: inc/tmdb.php:54
+msgid "Add your TMDB API key in FMovies > Settings."
+msgstr "Füge deinen TMDB-API-Schlüssel unter FMovies > Einstellungen hinzu."
+
+#: inc/tmdb.php:63
+msgid "TMDB could not be reached, try again in a moment."
+msgstr "TMDB ist nicht erreichbar, versuche es gleich noch einmal."
+
+#: inc/tmdb.php:71
+msgid "TMDB is receiving too many requests, try again in a moment."
+msgstr "TMDB erhält gerade zu viele Anfragen, versuche es gleich noch einmal."
+
+#. translators: %s: error reported by TMDB
+#: inc/tmdb.php:76
+msgid "TMDB answered: %s"
+msgstr "Antwort von TMDB: %s"
+
+#: inc/tmdb.php:109 inc/tmdb.php:119 template-parts/content/content-tabs.php:16
+msgid "Popular"
+msgstr "Beliebt"
+
+#: inc/tmdb.php:110 inc/tmdb.php:120
+msgid "Top Rated"
+msgstr "Bestbewertet"
+
+#: inc/tmdb.php:111
+msgid "On the air"
+msgstr "Läuft gerade"
+
+#: inc/tmdb.php:112 inc/tmdb.php:123
+msgid "Anime"
+msgstr "Anime"
+
+#: inc/tmdb.php:113 inc/tmdb.php:124
+msgid "Discover"
+msgstr "Entdecken"
+
+#: inc/tmdb.php:121
+msgid "Upcoming"
+msgstr "Demnächst"
+
+#: inc/tmdb.php:122
+msgid "Now Playing"
+msgstr "Jetzt im Kino"
+
+#: inc/tmdb.php:142
+msgid "Unknown listing."
+msgstr "Unbekannte Liste."
+
+#: inc/tmdb.php:153
+msgid "Type a title to search for."
+msgstr "Gib einen Titel ein, nach dem du suchen möchtest."
+
+#: inc/tmdb.php:261
+msgid "Enter a TMDB id."
+msgstr "Gib eine TMDB-ID ein."
+
+#: inc/tmdb.php:607
+msgid "This title is already in the catalogue."
+msgstr "Dieser Titel ist bereits im Katalog."
+
+#: inc/tmdb.php:613
+msgid "This title is being imported."
+msgstr "Dieser Titel wird gerade importiert."
+
+#: inc/tmdb.php:624
+msgid "TMDB has no title for this entry."
+msgstr "TMDB hat keinen Titel für diesen Eintrag."
+
+#. translators: %d: server number
+#: inc/watch.php:90
+msgid "Server %d"
+msgstr "Server %d"
+
+#: inc/watch.php:166
+msgid "This title has no TMDB id."
+msgstr "Dieser Titel hat keine TMDB-ID."
+
+#: inc/watch.php:221
+msgid "Series not found."
+msgstr "Serie nicht gefunden."
+
+#: inc/widgets.php:13
+msgid "Sidebar"
+msgstr "Seitenleiste"
+
+#: inc/widgets.php:15
+msgid "Add widgets here to appear in your right sidebar."
+msgstr ""
+"Füge hier Widgets hinzu, die in deiner rechten Seitenleiste erscheinen "
+"sollen."
+
+#: inc/widgets.php:51
+msgid "A list of genres, with slightly tweaked output."
+msgstr "Eine Liste der Genres mit leicht angepasster Ausgabe."
+
+#: inc/widgets.php:100 inc/widgets.php:257 inc/widgets.php:364
+msgid "Title:"
+msgstr "Titel:"
+
+#: inc/widgets.php:119
+msgid "Top titles"
+msgstr "Meistgesehene Titel"
+
+#: inc/widgets.php:122
+msgid "The most viewed titles of the day, the week and the month."
+msgstr "Die meistgesehenen Titel des Tages, der Woche und des Monats."
+
+#: inc/widgets.php:134
+msgid "Day"
+msgstr "Tag"
+
+#: inc/widgets.php:135 pages/favorites.php:16
+msgid "Week"
+msgstr "Woche"
+
+#: inc/widgets.php:136 pages/favorites.php:17
+msgid "Month"
+msgstr "Monat"
+
+#: inc/widgets.php:214 inc/widgets.php:260
+msgid "Top 10"
+msgstr "Top 10"
+
+#: inc/widgets.php:277 inc/widgets.php:336 inc/widgets.php:367
+msgid "Most Commented"
+msgstr "Meistkommentiert"
+
+#: inc/widgets.php:280
+msgid "The titles with the most comments."
+msgstr "Die Titel mit den meisten Kommentaren."
+
+#. Template Name of the theme
+msgid "az-list"
+msgstr "A-Z-Liste"
+
+#. translators: 1: page title, 2: letter.
+#: pages/az-list.php:14
+msgid "%1$s - Letter %2$s"
+msgstr "%1$s - Buchstabe %2$s"
+
+#: pages/az-list.php:25
+msgid "No results found"
+msgstr "Keine Ergebnisse gefunden"
+
+#. Template Name of the theme
+msgid "Contact"
+msgstr "Kontakt"
+
+#: pages/contact.php:17
+msgid "Get in touch with us"
+msgstr "Nimm Kontakt mit uns auf"
+
+#. Template Name of the theme
+msgid "Faq"
+msgstr "FAQ"
+
+#. Template Name of the theme
+msgid "favorites"
+msgstr "Favoriten"
+
+#: pages/favorites.php:15
+msgid "Today"
+msgstr "Heute"
+
+#: pages/favorites.php:42
+msgid "No favorites match these filters."
+msgstr "Keine Favoriten passen zu diesen Filtern."
+
+#: pages/favorites.php:50
+msgid "My list"
+msgstr "Meine Liste"
+
+#: pages/favorites.php:63
+msgid "Remove all"
+msgstr "Alle entfernen"
+
+#. Template Name of the theme
+msgid "Filters"
+msgstr "Filter"
+
+#: pages/filters.php:18
+msgid "No result found"
+msgstr "Kein Ergebnis gefunden"
+
+#. Template Name of the theme
+msgid "Letter"
+msgstr "Buchstabe"
+
+#. Template Name of the theme
+msgid "Most Watched"
+msgstr "Meistgesehen"
+
+#. Template Name of the theme
+msgid "Policy"
+msgstr "Richtlinien"
+
+#. Template Name of the theme
+#: template-parts/content/content-sidebar.php:25
+msgid "Recently Updated"
+msgstr "Kürzlich aktualisiert"
+
+#: pages/recently-updated.php:26
+msgid "No data available"
+msgstr "Keine Daten verfügbar"
+
+#. Template Name of the theme
+msgid "Request"
+msgstr "Anfrage"
+
+#: pages/request.php:12
+msgid "Send a Request"
+msgstr "Anfrage senden"
+
+#: pages/request.php:13
+msgid ""
+"If you can't find your favourite movie/tv-show in our library, please submit "
+"a request. We will try to make it available as soon as possible."
+msgstr ""
+"Wenn du deinen Lieblingsfilm oder deine Lieblingsserie nicht in unserer "
+"Bibliothek findest, sende uns bitte eine Anfrage. Wir versuchen, den Titel "
+"so schnell wie möglich verfügbar zu machen."
+
+#. Template Name of the theme
+msgid "top imdb"
+msgstr "Top IMDb"
+
+#: template-parts/content/content-featured.php:40
+#: template-parts/content/content-loop.php:74
+msgid "Watch Now"
+msgstr "Jetzt ansehen"
+
+#: template-parts/content/content-frontpage.php:27
+msgid "Top search:"
+msgstr "Top-Suchen:"
+
+#: template-parts/content/content-frontpage.php:33
+msgid "Go to Homepage"
+msgstr "Zur Startseite"
+
+#. translators: %s: site name.
+#: template-parts/content/content-frontpage.php:41
+msgid "Share %s to your friends!"
+msgstr "Teile %s mit deinen Freunden!"
+
+#: template-parts/content/content-latest.php:24
+msgid "View more"
+msgstr "Mehr anzeigen"
+
+#: template-parts/content/content-loop.php:64
+msgid "Scores:"
+msgstr "Bewertung:"
+
+#. translators: 1: score, 2: number of votes.
+#: template-parts/content/content-loop.php:65
+msgid "%1$s by %2$s reviews"
+msgstr "%1$s aus %2$s Bewertungen"
+
+#: template-parts/content/content-recommended.php:21
+msgid "You may also like"
+msgstr "Das könnte dir auch gefallen"
+
+#: template-parts/content/content-sharing.php:18
+#: template-parts/login/modal.php:51
+msgid "Email"
+msgstr "E-Mail"
+
+#. translators: %s: name of a social network.
+#: template-parts/content/content-sharing.php:24
+msgid "Share on %s"
+msgstr "Auf %s teilen"
+
+#: template-parts/content/content-trending.php:17
+msgid "Trending Now"
+msgstr "Jetzt im Trend"
+
+#: template-parts/footer/site-footer.php:45
+msgid ""
+"This site does not store any files on our server, we only linked to the "
+"media which is hosted on 3rd party services."
+msgstr ""
+"Diese Seite speichert keine Dateien auf unserem Server, wir verlinken nur "
+"auf Medien, die bei Drittanbietern gehostet werden."
+
+#. translators: 1: site name, 2: year.
+#: template-parts/footer/site-footer.php:48
+msgid "%1$s © %2$s. All Rights Reserved"
+msgstr "%1$s © %2$s. Alle Rechte vorbehalten"
+
+#: template-parts/header/search-form.php:16
+#: template-parts/header/search-form.php:18
+msgid "Submit"
+msgstr "Suchen"
+
+#: template-parts/header/site-login.php:15
+msgid "Logout"
+msgstr "Abmelden"
+
+#: template-parts/login/modal.php:20 template-parts/login/modal.php:39
+#: template-parts/login/modal.php:75 template-parts/watch/content-report.php:15
+#: template-parts/watch/content-trailer.php:15
+msgid "Close"
+msgstr "Schließen"
+
+#: template-parts/login/modal.php:21
+msgid "Forgot password"
+msgstr "Passwort vergessen"
+
+#: template-parts/login/modal.php:22
+msgid ""
+"We will send an email to your box, just follow that link to set your new "
+"password."
+msgstr ""
+"Wir schicken dir eine E-Mail: Folge einfach dem Link darin, um dein neues "
+"Passwort festzulegen."
+
+#: template-parts/login/modal.php:26 template-parts/login/modal.php:80
+msgid "Account"
+msgstr "Konto"
+
+#: template-parts/login/modal.php:32
+msgid "Reset Password"
+msgstr "Passwort zurücksetzen"
+
+#: template-parts/login/modal.php:35
+msgid "Back to sign in"
+msgstr "Zurück zur Anmeldung"
+
+#: template-parts/login/modal.php:40
+msgid "Account Sign Up"
+msgstr "Konto erstellen"
+
+#: template-parts/login/modal.php:44
+msgid "Username*"
+msgstr "Benutzername*"
+
+#: template-parts/login/modal.php:45
+msgid "Username"
+msgstr "Benutzername"
+
+#: template-parts/login/modal.php:50
+msgid "Email*"
+msgstr "E-Mail*"
+
+#: template-parts/login/modal.php:56
+msgid "Password*"
+msgstr "Passwort*"
+
+#: template-parts/login/modal.php:57 template-parts/login/modal.php:86
+msgid "Password"
+msgstr "Passwort"
+
+#: template-parts/login/modal.php:62
+msgid "Repeat password*"
+msgstr "Passwort wiederholen*"
+
+#: template-parts/login/modal.php:63
+msgid "Repeat password"
+msgstr "Passwort wiederholen"
+
+#: template-parts/login/modal.php:68
+msgid "Sign up"
+msgstr "Registrieren"
+
+#: template-parts/login/modal.php:71
+msgid "Already have account?"
+msgstr "Hast du schon ein Konto?"
+
+#: template-parts/login/modal.php:71
+msgid "Sign In"
+msgstr "Anmelden"
+
+#: template-parts/login/modal.php:76
+msgid "Welcome back!"
+msgstr "Willkommen zurück!"
+
+#: template-parts/login/modal.php:81
+msgid "Username or email"
+msgstr "Benutzername oder E-Mail"
+
+#: template-parts/login/modal.php:87
+msgid "Your password"
+msgstr "Dein Passwort"
+
+#: template-parts/login/modal.php:92
+msgid "Sign in"
+msgstr "Anmelden"
+
+#: template-parts/login/modal.php:96
+msgid "Forgot your password"
+msgstr "Passwort vergessen"
+
+#: template-parts/login/modal.php:98
+msgid "Sign up for a new account"
+msgstr "Neues Konto erstellen"
+
+#: template-parts/watch/content-controls.php:12
+msgid "Trailer"
+msgstr "Trailer"
+
+#. translators: %s: number of views.
+#: template-parts/watch/content-controls.php:15
+msgid "%s View"
+msgid_plural "%s Views"
+msgstr[0] "%s Aufruf"
+msgstr[1] "%s Aufrufe"
+
+#: template-parts/watch/content-controls.php:17
+msgid "Light"
+msgstr "Licht"
+
+#: template-parts/watch/content-controls.php:19
+msgid "Share"
+msgstr "Teilen"
+
+#: template-parts/watch/content-controls.php:21
+msgid "Report"
+msgstr "Melden"
+
+#: template-parts/watch/content-episodes.php:22
+msgid "Go to episode"
+msgstr "Zur Folge"
+
+#: template-parts/watch/content-episodes.php:24
+msgid "Find number"
+msgstr "Nummer suchen"
+
+#: template-parts/watch/content-folder.php:12
+msgid "Movie Files"
+msgstr "Filmdateien"
+
+#: template-parts/watch/content-folder.php:16
+msgid "Movie 1"
+msgstr "Film 1"
+
+#: template-parts/watch/content-report.php:14
+msgid "Report an Issue"
+msgstr "Problem melden"
+
+#: template-parts/watch/content-report.php:17
+msgid "Please let us know what's wrong so we can fix it as soon as possible."
+msgstr ""
+"Sag uns bitte, was nicht stimmt, damit wir es so schnell wie möglich beheben "
+"können."
+
+#: template-parts/watch/content-report.php:33
+msgid "Issue:"
+msgstr "Problem:"
+
+#: template-parts/watch/content-report.php:35
+msgid "-- What's wrong --"
+msgstr "-- Was stimmt nicht --"
+
+#: template-parts/watch/content-report.php:43
+msgid "Send Report"
+msgstr "Meldung senden"
+
+#: template-parts/watch/content-servers.php:13
+msgid "If current server doesn't work please try other servers below."
+msgstr ""
+"Wenn der aktuelle Server nicht funktioniert, probiere bitte die anderen "
+"Server unten."
