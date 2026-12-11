@@ -18,7 +18,8 @@
 [Tour](#-a-quick-tour) &nbsp;·&nbsp;
 [Install](#-install-in-five-minutes) &nbsp;·&nbsp;
 [Player servers](#%EF%B8%8F-player-servers-and-legal-notice) &nbsp;·&nbsp;
-[FAQ](#-faq)
+[FAQ](#-faq) &nbsp;·&nbsp;
+[**Setup guide**](https://vincenzopiromalli.github.io/fmovies/guide/)
 
 </div>
 
@@ -163,7 +164,7 @@ Report, contact and request forms check a signed token and the page they come fr
 4. **Add your TMDB key:** *FMovies › Settings › General*.
 5. **Import titles:** *FMovies › Importer*, search, click **Import**. You're done. 🎉
 
-Need more detail? The [step-by-step guide](guide/index.html) covers every setting, the home page rows, menus, SEO and troubleshooting. Download it and open it in your browser.
+Need more detail? The [step-by-step guide](https://vincenzopiromalli.github.io/fmovies/guide/) covers every setting, the home page rows, menus, SEO and troubleshooting. It also comes inside the package zip and works offline.
 
 <br>
 

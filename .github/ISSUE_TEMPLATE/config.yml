@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guide
+    url: https://vincenzopiromalli.github.io/fmovies/guide/
+    about: Installation and settings are explained step by step here. Please read it before opening an issue.
+  - name: Security problem
+    url: https://github.com/vincenzopiromalli/fmovies/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue.
