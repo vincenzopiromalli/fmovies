@@ -27,7 +27,7 @@
 [FAQ](#-faq) &nbsp;·&nbsp;
 [**Setup guide**](https://vincenzopiromalli.github.io/fmovies/guide/)
 
-**⭐ Downloaded FMovies? [Give it a star](https://github.com/vincenzopiromalli/fmovies/stargazers): it is free and helps other people find the theme.**
+**⭐ Downloaded FMovies? Click the ⭐ Star button at the top right of this page: it is free and helps other people find the theme.**
 
 </div>
 
