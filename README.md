@@ -14,7 +14,7 @@
 **Import any title from TMDB in one click. Seasons, episodes, posters, cast and trailers included.**
 
 [**Download**](https://github.com/vincenzopiromalli/fmovies/releases/latest) &nbsp;·&nbsp;
-[Demo](https://fmovies.cool/)) &nbsp;·&nbsp;
+[Demo](https://fmovies.cool/) &nbsp;·&nbsp;
 [Features](#-features) &nbsp;·&nbsp;
 [Tour](#-a-quick-tour) &nbsp;·&nbsp;
 [Install](#-install-in-five-minutes) &nbsp;·&nbsp;
