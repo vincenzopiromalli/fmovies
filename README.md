@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.jpg" alt="FMovies, a WordPress theme for movies, anime and TV series" width="100%">
+<img src="docs/images/banner.jpg" alt="FMovies WordPress Theme for movies, anime and TV series" width="100%">
 
 <br>
 
@@ -11,6 +11,8 @@
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
 [![Languages](https://img.shields.io/badge/languages-10-00acc1?style=for-the-badge)](#-languages)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-555?style=for-the-badge)](LICENSE)
+
+# FMovies WordPress Theme
 
 ### A fast, light WordPress theme for movies, anime and TV series.
 **Import any title from TMDB in one click. Seasons, episodes, posters, cast and trailers included.**
@@ -28,6 +30,9 @@
 </div>
 
 <br>
+
+> [!TIP]
+> **This is the official FMovies WordPress Theme.** Version 5 is a complete rewrite: no licence key, no encrypted files, no ionCube. The copies shared on "nulled" sites are the old 4.x version, and files from those sites often come with hidden code added. Download the clean, up-to-date version only from the [Releases](https://github.com/vincenzopiromalli/fmovies/releases/latest) page.
 
 > [!IMPORTANT]
 > **FMovies hosts no video and ships with no streaming server.** It is a catalogue theme: titles, posters and episode lists come from [TMDB](https://www.themoviedb.org). The player stays empty until the site owner adds a server, and which servers to add is entirely the site owner's choice and responsibility. [Read the full notice](#%EF%B8%8F-player-servers-and-legal-notice).
